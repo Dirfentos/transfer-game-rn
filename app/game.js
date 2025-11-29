@@ -1,0 +1,81 @@
+// app/game.js
+import React from "react";
+import {
+  SafeAreaView,
+  StatusBar,
+  View,
+  Pressable,
+  Text,
+  StyleSheet,
+  ImageBackground,
+} from "react-native";
+import { useLocalSearchParams, useRouter } from "expo-router";
+import GameScreenInner from "./game/GameScreenInner";
+import bg from "../assets/background.png";
+
+export default function GameRoute() {
+  const params = useLocalSearchParams();
+  const router = useRouter();
+
+  const leagueId = params.leagueId ?? "1";
+  const difficulty = params.difficulty ?? "easy";
+
+  const handleBack = () => {
+    if (router.canGoBack && router.canGoBack()) {
+      router.back();
+    } else {
+      router.replace("/leagues");
+    }
+  };
+
+  return (
+    <ImageBackground source={bg} style={styles.bg} resizeMode="cover">
+      <SafeAreaView style={styles.safe}>
+        <StatusBar barStyle="light-content" />
+        <View style={styles.container}>
+          {/* Vissza gomb */}
+          <Pressable style={styles.backBtn} onPress={handleBack}>
+            <Text style={styles.backText}>← Vissza</Text>
+          </Pressable>
+
+          {/* A teljes játéklogika */}
+          <GameScreenInner
+            leagueId={String(leagueId)}
+            difficulty={String(difficulty)}
+          />
+        </View>
+      </SafeAreaView>
+    </ImageBackground>
+  );
+}
+
+const styles = StyleSheet.create({
+  bg: {
+    flex: 1,
+    width: "100%",
+    height: "100%",
+  },
+  safe: {
+    flex: 1,
+    backgroundColor: "transparent",
+  },
+  container: {
+    flex: 1,
+    backgroundColor: "transparent",
+  },
+  backBtn: {
+    position: "absolute",
+    top: 20,
+    left: 20,
+    zIndex: 999,
+    paddingVertical: 10,
+    paddingHorizontal: 20,
+    borderRadius: 999,
+    backgroundColor: "#2563eb",
+  },
+  backText: {
+    color: "white",
+    fontWeight: "600",
+    fontSize: 14,
+  },
+});

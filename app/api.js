@@ -1,0 +1,129 @@
+// app/api.js
+// Minden adat helyben, a bundle-ölt JSON-ból jön.
+import gameData from "./data/export-game-data.json";
+
+const ALL_PLAYERS = Array.isArray(gameData.players) ? gameData.players : [];
+const ALL_TEAMS = Array.isArray(gameData.teams) ? gameData.teams : [];
+const ALL_TRANSFERS = Array.isArray(gameData.transfers) ? gameData.transfers : [];
+
+// Véletlen elem
+function randomItem(arr) {
+  return arr[Math.floor(Math.random() * arr.length)];
+}
+
+// ---- 1) Játékos választása (csak difficulty-ra szűrünk, leagueId-t most hanyagoljuk) ----
+function getRandomPlayer(leagueId, difficulty) {
+  if (!ALL_PLAYERS.length) {
+    throw new Error("Nincs egyetlen játékos sem a JSON-ban.");
+  }
+
+  let pool = ALL_PLAYERS;
+
+  if (difficulty) {
+    const diff = String(difficulty).toLowerCase().trim();
+    const filtered = ALL_PLAYERS.filter(
+      (p) =>
+        String(p.difficulty || "").toLowerCase().trim() === diff
+    );
+    if (filtered.length) {
+      pool = filtered;
+    }
+  }
+
+  return randomItem(pool);
+}
+
+// ---- 2) Csapatlista építése TRANSFERS alapján ----
+function buildTeamsForPlayer(player) {
+  // Megkeressük a transfers-ből a sorát
+  const tr = ALL_TRANSFERS.find(
+    (t) => String(t.player_id) === String(player.id)
+  );
+  if (!tr) return [];
+
+  // previous_team_id: "1,2,3" -> ["1","2","3"]
+  const prevIds = tr.previous_team_id
+    ? String(tr.previous_team_id)
+        .split(/[,\s]+/)
+        .map((s) => s.trim())
+        .filter(Boolean)
+    : [];
+
+  // hozzárakjuk a recent_team_id-t a végére
+  const allIds = [
+    ...prevIds,
+    tr.recent_team_id != null ? String(tr.recent_team_id) : null,
+  ].filter(Boolean);
+
+  const teams = allIds
+    .map((id) => ALL_TEAMS.find((tm) => String(tm.id) === String(id)))
+    .filter(Boolean)
+    .map((t) => ({
+      id: t.id,
+      name: t.name,
+    }));
+
+  return teams;
+}
+
+// ---- 3) Kör lekérése – EZT hívja a GameScreenInner ----
+export async function fetchRound(leagueId, difficulty) {
+  const player = getRandomPlayer(leagueId, difficulty);
+  const teams = buildTeamsForPlayer(player);
+
+  if (!teams.length) {
+    throw new Error("Nincs átigazolási adat ehhez a játékoshoz.");
+  }
+
+  const round = {
+    player_id: player.id,
+    player_name: player.name,
+    teams,
+  };
+
+  console.log("ROUND FROM FETCHROUND ===>", round);
+  return round;
+}
+
+// ---- 4) Tipp ellenőrzése – teljesen helyben ----
+export async function submitGuess(playerId, guess, elapsedMs) {
+  const player = ALL_PLAYERS.find(
+    (p) => String(p.id) === String(playerId)
+  );
+
+  const realName = player ? player.name : "";
+  const correct =
+    realName.toLowerCase().trim() === guess.toLowerCase().trim();
+
+  return {
+    correct,
+    expected: realName || "Ismeretlen játékos",
+    elapsed_ms: elapsedMs,
+  };
+}
+
+// ---- 5) Autocomplete – játékosnevekre ----
+export async function fetchSuggestions(q, leagueId, difficulty) {
+  if (!q) return [];
+
+  let pool = ALL_PLAYERS;
+
+  if (difficulty) {
+    const diff = String(difficulty).toLowerCase().trim();
+    const filtered = pool.filter(
+      (p) =>
+        String(p.difficulty || "").toLowerCase().trim() === diff
+    );
+    if (filtered.length) pool = filtered;
+  }
+
+  const qLower = q.toLowerCase();
+
+  return pool
+    .filter((p) => (p.name || "").toLowerCase().includes(qLower))
+    .slice(0, 8)
+    .map((p) => ({
+      id: p.id,
+      name: p.name,
+    }));
+}

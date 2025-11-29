@@ -1,0 +1,288 @@
+// app/leagues.js
+import React, { useEffect, useState } from "react";
+import {
+  View,
+  Text,
+  Pressable,
+  Image,
+  StyleSheet,
+  ScrollView,
+  StatusBar,
+  SafeAreaView,
+  ImageBackground,
+} from "react-native";
+import { useRouter } from "expo-router";
+import AsyncStorage from "@react-native-async-storage/async-storage";
+import logo from "../assets/logo.png";
+import bg from "../assets/background.png";
+
+const LEAGUES = [
+  { id: 1, name: "Premier League", enabled: true },
+  { id: 2, name: "Bundesliga", enabled: false },
+  { id: 3, name: "La Liga", enabled: false },
+  { id: 4, name: "Serie A", enabled: false },
+  { id: 5, name: "Ligue 1", enabled: false },
+];
+
+export default function LeagueSelectScreen() {
+  const router = useRouter();
+  const [selectedLeague, setSelectedLeague] = useState(null);
+  const [leagueHighs, setLeagueHighs] = useState({});
+
+  useEffect(() => {
+    async function loadHighs() {
+      try {
+        const raw = await AsyncStorage.getItem("leagueHighScores");
+        if (!raw) return;
+        const obj = JSON.parse(raw);
+        setLeagueHighs(obj || {});
+      } catch {
+        setLeagueHighs({});
+      }
+    }
+    loadHighs();
+  }, []);
+
+  const handleDifficulty = (diff) => {
+    if (!selectedLeague) return;
+    router.push({
+      pathname: "/game",
+      params: {
+        leagueId: String(selectedLeague.id),
+        difficulty: diff,
+      },
+    });
+  };
+
+  const handleBack = () => {
+    router.replace("/");
+  };
+
+  const baseBtn = styles.leagueButtonBase;
+
+  return (
+    <ImageBackground source={bg} style={styles.bg} resizeMode="cover">
+      <SafeAreaView style={styles.safe}>
+        <StatusBar barStyle="light-content" />
+        <View style={styles.root}>
+          {/* Vissza gomb */}
+          <View style={styles.header}>
+            <Pressable onPress={handleBack} style={styles.backButton}>
+              <Text style={styles.backButtonText}>← Vissza</Text>
+            </Pressable>
+          </View>
+
+          <Image source={logo} style={styles.logo} resizeMode="contain" />
+          <Text style={styles.title}>Válassz ligát</Text>
+
+          <ScrollView
+            contentContainerStyle={styles.listContainer}
+            showsVerticalScrollIndicator={false}
+          >
+            {LEAGUES.map((l) => {
+              const disabled = !l.enabled;
+              const isSelected = selectedLeague?.id === l.id;
+              const leagueRecord = leagueHighs[l.id] || 0;
+
+              return (
+                <View key={l.id} style={{ marginBottom: 12 }}>
+                  <Pressable
+                    disabled={disabled}
+                    onPress={() => !disabled && setSelectedLeague(l)}
+                    style={({ pressed }) => [
+                      baseBtn,
+                      {
+                        backgroundColor: disabled
+                          ? "rgba(255,255,255,0.06)"
+                          : isSelected
+                          ? "rgba(59,130,246,0.32)"
+                          : "rgba(59,130,246,0.18)",
+                        opacity: disabled ? 0.55 : 1,
+                        transform: [
+                          {
+                            translateY:
+                              !disabled && (pressed || isSelected) ? -2 : 0,
+                          },
+                        ],
+                      },
+                    ]}
+                  >
+                    <View>
+                      <Text style={styles.leagueName}>{l.name}</Text>
+                      <Text style={styles.leagueSub}>
+                        {disabled
+                          ? "Hamarosan elérhető"
+                          : isSelected
+                          ? "Kiválasztva • válaszd ki a nehézséget"
+                          : "Játék indítása"}
+                      </Text>
+                      <Text style={styles.leagueRecord}>
+                        Rekord:{" "}
+                        <Text style={styles.bold}>
+                          {leagueRecord > 0 ? `${leagueRecord} pont` : "–"}
+                        </Text>
+                      </Text>
+                    </View>
+
+                    {disabled && (
+                      <View style={styles.badgeSoon}>
+                        <Text style={styles.badgeSoonText}>Hamarosan</Text>
+                      </View>
+                    )}
+                  </Pressable>
+
+                  {isSelected && l.enabled && (
+                    <View style={styles.diffRow}>
+                      <Pressable
+                        onPress={() => handleDifficulty("easy")}
+                        style={[styles.diffButton, styles.diffEasy]}
+                      >
+                        <Text style={styles.diffText}>Easy</Text>
+                      </Pressable>
+                      <Pressable
+                        onPress={() => handleDifficulty("medium")}
+                        style={[styles.diffButton, styles.diffMedium]}
+                      >
+                        <Text style={styles.diffText}>Medium</Text>
+                      </Pressable>
+                      <Pressable
+                        onPress={() => handleDifficulty("hard")}
+                        style={[styles.diffButton, styles.diffHard]}
+                      >
+                        <Text style={styles.diffText}>Hard</Text>
+                      </Pressable>
+                    </View>
+                  )}
+                </View>
+              );
+            })}
+          </ScrollView>
+        </View>
+      </SafeAreaView>
+    </ImageBackground>
+  );
+}
+
+const styles = StyleSheet.create({
+  bg: {
+    flex: 1,
+    width: "100%",
+    height: "100%",
+  },
+  safe: {
+    flex: 1,
+    // ha kicsit sötétíteni akarod a hátteret:
+    backgroundColor: "transparent", // vagy "transparent", ha nem kell
+  },
+  root: {
+    flex: 1,
+    backgroundColor: "transparent",
+    alignItems: "center",
+    paddingTop: 20,
+  },
+  header: {
+    position: "absolute",
+    top: 10,
+    left: 10,
+    right: 10,
+    zIndex: 5,
+  },
+  backButton: {
+    alignSelf: "flex-start",
+    paddingVertical: 8,
+    paddingHorizontal: 16,
+    borderRadius: 999,
+    backgroundColor: "#2563eb",
+  },
+  backButtonText: {
+    color: "white",
+    fontWeight: "600",
+  },
+  logo: {
+    width: 180,
+    height: 60,
+    marginTop: 40,
+    marginBottom: 20,
+  },
+  title: {
+    fontSize: 28,
+    color: "white",
+    marginBottom: 20,
+    fontWeight: "700",
+  },
+  listContainer: {
+    paddingHorizontal: 16,
+    paddingBottom: 24,
+    width: "100%",
+    maxWidth: 420,
+  },
+  leagueButtonBase: {
+    width: "100%",
+    paddingVertical: 18,
+    paddingHorizontal: 16,
+    borderRadius: 16,
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.15)",
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+  },
+  leagueName: {
+    fontSize: 18,
+    fontWeight: "700",
+    color: "white",
+  },
+  leagueSub: {
+    fontSize: 13,
+    color: "#cbd5f5",
+    marginTop: 4,
+  },
+  leagueRecord: {
+    fontSize: 12,
+    color: "#e5e7eb",
+    marginTop: 6,
+  },
+  bold: {
+    fontWeight: "700",
+  },
+  badgeSoon: {
+    paddingVertical: 4,
+    paddingHorizontal: 8,
+    borderRadius: 999,
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.18)",
+    backgroundColor: "rgba(255,255,255,0.12)",
+  },
+  badgeSoonText: {
+    fontSize: 12,
+    color: "#e5e7eb",
+  },
+  diffRow: {
+    marginTop: 8,
+    flexDirection: "row",
+    justifyContent: "space-between",
+  },
+  diffButton: {
+    flex: 1,
+    marginHorizontal: 4,
+    paddingVertical: 10,
+    borderRadius: 16,
+    alignItems: "center",
+    borderWidth: 1,
+    borderColor: "rgba(255,255,255,0.15)",
+  },
+  diffEasy: {
+    backgroundColor: "rgba(34,197,94,0.22)",
+  },
+  diffMedium: {
+    backgroundColor: "rgba(234,179,8,0.22)",
+  },
+  diffHard: {
+    backgroundColor: "rgba(239,68,68,0.22)",
+  },
+  diffText: {
+    color: "white",
+    fontSize: 15,
+    fontWeight: "700",
+  },
+});
