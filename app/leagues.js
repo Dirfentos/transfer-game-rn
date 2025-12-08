@@ -15,6 +15,7 @@ import { useRouter } from "expo-router";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import logo from "../assets/logo.png";
 import bg from "../assets/background.png";
+import {t} from "../app/lang";
 
 const LEAGUES = [
   { id: 1, name: "Premier League", enabled: true },
@@ -62,23 +63,34 @@ export default function LeagueSelectScreen() {
 
   return (
     <ImageBackground source={bg} style={styles.bg} resizeMode="cover">
-      <SafeAreaView style={styles.safe}>
-        <StatusBar barStyle="light-content" />
+      
+        <StatusBar hidden={true} />
         <View style={styles.root}>
-          {/* Vissza gomb */}
-          <View style={styles.header}>
-            <Pressable onPress={handleBack} style={styles.backButton}>
-              <Text style={styles.backButtonText}>← Vissza</Text>
-            </Pressable>
-          </View>
+  {/* Vissza gomb */}
+ {/* Vissza gomb */}
+<View style={styles.header}>
+  <Pressable
+    onPress={handleBack}
+    style={({ pressed }) => [
+      styles.backButton,
+      pressed && styles.backButtonPressed,
+    ]}
+  >
+    <Text style={styles.backButtonText}>{t("back")}</Text>
+  </Pressable>
+</View>
 
-          <Image source={logo} style={styles.logo} resizeMode="contain" />
-          <Text style={styles.title}>Válassz ligát</Text>
+  {/* Cím középen fent */}
+  <Text style={styles.title}>{t("choose_league")}</Text>
 
-          <ScrollView
-            contentContainerStyle={styles.listContainer}
-            showsVerticalScrollIndicator={false}
-          >
+  {/* Logo jobb felső sarokban */}
+  <Image source={logo} style={styles.logo} resizeMode="contain" />
+
+  {/* Lista */}
+  <ScrollView
+    contentContainerStyle={styles.listContainer}
+    showsVerticalScrollIndicator={false}
+  >
             {LEAGUES.map((l) => {
               const disabled = !l.enabled;
               const isSelected = selectedLeague?.id === l.id;
@@ -107,26 +119,25 @@ export default function LeagueSelectScreen() {
                       },
                     ]}
                   >
-                    <View>
-                      <Text style={styles.leagueName}>{l.name}</Text>
-                      <Text style={styles.leagueSub}>
-                        {disabled
-                          ? "Hamarosan elérhető"
-                          : isSelected
-                          ? "Kiválasztva • válaszd ki a nehézséget"
-                          : "Játék indítása"}
-                      </Text>
-                      <Text style={styles.leagueRecord}>
-                        Rekord:{" "}
-                        <Text style={styles.bold}>
-                          {leagueRecord > 0 ? `${leagueRecord} pont` : "–"}
-                        </Text>
-                      </Text>
-                    </View>
+                    <View style={styles.leagueTextBlock}>
+    <Text style={styles.leagueName}>{l.name}</Text>
+    <Text style={styles.leagueSub}>
+  {disabled
+    ? t("league_coming_soon")
+    : isSelected
+      ? t("league_selected_choose_difficulty")
+      : t("league_start_game")}
+</Text>
+    <Text style={styles.leagueRecord}>
+      {t("record")}: <Text style={styles.bold}>
+        {leagueRecord > 0 ? `${leagueRecord} pont` : "–"}
+      </Text>
+    </Text>
+  </View>
 
                     {disabled && (
                       <View style={styles.badgeSoon}>
-                        <Text style={styles.badgeSoonText}>Hamarosan</Text>
+                        <Text style={styles.badgeSoonText}>{t("league_coming_soon")}</Text>
                       </View>
                     )}
                   </Pressable>
@@ -158,7 +169,7 @@ export default function LeagueSelectScreen() {
             })}
           </ScrollView>
         </View>
-      </SafeAreaView>
+      
     </ImageBackground>
   );
 }
@@ -181,67 +192,92 @@ const styles = StyleSheet.create({
     paddingTop: 20,
   },
   header: {
-    position: "absolute",
-    top: 10,
-    left: 10,
-    right: 10,
-    zIndex: 5,
-  },
-  backButton: {
-    alignSelf: "flex-start",
-    paddingVertical: 8,
-    paddingHorizontal: 16,
-    borderRadius: 999,
-    backgroundColor: "#2563eb",
-  },
-  backButtonText: {
-    color: "white",
-    fontWeight: "600",
-  },
+  position: "absolute",
+  top: 20,
+  left: 16,
+  zIndex: 5,
+},
+
+backButton: {
+  // FONTOS: ne legyen benne alignSelf: "center" vagy "flex-end"
+  alignSelf: "flex-start",       // ha kell, ezzel is balra kényszeríted
+  flexDirection: "row",
+  alignItems: "center",
+  justifyContent: "center",
+  paddingVertical: 10,
+  paddingHorizontal: 22,
+  borderRadius: 999,
+  backgroundColor: "rgba(15,23,42,0.85)",
+  borderWidth: 1,
+  borderColor: "rgba(148,163,184,0.5)",
+  shadowColor: "#000",
+  shadowOpacity: 0.3,
+  shadowRadius: 5,
+  shadowOffset: { width: 0, height: 2 },
+  elevation: 3,
+},
+
+
+backButtonText: {
+  color: "white",
+  fontSize: 14,
+  fontWeight: "600",
+  textAlign: "center",
+},
+
+
   logo: {
-    width: 180,
-    height: 60,
-    marginTop: 40,
-    marginBottom: 20,
-  },
+  position: "absolute",
+  top: 10,
+  right: 16,
+  width: 110,
+  height: 110,
+},
   title: {
-    fontSize: 28,
-    color: "white",
-    marginBottom: 20,
-    fontWeight: "700",
-  },
+  fontSize: 28,
+  color: "white",
+  fontWeight: "700",
+  margin: 10,
+},
   listContainer: {
-    paddingHorizontal: 16,
-    paddingBottom: 24,
-    width: "100%",
-    maxWidth: 420,
-  },
+  paddingHorizontal: 16,
+  paddingBottom: 24,
+  width: "100%",
+  maxWidth: 480,
+},
   leagueButtonBase: {
-    width: "100%",
-    paddingVertical: 18,
-    paddingHorizontal: 16,
-    borderRadius: 16,
-    borderWidth: 1,
-    borderColor: "rgba(255,255,255,0.15)",
-    flexDirection: "row",
-    justifyContent: "space-between",
-    alignItems: "center",
-  },
+  width: "100%",
+  paddingVertical: 16,
+  paddingHorizontal: 16,
+  borderRadius: 12,
+  borderWidth: 1,
+  borderColor: "rgba(255,255,255,0.15)",
+  flexDirection: "row",
+  justifyContent: "space-between",
+  alignItems: "center",
+},
   leagueName: {
     fontSize: 18,
     fontWeight: "700",
     color: "white",
+    textAlign: "center",
   },
   leagueSub: {
     fontSize: 13,
     color: "#cbd5f5",
     marginTop: 4,
+    textAlign: "center",
   },
   leagueRecord: {
     fontSize: 12,
     color: "#e5e7eb",
     marginTop: 6,
+    textAlign: "center",
   },
+  leagueTextBlock: {
+  flex: 1,
+  alignItems: "center",   // vízszintesen középre
+},
   bold: {
     fontWeight: "700",
   },
@@ -285,4 +321,14 @@ const styles = StyleSheet.create({
     fontSize: 15,
     fontWeight: "700",
   },
+  headerRow: {
+  width: "100%",
+  maxWidth: 420,
+  flexDirection: "row",
+  alignItems: "center",
+  justifyContent: "space-between",
+  paddingHorizontal: 16,
+  marginTop: 80,    // a back gomb alatt
+  marginBottom: 16,
+},
 });

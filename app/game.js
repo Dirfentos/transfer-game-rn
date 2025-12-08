@@ -1,5 +1,5 @@
 // app/game.js
-import React from "react";
+import React, { useState } from "react";
 import {
   SafeAreaView,
   StatusBar,
@@ -12,6 +12,7 @@ import {
 import { useLocalSearchParams, useRouter } from "expo-router";
 import GameScreenInner from "./game/GameScreenInner";
 import bg from "../assets/background.png";
+import { t } from "./lang";
 
 export default function GameRoute() {
   const params = useLocalSearchParams();
@@ -31,11 +32,12 @@ export default function GameRoute() {
   return (
     <ImageBackground source={bg} style={styles.bg} resizeMode="cover">
       <SafeAreaView style={styles.safe}>
-        <StatusBar barStyle="light-content" />
+        <StatusBar hidden={true} />
+
         <View style={styles.container}>
           {/* Vissza gomb */}
           <Pressable style={styles.backBtn} onPress={handleBack}>
-            <Text style={styles.backText}>← Vissza</Text>
+            <Text style={styles.backText}>← {t("back")}</Text>
           </Pressable>
 
           {/* A teljes játéklogika */}

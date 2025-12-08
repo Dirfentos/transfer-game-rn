@@ -1,19 +1,21 @@
-// app/game/GameScreenInner.js
-import React, { useEffect, useRef, useState } from "react";
+
+import AsyncStorage from "@react-native-async-storage/async-storage";
+import { useEffect, useRef, useState } from "react";
 import {
-  View,
+  ActivityIndicator,
+  Keyboard,
+  Modal,
+  Platform,
+  Pressable,
+  ScrollView,
+  StyleSheet,
   Text,
   TextInput,
-  Pressable,
-  Image,
-  StyleSheet,
-  Modal,
-  ScrollView,
-  ActivityIndicator,
+  View,
 } from "react-native";
-import AsyncStorage from "@react-native-async-storage/async-storage";
-import { fetchRound, submitGuess, fetchSuggestions } from "../api";
-import logo from "../../assets/logo.png";
+import { fetchRound, fetchSuggestions, submitGuess } from "../api";
+import { t } from "../lang";
+
 
 const ROUND_TIME = 20000; // 20 mp
 
@@ -22,6 +24,30 @@ function formatMs(ms) {
   const seconds = totalSec.toString().padStart(2, "0");
   return `00:${seconds}`;
 }
+
+// név normalizálása: kisbetű, ékezetek nélkül
+const normalizeName = (s) =>
+  s
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+
+// teljes név / vezetéknév egyezés
+const isNameMatch = (expectedFullName, guess) => {
+  const nExpected = normalizeName(expectedFullName);
+  const nGuess = normalizeName(guess);
+
+  if (!nExpected || !nGuess) return false;
+
+  // teljes név egyezik
+  if (nExpected === nGuess) return true;
+
+  // csak vezetéknév (utolsó szó) egyezés
+  const expectedLast = nExpected.split(" ").slice(-1)[0];
+  const guessLast = nGuess.split(" ").slice(-1)[0];
+
+  return expectedLast && expectedLast === guessLast;
+};
 
 export default function GameScreenInner({ leagueId, difficulty }) {
   const [loading, setLoading] = useState(true);
@@ -43,6 +69,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   const [showConfirmReset, setShowConfirmReset] = useState(false);
   const [hasGuessedThisRound, setHasGuessedThisRound] = useState(false);
 
+  const [keyboardOffset, setKeyboardOffset] = useState(0);
   const debounceRef = useRef(null);
 
   // ----- Liga rekord betöltése (AsyncStorage) -----
@@ -64,6 +91,31 @@ export default function GameScreenInner({ leagueId, difficulty }) {
 
     loadHighScore();
   }, [leagueId]);
+
+  // ----- Billentyűzet figyelése -----
+  useEffect(() => {
+    const showEvent =
+      Platform.OS === "ios" ? "keyboardWillShow" : "keyboardDidShow";
+    const hideEvent =
+      Platform.OS === "ios" ? "keyboardWillHide" : "keyboardDidHide";
+
+    const onShow = (e) => {
+      const height = e.endCoordinates?.height ?? 0;
+      setKeyboardOffset(height * 0.3); // kb. a gombok alá tolja
+    };
+
+    const onHide = () => {
+      setKeyboardOffset(0);
+    };
+
+    const subShow = Keyboard.addListener(showEvent, onShow);
+    const subHide = Keyboard.addListener(hideEvent, onHide);
+
+    return () => {
+      subShow.remove();
+      subHide.remove();
+    };
+  }, []);
 
   // ----- Timer -----
   const stopTimer = () => {
@@ -128,8 +180,8 @@ export default function GameScreenInner({ leagueId, difficulty }) {
     if (!round) return;
     if (isGuessDisabled) return;
 
-    const finalGuess = guess;
-    if (!finalGuess.trim()) return;
+    const finalGuess = guess.trim();
+    if (!finalGuess) return;
 
     setHasGuessedThisRound(true);
 
@@ -138,10 +190,17 @@ export default function GameScreenInner({ leagueId, difficulty }) {
     const elapsedSec = Math.max(0, Math.floor(elapsedMs / 1000));
 
     try {
-      const data = await submitGuess(round.player_id, finalGuess.trim(), elapsedMs);
+      const data = await submitGuess(round.player_id, finalGuess, elapsedMs);
       let updatedResult = data;
 
-      if (data.correct) {
+      // ha az API szerint nem jó, de a név/vezetéknév stimmel, fogadjuk el
+      if (!data.correct && data.expected) {
+        if (isNameMatch(data.expected, finalGuess)) {
+          updatedResult = { ...data, correct: true };
+        }
+      }
+
+      if (updatedResult.correct) {
         const bonus = Math.max(150 - elapsedSec * 10, 0); // 0 mp -> +150, minden mp -10
         const scoreGain = 100 + bonus;
         const newScore = score + scoreGain;
@@ -171,13 +230,13 @@ export default function GameScreenInner({ leagueId, difficulty }) {
         }
 
         updatedResult = {
-          ...data,
+          ...updatedResult,
           scoreGain,
           finalScore: newScore,
         };
       } else {
         updatedResult = {
-          ...data,
+          ...updatedResult,
           finalScore: score,
         };
         setScore(0);
@@ -252,8 +311,6 @@ export default function GameScreenInner({ leagueId, difficulty }) {
     );
   }
 
-    console.log("ROUND FROM FETCHROUND ===>", round);
-
   if (!round?.teams?.length) {
     return (
       <View style={styles.noDataWrapper}>
@@ -264,7 +321,12 @@ export default function GameScreenInner({ leagueId, difficulty }) {
 
   // ----- UI -----
   return (
-    <View style={styles.root}>
+    <View
+      style={[
+        styles.root,
+        { transform: [{ translateY: -keyboardOffset }] },
+      ]}
+    >
       {/* Idő + pontszám buborékok */}
       <View style={styles.topRightInfo}>
         <View
@@ -277,7 +339,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
         </View>
 
         <View style={[styles.infoPill, styles.scorePill]}>
-          <Text style={styles.infoText}>⭐ {score} pont</Text>
+          <Text style={styles.infoText}>⭐ {score}</Text>
         </View>
 
         <View style={[styles.infoPill, styles.highScorePill]}>
@@ -285,12 +347,9 @@ export default function GameScreenInner({ leagueId, difficulty }) {
         </View>
       </View>
 
-      {/* Logo */}
-      <Image source={logo} style={styles.logo} resizeMode="contain" />
-
       {/* Sötét box */}
       <View style={styles.box}>
-        <Text style={styles.boxTitle}>Kinek az átigazolása?</Text>
+        <Text style={styles.boxTitle}>{t("game_ask")}?</Text>
 
         <Text style={styles.transferText}>
           {round.teams.map((t) => t.name).join(" \u2192 ")}
@@ -301,6 +360,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
           <View style={styles.inputWrapper}>
             <TextInput
               value={guess}
+              disableFullscreenUI={true}
               onChangeText={(text) => setGuess(text)}
               onFocus={() => {
                 if (suggestions.length > 0) setOpenSug(true);
@@ -308,7 +368,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
               onBlur={() => {
                 setTimeout(() => setOpenSug(false), 150);
               }}
-              placeholder="Írd be a játékos nevét..."
+              placeholder={t("placeholder")}
               editable={!isGuessDisabled}
               style={[
                 styles.input,
@@ -319,34 +379,35 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             />
 
             {openSug && (
-              <View style={styles.suggestionsContainer}>
-                {suggestions.length === 0 ? (
-                  <View style={styles.suggestionItem}>
-                    <Text style={styles.suggestionEmpty}>Nincs találat</Text>
-                  </View>
-                ) : (
-                  <ScrollView style={{ maxHeight: 200 }}>
-                    {suggestions.map((s, idx) => (
-                      <Pressable
-                        key={s.id ?? s.name + idx}
-                        onPress={() => {
-                          setGuess(s.name);
-                          setOpenSug(false);
-                        }}
-                        style={styles.suggestionItem}
-                      >
-                        <Text style={styles.suggestionText}>{s.name}</Text>
-                      </Pressable>
-                    ))}
-                  </ScrollView>
-                )}
-              </View>
-            )}
+  <View style={styles.suggestionsContainer}>
+    {suggestions.length === 0 ? (
+      <View style={styles.suggestionItem}>
+        <Text style={styles.suggestionEmpty}>{t("no_result")}</Text>
+      </View>
+    ) : (
+      <ScrollView style={{ maxHeight: 200 }}>
+        {suggestions.map((s, idx) => (
+          <Pressable
+            key={s.id ?? s.name + idx}
+            onPress={() => {
+              setGuess(s.name);
+              setOpenSug(false);
+            }}
+            style={styles.suggestionItem}
+          >
+            <Text style={styles.suggestionText}>{s.name}</Text>
+          </Pressable>
+        ))}
+      </ScrollView>
+    )}
+  </View>
+)}
+
           </View>
         </View>
 
         {timeLeft === 0 && !result && (
-          <Text style={styles.timeUpText}>⏰ Lejárt az idő!</Text>
+          <Text style={styles.timeUpText}>⏰ {t("time_is_up")}</Text>
         )}
       </View>
 
@@ -362,11 +423,11 @@ export default function GameScreenInner({ leagueId, difficulty }) {
               : styles.mainButtonActive,
           ]}
         >
-          <Text style={styles.mainButtonText}>Tipp</Text>
+          <Text style={styles.mainButtonText}>{t("guess")}</Text>
         </Pressable>
 
         <Pressable onPress={handleNewGameClick} style={styles.secondaryButton}>
-          <Text style={styles.secondaryButtonText}>Új kör</Text>
+          <Text style={styles.secondaryButtonText}>{t("new_round")}</Text>
         </Pressable>
       </View>
 
@@ -396,32 +457,33 @@ export default function GameScreenInner({ leagueId, difficulty }) {
                     : styles.modalTitleWrong,
                 ]}
               >
-                {result.correct ? "Helyes válasz!" : "Nem jó tipp."}
+               {result.correct ? t("correct") : t("wrong")}
+
               </Text>
 
               {!result.correct && (
                 <Text style={styles.modalText}>
-                  Helyes megoldás:{" "}
+                  {t("answer")}{" "}
                   <Text style={styles.modalBold}>{result.expected}</Text>
                 </Text>
               )}
 
               {result.correct && typeof result.scoreGain === "number" && (
                 <Text style={styles.modalText}>
-                  Szerzett pont:{" "}
+                  {t("points_gained")}{" "}
                   <Text style={styles.modalBold}>{result.scoreGain}</Text>
                 </Text>
               )}
 
               <Text style={[styles.modalText, { marginTop: 4 }]}>
-                Összes pont:{" "}
+                {t("total_points_gained")}{" "}
                 <Text style={styles.modalBold}>
                   {result.finalScore ?? 0}
                 </Text>
               </Text>
 
               <Text style={styles.modalSubText}>
-                Maradt idő: {formatMs(timeLeft)}
+                {t("time_left")}{formatMs(timeLeft)}
               </Text>
 
               <View style={styles.modalButtonsRow}>
@@ -429,14 +491,14 @@ export default function GameScreenInner({ leagueId, difficulty }) {
                   onPress={nextRoundFromPopup}
                   style={styles.modalPrimaryButton}
                 >
-                  <Text style={styles.modalPrimaryButtonText}>Új kör</Text>
+                  <Text style={styles.modalPrimaryButtonText}>{t("new_round")}</Text>
                 </Pressable>
 
                 <Pressable
                   onPress={closeResult}
                   style={styles.modalSecondaryButton}
                 >
-                  <Text style={styles.modalSecondaryButtonText}>Bezár</Text>
+                  <Text style={styles.modalSecondaryButtonText}>{t("close")}</Text>
                 </Pressable>
               </View>
             </View>
@@ -453,10 +515,10 @@ export default function GameScreenInner({ leagueId, difficulty }) {
       >
         <View style={styles.modalOverlay}>
           <View style={[styles.modalContent, styles.modalConfirm]}>
-            <Text style={styles.modalTitle}>Biztos új kört indítasz?</Text>
+            <Text style={styles.modalTitle}>{t("ask_back")}</Text>
             <Text style={styles.modalText}>
-              A jelenlegi pontszámod{" "}
-              <Text style={styles.modalBold}>nullázódik</Text>.
+              {t("act_point")}{" "}
+              <Text style={styles.modalBold}>{t("goes_null")}</Text>.
             </Text>
 
             <View style={styles.modalButtonsRow}>
@@ -469,7 +531,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
                 style={[styles.modalPrimaryButton, styles.modalDangerButton]}
               >
                 <Text style={styles.modalPrimaryButtonText}>
-                  Igen, indítsd
+                  {t("yes_start")}
                 </Text>
               </Pressable>
 
@@ -477,7 +539,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
                 onPress={() => setShowConfirmReset(false)}
                 style={styles.modalSecondaryButton}
               >
-                <Text style={styles.modalSecondaryButtonText}>Mégse</Text>
+                <Text style={styles.modalSecondaryButtonText}>{t("cancel")}</Text>
               </Pressable>
             </View>
           </View>
@@ -490,10 +552,11 @@ export default function GameScreenInner({ leagueId, difficulty }) {
 const styles = StyleSheet.create({
   root: {
     flex: 1,
-    backgroundColor: "transparent", // FONTOS: ne takarja a háttérképet
+    backgroundColor: "transparent",
     alignItems: "center",
     justifyContent: "flex-start",
-    paddingTop: 40,
+    paddingTop: 80,
+    paddingBottom: 24,
   },
   loaderWrapper: {
     flex: 1,
@@ -543,15 +606,11 @@ const styles = StyleSheet.create({
     fontSize: 13,
     color: "#e5e7eb",
   },
-  logo: {
-    width: 260,
-    height: 80,
-    marginBottom: 8,
-  },
   box: {
     width: "96%",
     maxWidth: 900,
     padding: 24,
+    marginTop: 8,
     marginBottom: 16,
     backgroundColor: "rgba(15,23,42,0.86)",
     borderRadius: 24,
