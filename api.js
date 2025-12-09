@@ -1,6 +1,6 @@
 // app/api.js
 // Minden adat helyben, a bundle-ölt JSON-ból jön.
-import gameData from "./data/export-game-data.json";
+import gameData from "./app/data/export-game-data.json";
 
 const ALL_PLAYERS = Array.isArray(gameData.players) ? gameData.players : [];
 const ALL_TEAMS = Array.isArray(gameData.teams) ? gameData.teams : [];

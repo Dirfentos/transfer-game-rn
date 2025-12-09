@@ -1,21 +1,20 @@
 // app/leagues.js
-import React, { useEffect, useState } from "react";
+import AsyncStorage from "@react-native-async-storage/async-storage";
+import { useRouter } from "expo-router";
+import { useEffect, useState } from "react";
 import {
-  View,
-  Text,
-  Pressable,
   Image,
-  StyleSheet,
+  ImageBackground,
+  Pressable,
   ScrollView,
   StatusBar,
-  SafeAreaView,
-  ImageBackground,
+  StyleSheet,
+  Text,
+  View
 } from "react-native";
-import { useRouter } from "expo-router";
-import AsyncStorage from "@react-native-async-storage/async-storage";
-import logo from "../assets/logo.png";
 import bg from "../assets/background.png";
-import {t} from "../app/lang";
+import logo from "../assets/logo.png";
+import { useLanguage } from "../langContext";
 
 const LEAGUES = [
   { id: 1, name: "Premier League", enabled: true },
@@ -27,22 +26,45 @@ const LEAGUES = [
 
 export default function LeagueSelectScreen() {
   const router = useRouter();
+  const { t } = useLanguage();
   const [selectedLeague, setSelectedLeague] = useState(null);
   const [leagueHighs, setLeagueHighs] = useState({});
 
-  useEffect(() => {
-    async function loadHighs() {
-      try {
-        const raw = await AsyncStorage.getItem("leagueHighScores");
-        if (!raw) return;
-        const obj = JSON.parse(raw);
-        setLeagueHighs(obj || {});
-      } catch {
-        setLeagueHighs({});
+  const [leagueBest, setLeagueBest] = useState({}); 
+// { [leagueId]: { score: number, difficulty: string } }
+
+useEffect(() => {
+  async function loadHighs() {
+    try {
+      const raw = await AsyncStorage.getItem("leagueHighScores");
+      if (!raw) {
+        setLeagueBest({});
+        return;
       }
+      const obj = JSON.parse(raw); // { "1_easy": 1200, "1_hard": 800, ... }
+
+      const bestPerLeague = {};
+
+      Object.entries(obj).forEach(([key, value]) => {
+        const [leagueIdStr, diff] = key.split("_");
+        const leagueId = Number(leagueIdStr);
+        const current = bestPerLeague[leagueId];
+
+        if (!current || value > current.score) {
+          bestPerLeague[leagueId] = { score: value, difficulty: diff };
+        }
+      });
+
+      setLeagueBest(bestPerLeague);
+    } catch (e) {
+      console.log("Failed to load highs", e);
+      setLeagueBest({});
     }
-    loadHighs();
-  }, []);
+  }
+
+  loadHighs();
+}, []);
+
 
   const handleDifficulty = (diff) => {
     if (!selectedLeague) return;
@@ -94,7 +116,18 @@ export default function LeagueSelectScreen() {
             {LEAGUES.map((l) => {
               const disabled = !l.enabled;
               const isSelected = selectedLeague?.id === l.id;
-              const leagueRecord = leagueHighs[l.id] || 0;
+              const best = leagueBest[l.id];  // { score, difficulty } vagy undefined
+
+const diffLabel = {
+  easy: "easy",
+  medium: "medium",
+  hard: "hard",
+};
+const difficultyText =
+    best && best.difficulty && diffLabel[best.difficulty]
+      ? diffLabel[best.difficulty]
+      : "easy"; // fallback, ha valamiért nincs
+
 
               return (
                 <View key={l.id} style={{ marginBottom: 12 }}>
@@ -120,20 +153,26 @@ export default function LeagueSelectScreen() {
                     ]}
                   >
                     <View style={styles.leagueTextBlock}>
-    <Text style={styles.leagueName}>{l.name}</Text>
-    <Text style={styles.leagueSub}>
-  {disabled
-    ? t("league_coming_soon")
-    : isSelected
+  <Text style={styles.leagueName}>{l.name}</Text>
+
+  <Text style={styles.leagueSub}>
+    {disabled
+      ? t("league_coming_soon")
+      : isSelected
       ? t("league_selected_choose_difficulty")
       : t("league_start_game")}
-</Text>
-    <Text style={styles.leagueRecord}>
-      {t("record")}: <Text style={styles.bold}>
-        {leagueRecord > 0 ? `${leagueRecord} pont` : "–"}
-      </Text>
+  </Text>
+
+  <Text style={styles.leagueRecord}>
+    {t("record")}:{" "}
+    <Text style={styles.bold}>
+      {best && best.score > 0
+        ? `${best.score} pont (${difficultyText})`
+        : "–"}
     </Text>
-  </View>
+  </Text>
+</View>
+
 
                     {disabled && (
                       <View style={styles.badgeSoon}>

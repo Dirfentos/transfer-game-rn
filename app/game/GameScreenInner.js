@@ -13,11 +13,11 @@ import {
   TextInput,
   View,
 } from "react-native";
-import { fetchRound, fetchSuggestions, submitGuess } from "../api";
-import { t } from "../lang";
+import { fetchRound, fetchSuggestions, submitGuess } from "../../api";
+import { useLanguage } from "../../langContext";
 
 
-const ROUND_TIME = 20000; // 20 mp
+const ROUND_TIME = 15000; // 20 mp
 
 function formatMs(ms) {
   const totalSec = Math.max(0, Math.ceil(ms / 1000));
@@ -72,6 +72,8 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   const [keyboardOffset, setKeyboardOffset] = useState(0);
   const debounceRef = useRef(null);
 
+  const { t } = useLanguage();
+
   // ----- Liga rekord betöltése (AsyncStorage) -----
   useEffect(() => {
     async function loadHighScore() {
@@ -82,7 +84,9 @@ export default function GameScreenInner({ leagueId, difficulty }) {
           return;
         }
         const obj = JSON.parse(raw);
-        setHighScore(obj[leagueId] || 0);
+        const key = `${leagueId}_${difficulty}`;
+        setHighScore(obj[key] || 0);
+
       } catch (err) {
         console.log("Failed to load highscore", err);
         setHighScore(0);
@@ -90,7 +94,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
     }
 
     loadHighScore();
-  }, [leagueId]);
+  }, [leagueId, difficulty]);
 
   // ----- Billentyűzet figyelése -----
   useEffect(() => {
@@ -216,15 +220,16 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             leagueScores = {};
           }
 
-          const currentLeagueHigh = leagueScores[leagueId] || 0;
-          if (newScore > currentLeagueHigh) {
-            leagueScores[leagueId] = newScore;
-            await AsyncStorage.setItem(
-              "leagueHighScores",
-              JSON.stringify(leagueScores)
-            );
-            setHighScore(newScore);
-          }
+          const key = `${leagueId}_${difficulty}`;
+          const currentHigh = leagueScores[key] || 0;
+
+if (newScore > currentHigh) {
+  leagueScores[key] = newScore;
+  await AsyncStorage.setItem("leagueHighScores", JSON.stringify(leagueScores));
+  setHighScore(newScore);
+}
+
+
         } catch (err) {
           console.log("Failed to update highscore", err);
         }
@@ -693,14 +698,14 @@ const styles = StyleSheet.create({
     alignItems: "center",
   },
   mainButtonActive: {
-    backgroundColor: "#3b82f6",
+    backgroundColor: "#FFD700",
   },
   mainButtonDisabled: {
     backgroundColor: "#6b7280",
     opacity: 0.6,
   },
   mainButtonText: {
-    color: "white",
+    color: "black",
     fontWeight: "600",
     fontSize: 15,
   },

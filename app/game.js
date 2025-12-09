@@ -12,11 +12,12 @@ import {
 import { useLocalSearchParams, useRouter } from "expo-router";
 import GameScreenInner from "./game/GameScreenInner";
 import bg from "../assets/background.png";
-import { t } from "./lang";
+import { useLanguage } from "../langContext";
 
 export default function GameRoute() {
   const params = useLocalSearchParams();
   const router = useRouter();
+  const { t } = useLanguage();
 
   const leagueId = params.leagueId ?? "1";
   const difficulty = params.difficulty ?? "easy";
@@ -37,7 +38,7 @@ export default function GameRoute() {
         <View style={styles.container}>
           {/* Vissza gomb */}
           <Pressable style={styles.backBtn} onPress={handleBack}>
-            <Text style={styles.backText}>← {t("back")}</Text>
+            <Text style={styles.backText}>{t("back")}</Text>
           </Pressable>
 
           {/* A teljes játéklogika */}
@@ -73,7 +74,14 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     paddingHorizontal: 20,
     borderRadius: 999,
-    backgroundColor: "#2563eb",
+    backgroundColor: "rgba(15,23,42,0.85)",
+    borderWidth: 1,
+  borderColor: "rgba(148,163,184,0.5)",
+  shadowColor: "#000",
+  shadowOpacity: 0.3,
+  shadowRadius: 5,
+  shadowOffset: { width: 0, height: 2 },
+  elevation: 3,
   },
   backText: {
     color: "white",

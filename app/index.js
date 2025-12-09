@@ -9,76 +9,115 @@ import {
   Pressable,
   StyleSheet,
   ImageBackground,
+  Modal,  
 } from "react-native";
 import { useRouter } from "expo-router";
 import logo from "../assets/logo.png";
 import bg from "../assets/background.png"; // <-- háttérkép
-import { t, setLanguage, getLanguage } from "./lang";
+
+import { useLanguage } from "../langContext";
 
 
 
 export default function StartScreen() {
   const router = useRouter();
   const [langMenuOpen, setLangMenuOpen] = useState(false);
-  const [lang, setLang] = useState(getLanguage());
+  const [showScoring, setShowScoring] = useState(false);
+  const { lang, setLang, t } = useLanguage();
 
-  const handleStart = () => {
-    router.push("/leagues");
-  };
-
-  const changeLang = (code) => {
-    setLanguage(code);
-    setLang(code);
+  const changeLang = async (code) => {
+    await setLang(code);
     setLangMenuOpen(false);
   };
+
+  const handleStart = () => {
+  router.push("/leagues");
+};
+
+
 
   return (
     <ImageBackground source={bg} resizeMode="cover" style={styles.bg}>
       <SafeAreaView style={styles.safe}>
-        <StatusBar hidden={true} />
+    <StatusBar hidden={true} />
 
-        {/* nyelvválasztó a jobb felső sarokban */}
-        <View style={styles.langWrapper}>
-          <Pressable
-            onPress={() => setLangMenuOpen((v) => !v)}
-            style={styles.langButton}
-          >
-            <Text style={styles.langButtonText}>
-              {lang === "hu" ? "HU" : lang === "de" ? "DE" : "EN"}
-            </Text>
-          </Pressable>
+    {/* ? gomb bal felső sarokban */}
+    <View style={styles.helpWrapper}>
+      <Pressable
+        onPress={() => setShowScoring(true)}
+        style={styles.helpButton}
+      >
+        <Text style={styles.helpButtonText}>?</Text>
+      </Pressable>
+    </View>
 
-          {langMenuOpen && (
-            <View style={styles.langMenu}>
-              <Pressable onPress={() => changeLang("en")} style={styles.langItem}>
-                <Text style={styles.langItemText}>English</Text>
-              </Pressable>
-              <Pressable onPress={() => changeLang("hu")} style={styles.langItem}>
-                <Text style={styles.langItemText}>Magyar</Text>
-              </Pressable>
-              <Pressable onPress={() => changeLang("de")} style={styles.langItem}>
-                <Text style={styles.langItemText}>Deutsch</Text>
-              </Pressable>
-            </View>
-          )}
-        </View>
+    {/* nyelvválasztó jobb felső sarokban */}
+    {/* nyelvválasztó jobb felső sarokban */}
+<View style={styles.langWrapper}>
+  <Pressable
+    onPress={() => setLangMenuOpen((v) => !v)}
+    style={styles.langButton}
+  >
+    <Text style={styles.langButtonText}>
+      {lang === "hu" ? "HU" : lang === "de" ? "DE" : "EN"}
+    </Text>
+  </Pressable>
 
-        <View style={styles.root}>
-          <Image source={logo} style={styles.logo} resizeMode="contain" />
-        </View>
+  {langMenuOpen && (
+    <View style={styles.langMenu}>
+      <Pressable onPress={() => changeLang("en")} style={styles.langItem}>
+        <Text style={styles.langItemText}>English</Text>
+      </Pressable>
+      <Pressable onPress={() => changeLang("hu")} style={styles.langItem}>
+        <Text style={styles.langItemText}>Magyar</Text>
+      </Pressable>
+      <Pressable onPress={() => changeLang("de")} style={styles.langItem}>
+        <Text style={styles.langItemText}>Deutsch</Text>
+      </Pressable>
+    </View>
+  )}
+</View>
 
-        <View style={styles.startWrapper}>
-          <Pressable
-            onPress={handleStart}
-            style={({ pressed }) => [
-              styles.button,
-              pressed && styles.buttonPressed,
-            ]}
-          >
-            <Text style={styles.buttonText}>Start</Text>
-          </Pressable>
-        </View>
-      </SafeAreaView>
+
+    <View style={styles.root}>
+      <Image source={logo} style={styles.logo} resizeMode="contain" />
+    </View>
+
+    <View style={styles.startWrapper}>
+      <Pressable
+        onPress={handleStart}
+        style={({ pressed }) => [
+          styles.button,
+          pressed && styles.buttonPressed,
+        ]}
+      >
+        <Text style={styles.buttonText}>Start</Text>
+      </Pressable>
+    </View>
+  </SafeAreaView>
+      <Modal
+  visible={showScoring}
+  transparent
+  animationType="fade"
+  onRequestClose={() => setShowScoring(false)}
+>
+  <View style={styles.modalWrapper}>
+    <View style={styles.modalContent}>
+      <Text style={styles.modalTitle}>{t("scoring_title")}</Text>
+      <Text style={styles.modalText}>{t("scoring_line1")}</Text>
+      <Text style={styles.modalText}>{t("scoring_line2")}</Text>
+      <Text style={styles.modalText}>{t("scoring_line3")}</Text>
+
+      <Pressable
+        onPress={() => setShowScoring(false)}
+        style={styles.modalButton}
+      >
+        <Text style={styles.modalButtonText}>{t("close")}</Text>
+      </Pressable>
+    </View>
+  </View>
+</Modal>
+
     </ImageBackground>
   );
 }
@@ -90,7 +129,7 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: "center",
     justifyContent: "flex-start",
-    paddingTop: 40,
+    paddingTop: 10,
   },
   startWrapper: {
     position: "absolute",
@@ -102,7 +141,7 @@ const styles = StyleSheet.create({
   logo: {
     width: 550,
     maxWidth: "90%",
-    height: 160,
+    height: 200,
     marginBottom: 70,
   },
   button: {
@@ -129,8 +168,8 @@ const styles = StyleSheet.create({
   // nyelvválasztó
   langWrapper: {
     position: "absolute",
-    top: 16,
-    right: 16,
+    top: 20,
+    right: 20,
     alignItems: "flex-end",
     zIndex: 999,
   },
@@ -143,7 +182,7 @@ const styles = StyleSheet.create({
   langButtonText: {
     color: "#e5e7eb",
     fontWeight: "600",
-    fontSize: 14,
+    fontSize: 20,
   },
   langMenu: {
     marginTop: 4,
@@ -159,4 +198,75 @@ const styles = StyleSheet.create({
     color: "#e5e7eb",
     fontSize: 14,
   },
+    infoButton: {
+    marginBottom: 16,
+    paddingVertical: 8,
+    paddingHorizontal: 20,
+    borderRadius: 999,
+    backgroundColor: "rgba(15,23,42,0.9)",
+  },
+  infoButtonText: {
+    color: "#e5e7eb",
+    fontSize: 20,
+    fontWeight: "500",
+  },
+
+  modalWrapper: {
+  flex: 1,
+  justifyContent: "center",
+  alignItems: "center",
+  // NINCS backgroundColor -> teljesen átlátszó
+},
+modalContent: {
+  width: "80%",
+  maxWidth: 320,
+  padding: 20,
+  borderRadius: 20,
+  backgroundColor: "rgba(15,23,42,0.9)", // csak a doboz fekete
+},
+  modalTitle: {
+    fontSize: 20,
+    fontWeight: "700",
+    marginBottom: 8,
+    color: "#e5e7eb",
+    textAlign: "center",    // <- ez igazítja középre a szöveget
+  alignSelf: "center",
+  },
+  modalText: {
+    fontSize: 14,
+    color: "#e5e7eb",
+    marginBottom: 4,
+  },
+  modalButton: {
+    marginTop: 12,
+    alignSelf: "center",
+    paddingVertical: 8,
+    paddingHorizontal: 18,
+    borderRadius: 999,
+    backgroundColor: "#3b82f6",
+  },
+  modalButtonText: {
+    color: "white",
+    fontWeight: "600",
+  },
+
+  helpWrapper: {
+  position: "absolute",
+  top: 16,
+  left: 16,
+  zIndex: 999,
+},
+helpButton: {
+  width: 32,
+  height: 32,
+  borderRadius: 16,
+  backgroundColor: "rgba(15,23,42,0.9)",
+  alignItems: "center",
+  justifyContent: "center",
+},
+helpButtonText: {
+  color: "#e5e7eb",
+  fontSize: 18,
+  fontWeight: "700",
+},
 });

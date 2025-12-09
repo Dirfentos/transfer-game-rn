@@ -26,6 +26,10 @@ const translations = {
     yes_start: "Igen, indítsd!",
     cancel: "Mégse",
     record: "Rekord",
+    scoring_title: "Pontozás",
+    scoring_line1: "Minden helyes találatért 100 alap pont jár.",
+    scoring_line2: "Ehhez jön bónusz pont, ha 15 másodpercen belül kitalálod a játékost.",
+    scoring_line3: "A bónusz 150 ponttal indul, és minden eltelt másodperccel 10 ponttal csökken(pl. 5 mp → 100 bónusz, 0 mp → 150 bónusz).",
   },
   en: {
     back: "Back",
@@ -52,6 +56,10 @@ const translations = {
     yes_start: "Yes, start!",
     cancel: "Cancel",
     record: "Record",
+    scoring_title: "Point System",
+    scoring_line1: "Correct answer gives 100 base points.",
+    scoring_line2: "You can earn up to 150 bonus points if you answer within 15 seconds.",
+    scoring_line3: "The bonus drops by 10 points every second (e.g. 5 seconds → 100 bonus, 0 seconds → 150 bonus).",
   },
 
   de: {
@@ -79,21 +87,30 @@ const translations = {
     yes_start: "Ja, starten!",
     cancel: "Abbrechen",
     record: "Rekord",
+    scoring_title: "Punktesystem",
+    scoring_line1: "Eine richtige Antwort bringt 100 Basispunkte.",
+    scoring_line2: "Du kannst bis zu 150 Bonuspunkte erhalten, wenn du innerhalb von 15 Sekunden antwortest.",
+    scoring_line3: "Der Bonus verringert sich jede Sekunde um 10 Punkte (z.B. 5 Sekunden → 100 Bonuspunkte, 0 Sekunden → 150 Bonuspunkte).",
   }
 };
 
 let currentLang = "en";
 
-export const t = (key) => translations[currentLang][key] ?? key;
+// Alap fordító függvény – kap opcionális lang paramétert
+export const tCore = (key, lang = currentLang) =>
+  translations[lang]?.[key] ?? key;
 
+// Jelenlegi nyelv leolvasása
 export const getLanguage = () => currentLang;
 
+// Nyelv beállítása + mentés
 export async function setLanguage(lang) {
   if (!translations[lang]) return;
   currentLang = lang;
   await AsyncStorage.setItem("appLanguage", lang);
 }
 
+// Nyelv inicializálása induláskor
 export async function initLanguage() {
   const saved = await AsyncStorage.getItem("appLanguage");
   if (saved && translations[saved]) {
@@ -102,3 +119,4 @@ export async function initLanguage() {
     currentLang = "en";
   }
 }
+
