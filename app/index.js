@@ -128,21 +128,22 @@ const styles = StyleSheet.create({
   root: {
     flex: 1,
     alignItems: "center",
-    justifyContent: "flex-start",
-    paddingTop: 10,
+    justifyContent: "center",
+    paddingTop: -40,
   },
   startWrapper: {
     position: "absolute",
     left: 0,
     right: 0,
-    bottom: 40,
+    bottom: 80,
     alignItems: "center",
   },
   logo: {
     width: 550,
     maxWidth: "90%",
-    height: 200,
-    marginBottom: 70,
+    height: 300,
+    marginBottom: 40,
+    marginTop: -350,
   },
   button: {
     paddingVertical: 32,
@@ -172,6 +173,7 @@ const styles = StyleSheet.create({
     right: 20,
     alignItems: "flex-end",
     zIndex: 999,
+    marginTop: 20,
   },
   langButton: {
     paddingVertical: 6,
@@ -255,10 +257,11 @@ modalContent: {
   top: 16,
   left: 16,
   zIndex: 999,
+  marginTop: 20,
 },
 helpButton: {
-  width: 32,
-  height: 32,
+  width: 40,
+  height: 40,
   borderRadius: 16,
   backgroundColor: "rgba(15,23,42,0.9)",
   alignItems: "center",
@@ -266,7 +269,7 @@ helpButton: {
 },
 helpButtonText: {
   color: "#e5e7eb",
-  fontSize: 18,
+  fontSize: 20,
   fontWeight: "700",
 },
 });

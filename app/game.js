@@ -14,6 +14,7 @@ import GameScreenInner from "./game/GameScreenInner";
 import bg from "../assets/background.png";
 import { useLanguage } from "../langContext";
 
+// app/game.js
 export default function GameRoute() {
   const params = useLocalSearchParams();
   const router = useRouter();
@@ -34,23 +35,18 @@ export default function GameRoute() {
     <ImageBackground source={bg} style={styles.bg} resizeMode="cover">
       <SafeAreaView style={styles.safe}>
         <StatusBar hidden={true} />
-
         <View style={styles.container}>
-          {/* Vissza gomb */}
-          <Pressable style={styles.backBtn} onPress={handleBack}>
-            <Text style={styles.backText}>{t("back")}</Text>
-          </Pressable>
-
-          {/* A teljes játéklogika */}
           <GameScreenInner
             leagueId={String(leagueId)}
             difficulty={String(difficulty)}
+            onBack={handleBack}   // <-- ÚJ
           />
         </View>
       </SafeAreaView>
     </ImageBackground>
   );
 }
+
 
 const styles = StyleSheet.create({
   bg: {
@@ -68,7 +64,7 @@ const styles = StyleSheet.create({
   },
   backBtn: {
     position: "absolute",
-    top: 20,
+    top: 40,
     left: 20,
     zIndex: 999,
     paddingVertical: 10,

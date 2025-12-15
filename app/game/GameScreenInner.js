@@ -1,8 +1,10 @@
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import { useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import {
   ActivityIndicator,
+  Image,
   Keyboard,
   Modal,
   Platform,
@@ -14,6 +16,7 @@ import {
   View,
 } from "react-native";
 import { fetchRound, fetchSuggestions, submitGuess } from "../../api";
+import transferIcon from "../../assets/transfer_icon.png";
 import { useLanguage } from "../../langContext";
 
 
@@ -50,6 +53,7 @@ const isNameMatch = (expectedFullName, guess) => {
 };
 
 export default function GameScreenInner({ leagueId, difficulty }) {
+  const router = useRouter();
   const [loading, setLoading] = useState(true);
   const [round, setRound] = useState(null);
   const [guess, setGuess] = useState("");
@@ -148,6 +152,14 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   useEffect(() => {
     return () => stopTimer();
   }, []);
+
+  const handleBack = () => {
+    if (router.canGoBack && router.canGoBack()) {
+      router.back();
+    } else {
+      router.replace("/leagues");
+    }
+  };
 
   // ----- Round betöltés -----
   const loadRound = async (retry = 0) => {
@@ -268,16 +280,29 @@ if (newScore > currentHigh) {
     }
 
     debounceRef.current = setTimeout(async () => {
-      try {
-        const data = await fetchSuggestions(q, leagueId, difficulty);
-        setSuggestions(data);
-        setOpenSug(true);
-      } catch (err) {
-        console.log("suggestions error", err);
-        setSuggestions([]);
-        setOpenSug(false);
-      }
-    }, 300);
+  try {
+    const data = await fetchSuggestions(q, leagueId, difficulty);
+
+    // ha csak egy találat van, és pont ugyanaz, mint amit beírtál,
+    // akkor ne mutassuk a legördülőt
+    if (
+      data.length === 1 &&
+      data[0].name.toLowerCase().trim() === q.toLowerCase()
+    ) {
+      setSuggestions([]);
+      setOpenSug(false);
+      return;
+    }
+
+    setSuggestions(data);
+    setOpenSug(data.length > 0);
+  } catch (err) {
+    console.log("suggestions error", err);
+    setSuggestions([]);
+    setOpenSug(false);
+  }
+}, 300);
+
 
     return () => {
       if (debounceRef.current) {
@@ -328,10 +353,18 @@ if (newScore > currentHigh) {
   return (
     <View
       style={[
-        styles.root,
-        { transform: [{ translateY: -keyboardOffset }] },
+        styles.root
       ]}
     >
+    <Pressable
+                onPress={handleBack}
+                style={({ pressed }) => [
+                  styles.backButton,
+                  pressed && styles.backButtonPressed,
+                ]}
+              >
+                <Text style={styles.backButtonText}>{t("back")}</Text>
+              </Pressable>
       {/* Idő + pontszám buborékok */}
       <View style={styles.topRightInfo}>
         <View
@@ -356,9 +389,21 @@ if (newScore > currentHigh) {
       <View style={styles.box}>
         <Text style={styles.boxTitle}>{t("game_ask")}?</Text>
 
-        <Text style={styles.transferText}>
-          {round.teams.map((t) => t.name).join(" \u2192 ")}
-        </Text>
+        <View style={styles.transferRow}>
+  {round.teams.map((t, idx) => (
+    <View key={t.id ?? t.name + idx} style={styles.transferItem}>
+      {idx > 0 && (
+        <Image
+          source={transferIcon}
+          style={styles.transferIcon}
+          resizeMode="contain"
+        />
+      )}
+      <Text style={styles.transferText}>{t.name}</Text>
+    </View>
+  ))}
+</View>
+
 
         {/* Input + autocomplete */}
         <View style={styles.form}>
@@ -367,12 +412,12 @@ if (newScore > currentHigh) {
               value={guess}
               disableFullscreenUI={true}
               onChangeText={(text) => setGuess(text)}
-              onFocus={() => {
-                if (suggestions.length > 0) setOpenSug(true);
-              }}
-              onBlur={() => {
-                setTimeout(() => setOpenSug(false), 150);
-              }}
+              // onFocus={() => {
+              //   if (suggestions.length > 0) setOpenSug(true);
+              // }}
+              // onBlur={() => {
+              //   // setTimeout(() => setOpenSug(false), 150);
+              // }}
               placeholder={t("placeholder")}
               editable={!isGuessDisabled}
               style={[
@@ -395,9 +440,11 @@ if (newScore > currentHigh) {
           <Pressable
             key={s.id ?? s.name + idx}
             onPress={() => {
-              setGuess(s.name);
-              setOpenSug(false);
+              Keyboard.dismiss();     // 1) billentyűzet bezár
+              setGuess(s.name);       // 2) név beírása
+              setOpenSug(false); 
             }}
+
             style={styles.suggestionItem}
           >
             <Text style={styles.suggestionText}>{s.name}</Text>
@@ -411,9 +458,7 @@ if (newScore > currentHigh) {
           </View>
         </View>
 
-        {timeLeft === 0 && !result && (
-          <Text style={styles.timeUpText}>⏰ {t("time_is_up")}</Text>
-        )}
+        
       </View>
 
       {/* Gombok a box alatt */}
@@ -441,6 +486,7 @@ if (newScore > currentHigh) {
         <Modal
           visible
           transparent
+          statusBarTranslucent={true}
           animationType="fade"
           onRequestClose={closeResult}
         >
@@ -516,6 +562,7 @@ if (newScore > currentHigh) {
         visible={showConfirmReset}
         transparent
         animationType="fade"
+        statusBarTranslucent={true}
         onRequestClose={() => setShowConfirmReset(false)}
       >
         <View style={styles.modalOverlay}>
@@ -560,9 +607,40 @@ const styles = StyleSheet.create({
     backgroundColor: "transparent",
     alignItems: "center",
     justifyContent: "flex-start",
-    paddingTop: 80,
+    paddingTop: 150,
     paddingBottom: 24,
   },
+  backButton: {
+  position: "absolute",
+  top: 40,              // 20–40 között próbáld ki, mi néz ki jól
+  left: 20,
+  zIndex: 10,
+  flexDirection: "row",
+  alignItems: "center",
+  justifyContent: "center",
+  paddingVertical: 8,
+  paddingHorizontal: 18,
+  borderRadius: 999,
+  backgroundColor: "rgba(15,23,42,0.85)",
+  borderWidth: 1,
+  borderColor: "rgba(148,163,184,0.5)",
+  shadowColor: "#000",
+  shadowOpacity: 0.3,
+  shadowRadius: 5,
+  shadowOffset: { width: 0, height: 2 },
+  elevation: 3,
+},
+  backButtonPressed: {
+    opacity: 0.8,
+    transform: [{ translateY: 1 }],
+  },
+  backButtonText: {
+    color: "white",
+    fontSize: 14,
+    fontWeight: "600",
+    textAlign: "center",
+  },
+
   loaderWrapper: {
     flex: 1,
     backgroundColor: "transparent",
@@ -581,7 +659,7 @@ const styles = StyleSheet.create({
   },
   topRightInfo: {
     position: "absolute",
-    top: 20,
+    top: 40,
     right: 20,
     flexDirection: "row",
     alignItems: "center",
@@ -615,7 +693,7 @@ const styles = StyleSheet.create({
     width: "96%",
     maxWidth: 900,
     padding: 24,
-    marginTop: 8,
+    marginTop: 20,
     marginBottom: 16,
     backgroundColor: "rgba(15,23,42,0.86)",
     borderRadius: 24,
@@ -627,20 +705,40 @@ const styles = StyleSheet.create({
     fontWeight: "700",
     color: "#e5e7eb",
     marginBottom: 10,
-    textAlign: "left",
+    textAlign: "center",
   },
+  
+  transferRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    flexWrap: "wrap",
+    marginBottom: 18,
+  },
+  transferItem: {
+    flexDirection: "row",
+    alignItems: "center",
+    marginHorizontal: 1,
+  },
+  transferIcon: {
+    width: 24,
+    height: 24,
+    marginRight: 1,
+  },
+  // transferText maradhat, csak a marginBottom-ot vedd ki innen,
+  // mert azt már a transferRow kapja:
   transferText: {
     fontSize: 20,
     fontWeight: "500",
     color: "#e5e7eb",
     textAlign: "center",
-    marginBottom: 18,
   },
   form: {
     alignItems: "center",
   },
   inputWrapper: {
     width: "100%",
+    position: "relative",
   },
   input: {
     width: "100%",
@@ -658,13 +756,18 @@ const styles = StyleSheet.create({
     backgroundColor: "#e5e7eb",
   },
   suggestionsContainer: {
-    marginTop: 6,
-    borderRadius: 12,
-    borderWidth: 1,
-    borderColor: "#111827",
-    backgroundColor: "#020817",
-    overflow: "hidden",
-  },
+  marginTop: 6,
+  borderRadius: 12,
+  borderWidth: 1,
+  borderColor: "#111827",
+  backgroundColor: "#020817",
+  overflow: "hidden",
+  position: "absolute",  // <- fontos
+  top: 44,               // input alá igazítva (próbáld ki, mennyi jó)
+  left: 0,
+  right: 0,
+  zIndex: 20,
+},
   suggestionItem: {
     paddingVertical: 8,
     paddingHorizontal: 12,
