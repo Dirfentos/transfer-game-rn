@@ -1,2621 +1,5238 @@
 {
-    "players": [
-        {
-            "id": 1,
-            "name": "Kepa",
-            "difficulty": "easy"
-        },
-        {
-            "id": 2,
-            "name": "David Raya",
-            "difficulty": "easy"
-        },
-        {
-            "id": 3,
-            "name": "William Saliba",
-            "difficulty": "easy"
-        },
-        {
-            "id": 4,
-            "name": "Ben White",
-            "difficulty": "medium"
-        },
-        {
-            "id": 5,
-            "name": "Gabriel",
-            "difficulty": "easy"
-        },
-        {
-            "id": 6,
-            "name": "Jurrien Timber",
-            "difficulty": "medium"
-        },
-        {
-            "id": 7,
-            "name": "Piero Hincapie",
-            "difficulty": "medium"
-        },
-        {
-            "id": 8,
-            "name": "Riccardo Calafiori",
-            "difficulty": "medium"
-        },
-        {
-            "id": 9,
-            "name": "Martin Odegaard",
-            "difficulty": "easy"
-        },
-        {
-            "id": 10,
-            "name": "Mikel Merino",
-            "difficulty": "easy"
-        },
-        {
-            "id": 11,
-            "name": "Martin Zubimendi",
-            "difficulty": "medium"
-        },
-        {
-            "id": 12,
-            "name": "Declan Rice",
-            "difficulty": "easy"
-        },
-        {
-            "id": 13,
-            "name": "Myles Lewis-Skelly",
-            "difficulty": "medium"
-        },
-        {
-            "id": 14,
-            "name": "Ethan Nwaneri",
-            "difficulty": "medium"
-        },
-        {
-            "id": 15,
-            "name": "Bukayo Saka",
-            "difficulty": "easy"
-        },
-        {
-            "id": 16,
-            "name": "Gabriel Jesus",
-            "difficulty": "medium"
-        },
-        {
-            "id": 17,
-            "name": "Gabriel Martinelli",
-            "difficulty": "medium"
-        },
-        {
-            "id": 18,
-            "name": "Leandro Trossard",
-            "difficulty": "medium"
-        },
-        {
-            "id": 19,
-            "name": "Kai Haverz",
-            "difficulty": "easy"
-        },
-        {
-            "id": 20,
-            "name": "Cristhian Mosquera ",
-            "difficulty": "medium"
-        },
-        {
-            "id": 21,
-            "name": "Max Dowman ",
-            "difficulty": "hard"
-        },
-        {
-            "id": 22,
-            "name": "Eberechi Eze ",
-            "difficulty": "medium"
-        },
-        {
-            "id": 23,
-            "name": "Viktor Gyökeres ",
-            "difficulty": "easy"
-        },
-        {
-            "id": 24,
-            "name": "Noni Madueke",
-            "difficulty": "medium"
-        },
-        {
-            "id": 25,
-            "name": "Christian Norgaard ",
-            "difficulty": "hard"
-        },
-        {
-            "id": 26,
-            "name": "Emiliano Martinez",
-            "difficulty": "easy"
-        },
-        {
-            "id": 27,
-            "name": "Marco Bizot",
-            "difficulty": "medium"
-        },
-        {
-            "id": 28,
-            "name": "Matty Cash",
-            "difficulty": "medium"
-        },
-        {
-            "id": 29,
-            "name": "Victor Lindelöf",
-            "difficulty": "easy"
-        },
-        {
-            "id": 30,
-            "name": "Ezri Konsa",
-            "difficulty": "hard"
-        },
-        {
-            "id": 31,
-            "name": "Tyrone Mings",
-            "difficulty": "medium"
-        },
-        {
-            "id": 32,
-            "name": "Lucas Digne",
-            "difficulty": "easy"
-        },
-        {
-            "id": 33,
-            "name": "Pau Torres",
-            "difficulty": "medium"
-        },
-        {
-            "id": 34,
-            "name": "Andres Garcia",
-            "difficulty": "hard"
-        },
-        {
-            "id": 35,
-            "name": "Ian Maatsen",
-            "difficulty": "hard"
-        },
-        {
-            "id": 36,
-            "name": "Lamare Bogarde",
-            "difficulty": "hard"
-        },
-        {
-            "id": 37,
-            "name": "Ross Barkley",
-            "difficulty": "medium"
-        },
-        {
-            "id": 38,
-            "name": "John McGinn",
-            "difficulty": "medium"
-        },
-        {
-            "id": 39,
-            "name": "Youri Tielemans",
-            "difficulty": "easy"
-        },
-        {
-            "id": 40,
-            "name": "Harvey Elliott",
-            "difficulty": "easy"
-        },
-        {
-            "id": 41,
-            "name": "Emiliano Buendia",
-            "difficulty": "medium"
-        },
-        {
-            "id": 42,
-            "name": "Jamaldeen Jimoh-Aloba",
-            "difficulty": "hard"
-        },
-        {
-            "id": 43,
-            "name": "Amadou Onana",
-            "difficulty": "medium"
-        },
-        {
-            "id": 44,
-            "name": "Boubacar Kamara",
-            "difficulty": "hard"
-        },
-        {
-            "id": 45,
-            "name": "Ollie Watkins",
-            "difficulty": "easy"
-        },
-        {
-            "id": 46,
-            "name": "Donyell Malen",
-            "difficulty": "medium"
-        },
-        {
-            "id": 47,
-            "name": "Jadon Sancho",
-            "difficulty": "easy"
-        },
-        {
-            "id": 48,
-            "name": "Morgan Rogers",
-            "difficulty": "hard"
-        },
-        {
-            "id": 49,
-            "name": "Evann Guessand",
-            "difficulty": "hard"
-        },
-        {
-            "id": 50,
-            "name": "Djordje Petrovic",
-            "difficulty": "medium"
-        },
-        {
-            "id": 51,
-            "name": "Will Dennis",
-            "difficulty": "hard"
-        },
-        {
-            "id": 52,
-            "name": "Adam Smith",
-            "difficulty": "easy"
-        },
-        {
-            "id": 53,
-            "name": "Julian Araujo",
-            "difficulty": "medium"
-        },
-        {
-            "id": 54,
-            "name": "Marcos Senesi",
-            "difficulty": "medium"
-        },
-        {
-            "id": 55,
-            "name": "Adrien Truffert",
-            "difficulty": "hard"
-        },
-        {
-            "id": 56,
-            "name": "Julio Soler",
-            "difficulty": "medium"
-        },
-        {
-            "id": 57,
-            "name": "Bafodé Diakité",
-            "difficulty": "medium"
-        },
-        {
-            "id": 58,
-            "name": "Alex Jimenez",
-            "difficulty": "medium"
-        },
-        {
-            "id": 59,
-            "name": "James Hill",
-            "difficulty": "medium"
-        },
-        {
-            "id": 60,
-            "name": "Lewis Cook",
-            "difficulty": "medium"
-        },
-        {
-            "id": 61,
-            "name": "Ryan Christie",
-            "difficulty": "hard"
-        },
-        {
-            "id": 62,
-            "name": "Alex Scott",
-            "difficulty": "medium"
-        },
-        {
-            "id": 63,
-            "name": "Tyler Adams",
-            "difficulty": "easy"
-        },
-        {
-            "id": 64,
-            "name": "Marcus Tavernier",
-            "difficulty": "easy"
-        },
-        {
-            "id": 65,
-            "name": "David Brooks",
-            "difficulty": "medium"
-        },
-        {
-            "id": 66,
-            "name": "Evanilson",
-            "difficulty": "easy"
-        },
-        {
-            "id": 67,
-            "name": "Ben Gannon-Doak",
-            "difficulty": "hard"
-        },
-        {
-            "id": 68,
-            "name": "Justin Kluivert",
-            "difficulty": "easy"
-        },
-        {
-            "id": 69,
-            "name": "Antoine Semenyo",
-            "difficulty": "easy"
-        },
-        {
-            "id": 70,
-            "name": "Amine Adli",
-            "difficulty": "hard"
-        },
-        {
-            "id": 71,
-            "name": "Eli Kroupi",
-            "difficulty": "hard"
-        },
-        {
-            "id": 72,
-            "name": "Enes Ünal",
-            "difficulty": "medium"
-        },
-        {
-            "id": 73,
-            "name": "Remy Rees-Dottin",
-            "difficulty": "hard"
-        },
-        {
-            "id": 74,
-            "name": "Caoimhín Kelleher",
-            "difficulty": "medium"
-        },
-        {
-            "id": 75,
-            "name": "Hákon Valdimarsson",
-            "difficulty": "hard"
-        },
-        {
-            "id": 76,
-            "name": "Aaron Hickey",
-            "difficulty": "hard"
-        },
-        {
-            "id": 77,
-            "name": "Rico Henry",
-            "difficulty": "hard"
-        },
-        {
-            "id": 78,
-            "name": "Sepp van den Berg",
-            "difficulty": "hard"
-        },
-        {
-            "id": 79,
-            "name": "Ethan Pinnock",
-            "difficulty": "medium"
-        },
-        {
-            "id": 80,
-            "name": "Kristoffer Ajer",
-            "difficulty": "medium"
-        },
-        {
-            "id": 81,
-            "name": "Nathan Collins",
-            "difficulty": "medium"
-        },
-        {
-            "id": 82,
-            "name": "Michael Kayode",
-            "difficulty": "hard"
-        },
-        {
-            "id": 83,
-            "name": "Benjamin Arthur",
-            "difficulty": "hard"
-        },
-        {
-            "id": 84,
-            "name": "Jordan Henderson",
-            "difficulty": "easy"
-        },
-        {
-            "id": 85,
-            "name": "Kevin Schade",
-            "difficulty": "easy"
-        },
-        {
-            "id": 86,
-            "name": "Mathias Jensen",
-            "difficulty": "medium"
-        },
-        {
-            "id": 87,
-            "name": "Romelle Donovan",
-            "difficulty": "medium"
-        },
-        {
-            "id": 88,
-            "name": "Fábio Carvalho",
-            "difficulty": "medium"
-        },
-        {
-            "id": 89,
-            "name": "Frank Onyeka",
-            "difficulty": "hard"
-        },
-        {
-            "id": 90,
-            "name": "Antoni Milambo",
-            "difficulty": "hard"
-        },
-        {
-            "id": 91,
-            "name": "Yehor Yarmolyuk",
-            "difficulty": "medium"
-        },
-        {
-            "id": 92,
-            "name": "Keane Lewis-Potter",
-            "difficulty": "medium"
-        },
-        {
-            "id": 93,
-            "name": "Mikkel Damsgaard",
-            "difficulty": "easy"
-        },
-        {
-            "id": 94,
-            "name": "Myles Peart-Harris",
-            "difficulty": "medium"
-        },
-        {
-            "id": 95,
-            "name": "Yunus Emre Konak",
-            "difficulty": "hard"
-        },
-        {
-            "id": 96,
-            "name": "Vitaly Janelt",
-            "difficulty": "hard"
-        },
-        {
-            "id": 97,
-            "name": "Paris Maghoma",
-            "difficulty": "medium"
-        },
-        {
-            "id": 98,
-            "name": "Reiss Nelson",
-            "difficulty": "easy"
-        },
-        {
-            "id": 99,
-            "name": "Igor Thiago",
-            "difficulty": "medium"
-        },
-        {
-            "id": 100,
-            "name": "Dango Ouattara",
-            "difficulty": "medium"
-        },
-        {
-            "id": 101,
-            "name": "Gustavo Nunes",
-            "difficulty": "medium"
-        },
-        {
-            "id": 102,
-            "name": "Bart Verbruggen",
-            "difficulty": "medium"
-        },
-        {
-            "id": 103,
-            "name": "Jason Steele",
-            "difficulty": "easy"
-        },
-        {
-            "id": 104,
-            "name": "Adam Webster",
-            "difficulty": "medium"
-        },
-        {
-            "id": 105,
-            "name": "Lewis Dunk",
-            "difficulty": "medium"
-        },
-        {
-            "id": 106,
-            "name": "Jan Paul van Hecke",
-            "difficulty": "hard"
-        },
-        {
-            "id": 107,
-            "name": "Olivier Boscagli",
-            "difficulty": "hard"
-        },
-        {
-            "id": 108,
-            "name": "Ferdi Kadioglu",
-            "difficulty": "hard"
-        },
-        {
-            "id": 109,
-            "name": "Maxim De Cuyper",
-            "difficulty": "medium"
-        },
-        {
-            "id": 110,
-            "name": "Joël Veltman",
-            "difficulty": "medium"
-        },
-        {
-            "id": 111,
-            "name": "Diego Coppola",
-            "difficulty": "hard"
-        },
-        {
-            "id": 112,
-            "name": "Solly March",
-            "difficulty": "medium"
-        },
-        {
-            "id": 113,
-            "name": "Brajan Gruda",
-            "difficulty": "hard"
-        },
-        {
-            "id": 114,
-            "name": "Jack Hinshelwood",
-            "difficulty": "medium"
-        },
-        {
-            "id": 115,
-            "name": "Carlos Baleba",
-            "difficulty": "medium"
-        },
-        {
-            "id": 116,
-            "name": "James Milner",
-            "difficulty": "easy"
-        },
-        {
-            "id": 117,
-            "name": "Kaoru Mitoma",
-            "difficulty": "easy"
-        },
-        {
-            "id": 118,
-            "name": "Diego Gómez",
-            "difficulty": "medium"
-        },
-        {
-            "id": 119,
-            "name": "Yasin Ayari",
-            "difficulty": "hard"
-        },
-        {
-            "id": 120,
-            "name": "Mats Wieffer",
-            "difficulty": "hard"
-        },
-        {
-            "id": 121,
-            "name": "Harry Howell",
-            "difficulty": "medium"
-        },
-        {
-            "id": 122,
-            "name": "Stefanos Tzimas",
-            "difficulty": "medium"
-        },
-        {
-            "id": 123,
-            "name": "Georginio Rutter",
-            "difficulty": "hard"
-        },
-        {
-            "id": 124,
-            "name": "Yankuba Minteh",
-            "difficulty": "hard"
-        },
-        {
-            "id": 125,
-            "name": "Tom Watson",
-            "difficulty": "medium"
-        },
-        {
-            "id": 126,
-            "name": "Danny Welbeck",
-            "difficulty": "easy"
-        },
-        {
-            "id": 127,
-            "name": "Charalampos Kostoulas",
-            "difficulty": "medium"
-        },
-        {
-            "id": 128,
-            "name": "Martin Dubravka",
-            "difficulty": "medium"
-        },
-        {
-            "id": 129,
-            "name": "Max Weiss",
-            "difficulty": "medium"
-        },
-        {
-            "id": 130,
-            "name": "Kyle Walker",
-            "difficulty": "easy"
-        },
-        {
-            "id": 131,
-            "name": "Quilindschy Hartman",
-            "difficulty": "hard"
-        },
-        {
-            "id": 132,
-            "name": "Joe Worrall",
-            "difficulty": "hard"
-        },
-        {
-            "id": 133,
-            "name": "Maxime Esteve",
-            "difficulty": "hard"
-        },
-        {
-            "id": 134,
-            "name": "Axel Tuanzebe",
-            "difficulty": "medium"
-        },
-        {
-            "id": 135,
-            "name": "Bashir Humphreys",
-            "difficulty": "medium"
-        },
-        {
-            "id": 136,
-            "name": "Connor Roberts",
-            "difficulty": "hard"
-        },
-        {
-            "id": 137,
-            "name": "Hjalmar Ekdal",
-            "difficulty": "hard"
-        },
-        {
-            "id": 138,
-            "name": "Oliver Sonne",
-            "difficulty": "medium"
-        },
-        {
-            "id": 139,
-            "name": "Lucas Pires",
-            "difficulty": "hard"
-        },
-        {
-            "id": 140,
-            "name": "Jordan Beyer",
-            "difficulty": "hard"
-        },
-        {
-            "id": 141,
-            "name": "Hannes Delcroix",
-            "difficulty": "medium"
-        },
-        {
-            "id": 142,
-            "name": "Lesley Ugochukwu",
-            "difficulty": "medium"
-        },
-        {
-            "id": 143,
-            "name": "Florentino",
-            "difficulty": "medium"
-        },
-        {
-            "id": 144,
-            "name": "Zian Flemming",
-            "difficulty": "hard"
-        },
-        {
-            "id": 145,
-            "name": "Josh Cullen",
-            "difficulty": "medium"
-        },
-        {
-            "id": 146,
-            "name": "Hannibal Mejbri",
-            "difficulty": "hard"
-        },
-        {
-            "id": 147,
-            "name": "Josh Laurent",
-            "difficulty": "hard"
-        },
-        {
-            "id": 148,
-            "name": "Jacob Bruun Larsen",
-            "difficulty": "hard"
-        },
-        {
-            "id": 149,
-            "name": "Lyle Foster",
-            "difficulty": "hard"
-        },
-        {
-            "id": 150,
-            "name": "Marcus Edwards",
-            "difficulty": "medium"
-        },
-        {
-            "id": 151,
-            "name": "Jaidon Anthony",
-            "difficulty": "hard"
-        },
-        {
-            "id": 152,
-            "name": "Loum Tchaouna",
-            "difficulty": "medium"
-        },
-        {
-            "id": 153,
-            "name": "Zeki Amdouni",
-            "difficulty": "medium"
-        },
-        {
-            "id": 154,
-            "name": "Armando Broja",
-            "difficulty": "medium"
-        },
-        {
-            "id": 155,
-            "name": "Mike Trésor",
-            "difficulty": "hard"
-        },
-        {
-            "id": 156,
-            "name": "Jaydon Banel",
-            "difficulty": "hard"
-        },
-        {
-            "id": 157,
-            "name": "Ashley Barnes",
-            "difficulty": "medium"
-        },
-        {
-            "id": 158,
-            "name": "Enock Agyei",
-            "difficulty": "medium"
-        },
-        {
-            "id": 159,
-            "name": "Robert Sanchez",
-            "difficulty": "easy"
-        },
-        {
-            "id": 160,
-            "name": "Filip Jörgensen",
-            "difficulty": "medium"
-        },
-        {
-            "id": 161,
-            "name": "Marc Cucurella",
-            "difficulty": "easy"
-        },
-        {
-            "id": 162,
-            "name": "Tosin Adarabioyo",
-            "difficulty": "hard"
-        },
-        {
-            "id": 163,
-            "name": "Benoit Badiashile",
-            "difficulty": "medium"
-        },
-        {
-            "id": 164,
-            "name": "Levi Colwill",
-            "difficulty": "medium"
-        },
-        {
-            "id": 165,
-            "name": "Jorrel Hato",
-            "difficulty": "easy"
-        },
-        {
-            "id": 166,
-            "name": "Reece James",
-            "difficulty": "easy"
-        },
-        {
-            "id": 167,
-            "name": "Trevoh Chalobah",
-            "difficulty": "medium"
-        },
-        {
-            "id": 168,
-            "name": "Malo Gusto",
-            "difficulty": "medium"
-        },
-        {
-            "id": 169,
-            "name": "Wesley Fofana",
-            "difficulty": "medium"
-        },
-        {
-            "id": 170,
-            "name": "Josh Acheampong",
-            "difficulty": "medium"
-        },
-        {
-            "id": 171,
-            "name": "Enzo Fernandez",
-            "difficulty": "easy"
-        },
-        {
-            "id": 172,
-            "name": "Cole Palmer",
-            "difficulty": "easy"
-        },
-        {
-            "id": 173,
-            "name": "Dário Essugo",
-            "difficulty": "hard"
-        },
-        {
-            "id": 174,
-            "name": "Andrey Santos",
-            "difficulty": "medium"
-        },
-        {
-            "id": 175,
-            "name": "Moises Caicedo",
-            "difficulty": "easy"
-        },
-        {
-            "id": 176,
-            "name": "Facundo Buonanotte",
-            "difficulty": "hard"
-        },
-        {
-            "id": 177,
-            "name": "Romeo Lavia",
-            "difficulty": "medium"
-        },
-        {
-            "id": 178,
-            "name": "Pedro Neto",
-            "difficulty": "easy"
-        },
-        {
-            "id": 179,
-            "name": "Liam Delap",
-            "difficulty": "easy"
-        },
-        {
-            "id": 180,
-            "name": "Jamie Gittens",
-            "difficulty": "medium"
-        },
-        {
-            "id": 181,
-            "name": "Joao Pedro",
-            "difficulty": "medium"
-        },
-        {
-            "id": 182,
-            "name": "Tyrique George",
-            "difficulty": "hard"
-        },
-        {
-            "id": 183,
-            "name": "Marc Guiu",
-            "difficulty": "medium"
-        },
-        {
-            "id": 184,
-            "name": "Estevao",
-            "difficulty": "medium"
-        },
-        {
-            "id": 185,
-            "name": "Alejandro Garnacho",
-            "difficulty": "easy"
-        },
-        {
-            "id": 186,
-            "name": "Dean Henderson",
-            "difficulty": "medium"
-        },
-        {
-            "id": 187,
-            "name": "Remi Matthews",
-            "difficulty": "medium"
-        },
-        {
-            "id": 188,
-            "name": "Daniel Munoz",
-            "difficulty": "medium"
-        },
-        {
-            "id": 189,
-            "name": "Tyrick Mitchell",
-            "difficulty": "medium"
-        },
-        {
-            "id": 190,
-            "name": "Maxence Lacroix",
-            "difficulty": "easy"
-        },
-        {
-            "id": 191,
-            "name": "Marc Guehi",
-            "difficulty": "easy"
-        },
-        {
-            "id": 192,
-            "name": "Nathaniel Clyne",
-            "difficulty": "easy"
-        },
-        {
-            "id": 193,
-            "name": "Jaydee Canvot",
-            "difficulty": "hard"
-        },
-        {
-            "id": 194,
-            "name": "Borna Sosa",
-            "difficulty": "medium"
-        },
-        {
-            "id": 195,
-            "name": "Chris Richards",
-            "difficulty": "medium"
-        },
-        {
-            "id": 196,
-            "name": "Chadi Riad",
-            "difficulty": "medium"
-        },
-        {
-            "id": 197,
-            "name": "Caleb Kporha",
-            "difficulty": "hard"
-        },
-        {
-            "id": 198,
-            "name": "Jefferson Lerma",
-            "difficulty": "hard"
-        },
-        {
-            "id": 199,
-            "name": "Yeremy Pino",
-            "difficulty": "hard"
-        },
-        {
-            "id": 200,
-            "name": "Christantus Uche",
-            "difficulty": "hard"
-        },
-        {
-            "id": 201,
-            "name": "Daichi Kamada",
-            "difficulty": "medium"
-        },
-        {
-            "id": 202,
-            "name": "Will Hughes",
-            "difficulty": "hard"
-        },
-        {
-            "id": 203,
-            "name": "Adam Wharton",
-            "difficulty": "hard"
-        },
-        {
-            "id": 204,
-            "name": "Romain Esse",
-            "difficulty": "hard"
-        },
-        {
-            "id": 205,
-            "name": "Cheick Doucoure",
-            "difficulty": "medium"
-        },
-        {
-            "id": 206,
-            "name": "Naouirou Ahamada",
-            "difficulty": "hard"
-        },
-        {
-            "id": 207,
-            "name": "Justin Devenny",
-            "difficulty": "hard"
-        },
-        {
-            "id": 208,
-            "name": "Ismaila Sarr",
-            "difficulty": "easy"
-        },
-        {
-            "id": 209,
-            "name": "Eddie Nketiah",
-            "difficulty": "easy"
-        },
-        {
-            "id": 210,
-            "name": "Jean-Philippe Mateta",
-            "difficulty": "medium"
-        },
-        {
-            "id": 211,
-            "name": "Jordan Pickford",
-            "difficulty": "easy"
-        },
-        {
-            "id": 212,
-            "name": "Mark Travers",
-            "difficulty": "hard"
-        },
-        {
-            "id": 213,
-            "name": "Nathan Patterson",
-            "difficulty": "medium"
-        },
-        {
-            "id": 214,
-            "name": "Michael Keane",
-            "difficulty": "medium"
-        },
-        {
-            "id": 215,
-            "name": "James Tarkowski",
-            "difficulty": "easy"
-        },
-        {
-            "id": 216,
-            "name": "Jake O'Brien",
-            "difficulty": "hard"
-        },
-        {
-            "id": 217,
-            "name": "Vitalii Mykolenko",
-            "difficulty": "easy"
-        },
-        {
-            "id": 218,
-            "name": "Seamus Coleman",
-            "difficulty": "medium"
-        },
-        {
-            "id": 219,
-            "name": "Jarrad Branthwaite",
-            "difficulty": "medium"
-        },
-        {
-            "id": 220,
-            "name": "Adam Aznou",
-            "difficulty": "hard"
-        },
-        {
-            "id": 221,
-            "name": "Elijah Campbell",
-            "difficulty": "hard"
-        },
-        {
-            "id": 222,
-            "name": "Jack Grealish",
-            "difficulty": "easy"
-        },
-        {
-            "id": 223,
-            "name": "Tyler Dibling",
-            "difficulty": "hard"
-        },
-        {
-            "id": 224,
-            "name": "Kiernan Dewsbury-Hall",
-            "difficulty": "hard"
-        },
-        {
-            "id": 225,
-            "name": "Charly Alcaraz",
-            "difficulty": "medium"
-        },
-        {
-            "id": 226,
-            "name": "Idrissa Gueye",
-            "difficulty": "medium"
-        },
-        {
-            "id": 227,
-            "name": "Merlin Röhl",
-            "difficulty": "hard"
-        },
-        {
-            "id": 228,
-            "name": "James Garner",
-            "difficulty": "hard"
-        },
-        {
-            "id": 229,
-            "name": "Tim Iroegbunam",
-            "difficulty": "hard"
-        },
-        {
-            "id": 230,
-            "name": "Dwight McNeil",
-            "difficulty": "medium"
-        },
-        {
-            "id": 231,
-            "name": "Beto",
-            "difficulty": "easy"
-        },
-        {
-            "id": 232,
-            "name": "Iliman Ndiaye",
-            "difficulty": "medium"
-        },
-        {
-            "id": 233,
-            "name": "Thierno Barry",
-            "difficulty": "hard"
-        },
-        {
-            "id": 234,
-            "name": "Bernd Leno",
-            "difficulty": "easy"
-        },
-        {
-            "id": 235,
-            "name": "Benjamin Lecomte",
-            "difficulty": "hard"
-        },
-        {
-            "id": 236,
-            "name": "Kenny Tete",
-            "difficulty": "medium"
-        },
-        {
-            "id": 237,
-            "name": "Calvin Bassey",
-            "difficulty": "hard"
-        },
-        {
-            "id": 238,
-            "name": "Joachim Andersen",
-            "difficulty": "hard"
-        },
-        {
-            "id": 239,
-            "name": "Jorge Cuenca",
-            "difficulty": "medium"
-        },
-        {
-            "id": 240,
-            "name": "Timothy Castagne",
-            "difficulty": "medium"
-        },
-        {
-            "id": 241,
-            "name": "Issa Diop",
-            "difficulty": "hard"
-        },
-        {
-            "id": 242,
-            "name": "Antonee Robinson",
-            "difficulty": "easy"
-        },
-        {
-            "id": 243,
-            "name": "Harrison Reed",
-            "difficulty": "medium"
-        },
-        {
-            "id": 244,
-            "name": "Tom Cairney",
-            "difficulty": "hard"
-        },
-        {
-            "id": 245,
-            "name": "Sander Berge",
-            "difficulty": "hard"
-        },
-        {
-            "id": 246,
-            "name": "Sasa Lukic",
-            "difficulty": "hard"
-        },
-        {
-            "id": 247,
-            "name": "Josh King",
-            "difficulty": "hard"
-        },
-        {
-            "id": 248,
-            "name": "Ryan Sessegnon",
-            "difficulty": "medium"
-        },
-        {
-            "id": 249,
-            "name": "Emile Smith Rowe",
-            "difficulty": "easy"
-        },
-        {
-            "id": 250,
-            "name": "Raúl Jimenez",
-            "difficulty": "easy"
-        },
-        {
-            "id": 251,
-            "name": "Harry Wilson",
-            "difficulty": "medium"
-        },
-        {
-            "id": 252,
-            "name": "Rodrigo Muniz",
-            "difficulty": "medium"
-        },
-        {
-            "id": 253,
-            "name": "Adama Traore",
-            "difficulty": "easy"
-        },
-        {
-            "id": 254,
-            "name": "Alex Iwobi",
-            "difficulty": "easy"
-        },
-        {
-            "id": 255,
-            "name": "Jonah Kusi-Asare",
-            "difficulty": "hard"
-        },
-        {
-            "id": 256,
-            "name": "Samuel Chukwueze",
-            "difficulty": "easy"
-        },
-        {
-            "id": 257,
-            "name": "Kevin",
-            "difficulty": "hard"
-        },
-        {
-            "id": 258,
-            "name": "Lucas Perri",
-            "difficulty": "hard"
-        },
-        {
-            "id": 259,
-            "name": "Illan Meslier",
-            "difficulty": "medium"
-        },
-        {
-            "id": 260,
-            "name": "Karl Darlow",
-            "difficulty": "hard"
-        },
-        {
-            "id": 261,
-            "name": "Jayden Bogle",
-            "difficulty": "hard"
-        },
-        {
-            "id": 262,
-            "name": "Gabriel Gudmundsson",
-            "difficulty": "medium"
-        },
-        {
-            "id": 263,
-            "name": "Ethan Ampadu",
-            "difficulty": "easy"
-        },
-        {
-            "id": 264,
-            "name": "Pascal Struijk",
-            "difficulty": "medium"
-        },
-        {
-            "id": 265,
-            "name": "Joe Rodon",
-            "difficulty": "hard"
-        },
-        {
-            "id": 266,
-            "name": "Jaka Bijol",
-            "difficulty": "medium"
-        },
-        {
-            "id": 267,
-            "name": "Sebastiaan Bornauw",
-            "difficulty": "hard"
-        },
-        {
-            "id": 268,
-            "name": "James Justin",
-            "difficulty": "hard"
-        },
-        {
-            "id": 269,
-            "name": "Sam Byram",
-            "difficulty": "medium"
-        },
-        {
-            "id": 270,
-            "name": "Daniel James",
-            "difficulty": "medium"
-        },
-        {
-            "id": 271,
-            "name": "Sean Longstaff",
-            "difficulty": "medium"
-        },
-        {
-            "id": 272,
-            "name": "Brenden Aaronson",
-            "difficulty": "hard"
-        },
-        {
-            "id": 273,
-            "name": "Anton Stach",
-            "difficulty": "hard"
-        },
-        {
-            "id": 274,
-            "name": "Ao Tanaka",
-            "difficulty": "medium"
-        },
-        {
-            "id": 275,
-            "name": "Sam Chambers",
-            "difficulty": "hard"
-        },
-        {
-            "id": 276,
-            "name": "Ilia Gruev",
-            "difficulty": "hard"
-        },
-        {
-            "id": 277,
-            "name": "Dominic Calvert-Lewin",
-            "difficulty": "easy"
-        },
-        {
-            "id": 278,
-            "name": "Joel Piroe",
-            "difficulty": "hard"
-        },
-        {
-            "id": 279,
-            "name": "Lukas Nmecha",
-            "difficulty": "medium"
-        },
-        {
-            "id": 280,
-            "name": "Noah Okafor",
-            "difficulty": "easy"
-        },
-        {
-            "id": 281,
-            "name": "Jack Harrison",
-            "difficulty": "medium"
-        },
-        {
-            "id": 282,
-            "name": "Wilfried Gnonto",
-            "difficulty": "hard"
-        },
-        {
-            "id": 283,
-            "name": "Harry Gray",
-            "difficulty": "hard"
-        },
-        {
-            "id": 284,
-            "name": "Alisson Becker",
-            "difficulty": "easy"
-        },
-        {
-            "id": 285,
-            "name": "Giorgi Mamardashvili",
-            "difficulty": "medium"
-        },
-        {
-            "id": 286,
-            "name": "Ármin Pécsi",
-            "difficulty": "hard"
-        },
-        {
-            "id": 287,
-            "name": "Joe Gomez",
-            "difficulty": "medium"
-        },
-        {
-            "id": 288,
-            "name": "Virgil van Dijk",
-            "difficulty": "easy"
-        },
-        {
-            "id": 289,
-            "name": "Ibrahima Konate",
-            "difficulty": "medium"
-        },
-        {
-            "id": 290,
-            "name": "Milos Kerkez",
-            "difficulty": "medium"
-        },
-        {
-            "id": 291,
-            "name": "Conor Bradley",
-            "difficulty": "hard"
-        },
-        {
-            "id": 292,
-            "name": "Giovanni Leoni",
-            "difficulty": "hard"
-        },
-        {
-            "id": 293,
-            "name": "Andy Robertson",
-            "difficulty": "easy"
-        },
-        {
-            "id": 294,
-            "name": "Jeremie Frimpong",
-            "difficulty": "medium"
-        },
-        {
-            "id": 295,
-            "name": "Wataru Endo",
-            "difficulty": "medium"
-        },
-        {
-            "id": 296,
-            "name": "Florian Wirtz",
-            "difficulty": "easy"
-        },
-        {
-            "id": 297,
-            "name": "Dominik Szoboszlai",
-            "difficulty": "easy"
-        },
-        {
-            "id": 298,
-            "name": "Alexis Mac Allister",
-            "difficulty": "easy"
-        },
-        {
-            "id": 299,
-            "name": "Curtis Jones",
-            "difficulty": "medium"
-        },
-        {
-            "id": 300,
-            "name": "Ryan Gravenberch",
-            "difficulty": "medium"
-        },
-        {
-            "id": 301,
-            "name": "Trey Nyoni",
-            "difficulty": "hard"
-        },
-        {
-            "id": 302,
-            "name": "Alexander Isak",
-            "difficulty": "easy"
-        },
-        {
-            "id": 303,
-            "name": "Mohamed Salah",
-            "difficulty": "easy"
-        },
-        {
-            "id": 304,
-            "name": "Federico Chiesa",
-            "difficulty": "medium"
-        },
-        {
-            "id": 305,
-            "name": "Cody Gakpo",
-            "difficulty": "medium"
-        },
-        {
-            "id": 306,
-            "name": "Hugo Ekitike",
-            "difficulty": "easy"
-        },
-        {
-            "id": 307,
-            "name": "Rio Ngumoha",
-            "difficulty": "hard"
-        },
-        {
-            "id": 308,
-            "name": "James Trafford",
-            "difficulty": "hard"
-        },
-        {
-            "id": 309,
-            "name": "Stefan Ortega",
-            "difficulty": "medium"
-        },
-        {
-            "id": 310,
-            "name": "Gianluigi Donnarumma",
-            "difficulty": "easy"
-        },
-        {
-            "id": 311,
-            "name": "Ruben Dias",
-            "difficulty": "easy"
-        },
-        {
-            "id": 312,
-            "name": "John Stones",
-            "difficulty": "easy"
-        },
-        {
-            "id": 313,
-            "name": "Nathan Aké",
-            "difficulty": "easy"
-        },
-        {
-            "id": 314,
-            "name": "Rayan Ait-Nouri",
-            "difficulty": "medium"
-        },
-        {
-            "id": 315,
-            "name": "Josko Gvardiol",
-            "difficulty": "easy"
-        },
-        {
-            "id": 316,
-            "name": "Abdulkodir Khusanov",
-            "difficulty": "hard"
-        },
-        {
-            "id": 317,
-            "name": "Rico Lewis",
-            "difficulty": "hard"
-        },
-        {
-            "id": 318,
-            "name": "Tijjani Reijnders",
-            "difficulty": "easy"
-        },
-        {
-            "id": 319,
-            "name": "Mateo Kovacic",
-            "difficulty": "medium"
-        },
-        {
-            "id": 320,
-            "name": "Rayan Cherki",
-            "difficulty": "medium"
-        },
-        {
-            "id": 321,
-            "name": "Nico Gonzalez",
-            "difficulty": "hard"
-        },
-        {
-            "id": 322,
-            "name": "Rodri",
-            "difficulty": "easy"
-        },
-        {
-            "id": 323,
-            "name": "Bernardo Silva",
-            "difficulty": "easy"
-        },
-        {
-            "id": 324,
-            "name": "Matheus Nunes",
-            "difficulty": "medium"
-        },
-        {
-            "id": 325,
-            "name": "Nico O'Reilly",
-            "difficulty": "hard"
-        },
-        {
-            "id": 326,
-            "name": "Kalvin Phillips",
-            "difficulty": "medium"
-        },
-        {
-            "id": 327,
-            "name": "Phil Foden",
-            "difficulty": "easy"
-        },
-        {
-            "id": 328,
-            "name": "Oscar Bobb",
-            "difficulty": "hard"
-        },
-        {
-            "id": 329,
-            "name": "Omar Marmoush",
-            "difficulty": "medium"
-        },
-        {
-            "id": 330,
-            "name": "Erling Haaland",
-            "difficulty": "easy"
-        },
-        {
-            "id": 331,
-            "name": "Jeremy Doku",
-            "difficulty": "medium"
-        },
-        {
-            "id": 332,
-            "name": "Savinho",
-            "difficulty": "medium"
-        },
-        {
-            "id": 333,
-            "name": "Altay Bayindir",
-            "difficulty": "medium"
-        },
-        {
-            "id": 334,
-            "name": "Tom Heaton",
-            "difficulty": "hard"
-        },
-        {
-            "id": 335,
-            "name": "Senne Lammens",
-            "difficulty": "medium"
-        },
-        {
-            "id": 336,
-            "name": "Diogo Dalot",
-            "difficulty": "medium"
-        },
-        {
-            "id": 337,
-            "name": "Noussair Mazraoui",
-            "difficulty": "medium"
-        },
-        {
-            "id": 338,
-            "name": "Matthijs de Ligt",
-            "difficulty": "easy"
-        },
-        {
-            "id": 339,
-            "name": "Harry Maguire",
-            "difficulty": "easy"
-        },
-        {
-            "id": 340,
-            "name": "Lisandro Martínez",
-            "difficulty": "easy"
-        },
-        {
-            "id": 341,
-            "name": "Tyrell Malacia",
-            "difficulty": "medium"
-        },
-        {
-            "id": 342,
-            "name": "Patrick Dorgu",
-            "difficulty": "medium"
-        },
-        {
-            "id": 343,
-            "name": "Leny Yoro",
-            "difficulty": "medium"
-        },
-        {
-            "id": 344,
-            "name": "Luke Shaw",
-            "difficulty": "easy"
-        },
-        {
-            "id": 345,
-            "name": "Ayden Heaven",
-            "difficulty": "hard"
-        },
-        {
-            "id": 346,
-            "name": "Tyler Fredricson",
-            "difficulty": "hard"
-        },
-        {
-            "id": 347,
-            "name": "Diego Leon",
-            "difficulty": "hard"
-        },
-        {
-            "id": 348,
-            "name": "Mason Mount",
-            "difficulty": "easy"
-        },
-        {
-            "id": 349,
-            "name": "Bruno Fernandes",
-            "difficulty": "easy"
-        },
-        {
-            "id": 350,
-            "name": "Casemiro",
-            "difficulty": "easy"
-        },
-        {
-            "id": 351,
-            "name": "Manuel Ugarte",
-            "difficulty": "easy"
-        },
-        {
-            "id": 352,
-            "name": "Kobbie Mainoo",
-            "difficulty": "hard"
-        },
-        {
-            "id": 353,
-            "name": "Matheus Cunha",
-            "difficulty": "medium"
-        },
-        {
-            "id": 354,
-            "name": "Joshua Zirkzee",
-            "difficulty": "medium"
-        },
-        {
-            "id": 355,
-            "name": "Amad Diallo",
-            "difficulty": "medium"
-        },
-        {
-            "id": 356,
-            "name": "Bryan Mbeumo",
-            "difficulty": "easy"
-        },
-        {
-            "id": 357,
-            "name": "Benjamin Sesko",
-            "difficulty": "easy"
-        },
-        {
-            "id": 358,
-            "name": "Nick Pope",
-            "difficulty": "easy"
-        },
-        {
-            "id": 359,
-            "name": "Aaron Ramsdale",
-            "difficulty": "medium"
-        },
-        {
-            "id": 360,
-            "name": "Kieran Trippier",
-            "difficulty": "easy"
-        },
-        {
-            "id": 361,
-            "name": "Lewis Hall",
-            "difficulty": "hard"
-        },
-        {
-            "id": 362,
-            "name": "Sven Botman",
-            "difficulty": "easy"
-        },
-        {
-            "id": 363,
-            "name": "Fabian Schar",
-            "difficulty": "easy"
-        },
-        {
-            "id": 364,
-            "name": "Jamaal Lascelles",
-            "difficulty": "hard"
-        },
-        {
-            "id": 365,
-            "name": "Malick Thiaw",
-            "difficulty": "medium"
-        },
-        {
-            "id": 366,
-            "name": "Emil Krafth",
-            "difficulty": "hard"
-        },
-        {
-            "id": 367,
-            "name": "Tino Livramento",
-            "difficulty": "medium"
-        },
-        {
-            "id": 368,
-            "name": "Harrison Ashby",
-            "difficulty": "hard"
-        },
-        {
-            "id": 369,
-            "name": "Dan Burn",
-            "difficulty": "hard"
-        },
-        {
-            "id": 370,
-            "name": "Alex Murphy",
-            "difficulty": "medium"
-        },
-        {
-            "id": 371,
-            "name": "Joelinton",
-            "difficulty": "easy"
-        },
-        {
-            "id": 372,
-            "name": "Sandro Tonali",
-            "difficulty": "easy"
-        },
-        {
-            "id": 373,
-            "name": "Harvey Barnes",
-            "difficulty": "medium"
-        },
-        {
-            "id": 374,
-            "name": "Jacob Murphy",
-            "difficulty": "hard"
-        },
-        {
-            "id": 375,
-            "name": "Joe Willock",
-            "difficulty": "medium"
-        },
-        {
-            "id": 376,
-            "name": "Bruno Guimaraes",
-            "difficulty": "easy"
-        },
-        {
-            "id": 377,
-            "name": "Jacob Ramsey",
-            "difficulty": "medium"
-        },
-        {
-            "id": 378,
-            "name": "Lewis Miley",
-            "difficulty": "hard"
-        },
-        {
-            "id": 379,
-            "name": "Yoane Wissa",
-            "difficulty": "medium"
-        },
-        {
-            "id": 380,
-            "name": "Anthony Gordon",
-            "difficulty": "medium"
-        },
-        {
-            "id": 381,
-            "name": "William Osula",
-            "difficulty": "hard"
-        },
-        {
-            "id": 382,
-            "name": "Anthony Elanga",
-            "difficulty": "easy"
-        },
-        {
-            "id": 383,
-            "name": "Nick Woltemade",
-            "difficulty": "easy"
-        },
-        {
-            "id": 384,
-            "name": "Park Seung-Soo",
-            "difficulty": "hard"
-        },
-        {
-            "id": 385,
-            "name": "John Victor",
-            "difficulty": "hard"
-        },
-        {
-            "id": 386,
-            "name": "Angus Gunn",
-            "difficulty": "hard"
-        },
-        {
-            "id": 387,
-            "name": "Matz Sels",
-            "difficulty": "medium"
-        },
-        {
-            "id": 388,
-            "name": "Neco Williams",
-            "difficulty": "medium"
-        },
-        {
-            "id": 389,
-            "name": "Morato",
-            "difficulty": "hard"
-        },
-        {
-            "id": 390,
-            "name": "Murillo",
-            "difficulty": "medium"
-        },
-        {
-            "id": 391,
-            "name": "Jair Cunha",
-            "difficulty": "hard"
-        },
-        {
-            "id": 392,
-            "name": "Willy Boly",
-            "difficulty": "hard"
-        },
-        {
-            "id": 393,
-            "name": "Nikola Milenkovic",
-            "difficulty": "medium"
-        },
-        {
-            "id": 394,
-            "name": "Ola Aina",
-            "difficulty": "hard"
-        },
-        {
-            "id": 395,
-            "name": "Oleksandr Zinchenko",
-            "difficulty": "easy"
-        },
-        {
-            "id": 396,
-            "name": "Nicolo Savona",
-            "difficulty": "hard"
-        },
-        {
-            "id": 397,
-            "name": "Zach Abbott",
-            "difficulty": "hard"
-        },
-        {
-            "id": 398,
-            "name": "Ibrahim Sangaré",
-            "difficulty": "easy"
-        },
-        {
-            "id": 399,
-            "name": "Elliot Anderson",
-            "difficulty": "hard"
-        },
-        {
-            "id": 400,
-            "name": "Morgan Gibbs-White",
-            "difficulty": "easy"
-        },
-        {
-            "id": 401,
-            "name": "Douglas Luiz",
-            "difficulty": "medium"
-        },
-        {
-            "id": 402,
-            "name": "Nicolás Domínguez",
-            "difficulty": "medium"
-        },
-        {
-            "id": 403,
-            "name": "Ryan Yates",
-            "difficulty": "hard"
-        },
-        {
-            "id": 404,
-            "name": "James McAtee",
-            "difficulty": "easy"
-        },
-        {
-            "id": 405,
-            "name": "Callum Hudson-Odoi",
-            "difficulty": "easy"
-        },
-        {
-            "id": 406,
-            "name": "Taiwo Awoniyi",
-            "difficulty": "medium"
-        },
-        {
-            "id": 407,
-            "name": "Chris Wood",
-            "difficulty": "medium"
-        },
-        {
-            "id": 408,
-            "name": "Dan Ndoye",
-            "difficulty": "hard"
-        },
-        {
-            "id": 409,
-            "name": "Arnaud Kalimuendo",
-            "difficulty": "hard"
-        },
-        {
-            "id": 410,
-            "name": "Igor Jesus",
-            "difficulty": "medium"
-        },
-        {
-            "id": 411,
-            "name": "Omari Hutchinson",
-            "difficulty": "hard"
-        },
-        {
-            "id": 412,
-            "name": "Dilane Bakwa",
-            "difficulty": "hard"
-        },
-        {
-            "id": 413,
-            "name": "Anthony Patterson",
-            "difficulty": "medium"
-        },
-        {
-            "id": 414,
-            "name": "Robin Roefs",
-            "difficulty": "medium"
-        },
-        {
-            "id": 415,
-            "name": "Timothee Pembele",
-            "difficulty": "medium"
-        },
-        {
-            "id": 416,
-            "name": "Dennis Cirkin",
-            "difficulty": "hard"
-        },
-        {
-            "id": 417,
-            "name": "Dan Ballard",
-            "difficulty": "hard"
-        },
-        {
-            "id": 418,
-            "name": "Lutsharel Geertruida",
-            "difficulty": "easy"
-        },
-        {
-            "id": 419,
-            "name": "Omar Alderete",
-            "difficulty": "medium"
-        },
-        {
-            "id": 420,
-            "name": "Reinildo Mandava",
-            "difficulty": "hard"
-        },
-        {
-            "id": 421,
-            "name": "Nordi Mukiele",
-            "difficulty": "easy"
-        },
-        {
-            "id": 422,
-            "name": "Arthur Masuaku",
-            "difficulty": "medium"
-        },
-        {
-            "id": 423,
-            "name": "Trai Hume",
-            "difficulty": "hard"
-        },
-        {
-            "id": 424,
-            "name": "Zak Johnson",
-            "difficulty": "hard"
-        },
-        {
-            "id": 425,
-            "name": "Aji Alese",
-            "difficulty": "medium"
-        },
-        {
-            "id": 426,
-            "name": "Joe Anderson",
-            "difficulty": "medium"
-        },
-        {
-            "id": 427,
-            "name": "Jay Matete",
-            "difficulty": "hard"
-        },
-        {
-            "id": 428,
-            "name": "Abdoullah Ba",
-            "difficulty": "medium"
-        },
-        {
-            "id": 429,
-            "name": "Dan Neil",
-            "difficulty": "hard"
-        },
-        {
-            "id": 430,
-            "name": "Chris Rigg",
-            "difficulty": "hard"
-        },
-        {
-            "id": 431,
-            "name": "Luke O'Nien",
-            "difficulty": "hard"
-        },
-        {
-            "id": 432,
-            "name": "Habib Diarra",
-            "difficulty": "medium"
-        },
-        {
-            "id": 433,
-            "name": "Noah Sadiki",
-            "difficulty": "hard"
-        },
-        {
-            "id": 434,
-            "name": "Enzo Le Fee",
-            "difficulty": "hard"
-        },
-        {
-            "id": 435,
-            "name": "Granit Xhaka",
-            "difficulty": "easy"
-        },
-        {
-            "id": 436,
-            "name": "Harrison Jones",
-            "difficulty": "medium"
-        },
-        {
-            "id": 437,
-            "name": "Chemsdine Talbi",
-            "difficulty": "hard"
-        },
-        {
-            "id": 438,
-            "name": "Brian Brobbey",
-            "difficulty": "easy"
-        },
-        {
-            "id": 439,
-            "name": "Eliezer Mayenda",
-            "difficulty": "hard"
-        },
-        {
-            "id": 440,
-            "name": "Romaine Mundle",
-            "difficulty": "medium"
-        },
-        {
-            "id": 441,
-            "name": "Wilson Isidor",
-            "difficulty": "medium"
-        },
-        {
-            "id": 442,
-            "name": "Simon Adingra",
-            "difficulty": "hard"
-        },
-        {
-            "id": 443,
-            "name": "Bertrand Traoe",
-            "difficulty": "medium"
-        },
-        {
-            "id": 444,
-            "name": "Ahmed Abdullahi",
-            "difficulty": "medium"
-        },
-        {
-            "id": 445,
-            "name": "Ian Poveda",
-            "difficulty": "hard"
-        },
-        {
-            "id": 446,
-            "name": "Guglielmo Vicario",
-            "difficulty": "easy"
-        },
-        {
-            "id": 447,
-            "name": "Antonin Kinsky",
-            "difficulty": "hard"
-        },
-        {
-            "id": 448,
-            "name": "Radu Dragusin",
-            "difficulty": "medium"
-        },
-        {
-            "id": 449,
-            "name": "Kevin Danso",
-            "difficulty": "hard"
-        },
-        {
-            "id": 450,
-            "name": "Destiny Udogie",
-            "difficulty": "medium"
-        },
-        {
-            "id": 451,
-            "name": "Cristian Romero",
-            "difficulty": "easy"
-        },
-        {
-            "id": 452,
-            "name": "Pedro Porro",
-            "difficulty": "medium"
-        },
-        {
-            "id": 453,
-            "name": "Djed Spence",
-            "difficulty": "medium"
-        },
-        {
-            "id": 454,
-            "name": "Kota Takai",
-            "difficulty": "hard"
-        },
-        {
-            "id": 455,
-            "name": "Ben Davies",
-            "difficulty": "medium"
-        },
-        {
-            "id": 456,
-            "name": "Micky van de Ven",
-            "difficulty": "medium"
-        },
-        {
-            "id": 457,
-            "name": "Joao Palhinha",
-            "difficulty": "easy"
-        },
-        {
-            "id": 458,
-            "name": "Xavi Simons",
-            "difficulty": "easy"
-        },
-        {
-            "id": 459,
-            "name": "Yves Bissouma",
-            "difficulty": "medium"
-        },
-        {
-            "id": 460,
-            "name": "James Maddison",
-            "difficulty": "easy"
-        },
-        {
-            "id": 461,
-            "name": "Archie Gray",
-            "difficulty": "hard"
-        },
-        {
-            "id": 462,
-            "name": "Lucas Bergvall",
-            "difficulty": "medium"
-        },
-        {
-            "id": 463,
-            "name": "Mohammed Kudus",
-            "difficulty": "easy"
-        },
-        {
-            "id": 464,
-            "name": "Dejan Kulusevski",
-            "difficulty": "easy"
-        },
-        {
-            "id": 465,
-            "name": "Pape Matar Sarr",
-            "difficulty": "medium"
-        },
-        {
-            "id": 466,
-            "name": "Rodrigo Bentancur",
-            "difficulty": "medium"
-        },
-        {
-            "id": 467,
-            "name": "Richarlison",
-            "difficulty": "easy"
-        },
-        {
-            "id": 468,
-            "name": "Mathys Tel",
-            "difficulty": "easy"
-        },
-        {
-            "id": 469,
-            "name": "Dominic Solanke",
-            "difficulty": "easy"
-        },
-        {
-            "id": 470,
-            "name": "Brennan Johnson",
-            "difficulty": "medium"
-        },
-        {
-            "id": 471,
-            "name": "Wilson Odobert",
-            "difficulty": "hard"
-        },
-        {
-            "id": 472,
-            "name": "Randal Kolo Muani",
-            "difficulty": "easy"
-        },
-        {
-            "id": 473,
-            "name": "Dane Scarlett",
-            "difficulty": "hard"
-        },
-        {
-            "id": 474,
-            "name": "Mads Hermansen",
-            "difficulty": "medium"
-        },
-        {
-            "id": 475,
-            "name": "Lukasz Fabianski",
-            "difficulty": "easy"
-        },
-        {
-            "id": 476,
-            "name": "Alphonse Areola",
-            "difficulty": "easy"
-        },
-        {
-            "id": 477,
-            "name": "Kyle Walker-Peters",
-            "difficulty": "medium"
-        },
-        {
-            "id": 478,
-            "name": "Maximilian Kilman",
-            "difficulty": "hard"
-        },
-        {
-            "id": 479,
-            "name": "Igor Julio",
-            "difficulty": "hard"
-        },
-        {
-            "id": 480,
-            "name": "El Hadji Malick Diouf",
-            "difficulty": "medium"
-        },
-        {
-            "id": 481,
-            "name": "Konstantinos Mavropanos",
-            "difficulty": "easy"
-        },
-        {
-            "id": 482,
-            "name": "Jean-Clair Todibo",
-            "difficulty": "easy"
-        },
-        {
-            "id": 483,
-            "name": "Aaron Wan-Bissaka",
-            "difficulty": "easy"
-        },
-        {
-            "id": 484,
-            "name": "Ollie Scarles",
-            "difficulty": "medium"
-        },
-        {
-            "id": 485,
-            "name": "James Ward-Prowse",
-            "difficulty": "easy"
-        },
-        {
-            "id": 486,
-            "name": "Lucas Paquetá",
-            "difficulty": "easy"
-        },
-        {
-            "id": 487,
-            "name": "Mateus Fernandes",
-            "difficulty": "medium"
-        },
-        {
-            "id": 488,
-            "name": "Guido Rodríguez",
-            "difficulty": "medium"
-        },
-        {
-            "id": 489,
-            "name": "Soungoutou Magassa",
-            "difficulty": "hard"
-        },
-        {
-            "id": 490,
-            "name": "Tomás Soucek",
-            "difficulty": "easy"
-        },
-        {
-            "id": 491,
-            "name": "Freddie Potts",
-            "difficulty": "hard"
-        },
-        {
-            "id": 492,
-            "name": "Andy Irving",
-            "difficulty": "medium"
-        },
-        {
-            "id": 493,
-            "name": "George Earthy",
-            "difficulty": "hard"
-        },
-        {
-            "id": 494,
-            "name": "Crysencio Summerville",
-            "difficulty": "hard"
-        },
-        {
-            "id": 495,
-            "name": "Callum Wilson",
-            "difficulty": "easy"
-        },
-        {
-            "id": 496,
-            "name": "Niclas Füllkrug",
-            "difficulty": "easy"
-        },
-        {
-            "id": 497,
-            "name": "Luis Guilherme",
-            "difficulty": "medium"
-        },
-        {
-            "id": 498,
-            "name": "Jarrod Bowen",
-            "difficulty": "easy"
-        },
-        {
-            "id": 499,
-            "name": "Callum Marshall",
-            "difficulty": "hard"
-        },
-        {
-            "id": 500,
-            "name": "Jose Sá",
-            "difficulty": "easy"
-        },
-        {
-            "id": 501,
-            "name": "Sam Johnstone",
-            "difficulty": "hard"
-        },
-        {
-            "id": 502,
-            "name": "Matt Doherty",
-            "difficulty": "easy"
-        },
-        {
-            "id": 503,
-            "name": "Hugo Bueno",
-            "difficulty": "hard"
-        },
-        {
-            "id": 504,
-            "name": "Santiago Bueno",
-            "difficulty": "medium"
-        },
-        {
-            "id": 505,
-            "name": "David Møller Wolfe",
-            "difficulty": "medium"
-        },
-        {
-            "id": 506,
-            "name": "Emmanuel Agbadou",
-            "difficulty": "hard"
-        },
-        {
-            "id": 507,
-            "name": "Yerson Mosquera",
-            "difficulty": "medium"
-        },
-        {
-            "id": 508,
-            "name": "Rodrigo Gomes",
-            "difficulty": "medium"
-        },
-        {
-            "id": 509,
-            "name": "Toti Gomes",
-            "difficulty": "hard"
-        },
-        {
-            "id": 510,
-            "name": "Ki-Jana Hoever",
-            "difficulty": "hard"
-        },
-        {
-            "id": 511,
-            "name": "Ladislav Krejčí",
-            "difficulty": "hard"
-        },
-        {
-            "id": 512,
-            "name": "Jackson Tchatchoua",
-            "difficulty": "hard"
-        },
-        {
-            "id": 513,
-            "name": "Marshall Munetsi",
-            "difficulty": "medium"
-        },
-        {
-            "id": 514,
-            "name": "André",
-            "difficulty": "medium"
-        },
-        {
-            "id": 515,
-            "name": "Joao Gomes",
-            "difficulty": "medium"
-        },
-        {
-            "id": 516,
-            "name": "Jhon Arias",
-            "difficulty": "hard"
-        },
-        {
-            "id": 517,
-            "name": "Jean-Ricner Bellegarde",
-            "difficulty": "hard"
-        },
-        {
-            "id": 518,
-            "name": "Jorgen Strand Larsen",
-            "difficulty": "medium"
-        },
-        {
-            "id": 519,
-            "name": "Hwang Hee-Chan",
-            "difficulty": "easy"
-        },
-        {
-            "id": 520,
-            "name": "Tolu Arokodare",
-            "difficulty": "medium"
-        },
-        {
-            "id": 521,
-            "name": "Tawanda Chirewa",
-            "difficulty": "hard"
-        },
-        {
-            "id": 522,
-            "name": "Fer López",
-            "difficulty": "medium"
-        },
-        {
-            "id": 523,
-            "name": "Enso González",
-            "difficulty": "medium"
-        }
-    ],
+    "players":[
+ {
+   "id": 1,
+   "player": "Kepa",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "ESP",
+   "age": 31,
+   "shirt": "13",
+   "birth_date": 1994
+ },
+ {
+   "id": 2,
+   "player": "David Raya",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "ESP",
+   "age": 30,
+   "shirt": "1",
+   "birth_date": 1995
+ },
+ {
+   "id": 3,
+   "player": "William Saliba",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 24,
+   "shirt": "2",
+   "birth_date": 2001
+ },
+ {
+   "id": 4,
+   "player": "Ben White",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "4",
+   "birth_date": 1997
+ },
+ {
+   "id": 5,
+   "player": "Gabriel",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "BRA",
+   "age": 28,
+   "shirt": "6",
+   "birth_date": 1997
+ },
+ {
+   "id": 6,
+   "player": "Jurrien Timber",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "NED",
+   "age": 24,
+   "shirt": "12",
+   "birth_date": 2001
+ },
+ {
+   "id": 7,
+   "player": "Piero Hincapié",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ECU",
+   "age": 24,
+   "shirt": "5",
+   "birth_date": 2001
+ },
+ {
+   "id": 8,
+   "player": "Riccardo Calafiori",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ITA",
+   "age": 23,
+   "shirt": "33",
+   "birth_date": 2002
+ },
+ {
+   "id": 9,
+   "player": "Martin Odegaard",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "NOR",
+   "age": 27,
+   "shirt": "8",
+   "birth_date": 1998
+ },
+ {
+   "id": 10,
+   "player": "Mikel Merino",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ESP",
+   "age": 29,
+   "shirt": "23",
+   "birth_date": 1996
+ },
+ {
+   "id": 11,
+   "player": "Martin Zubimendi",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ESP",
+   "age": 26,
+   "shirt": "36",
+   "birth_date": 1999
+ },
+ {
+   "id": 12,
+   "player": "Declan Rice",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "41",
+   "birth_date": 1999
+ },
+ {
+   "id": 13,
+   "player": "Myles Lewis-Skelly",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "49",
+   "birth_date": 2006
+ },
+ {
+   "id": 14,
+   "player": "Ethan Nwaneri",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 18,
+   "shirt": "22",
+   "birth_date": 2007
+ },
+ {
+   "id": 15,
+   "player": "Bukayo Saka",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "7",
+   "birth_date": 2001
+ },
+ {
+   "id": 16,
+   "player": "Gabriel Jesus",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 28,
+   "shirt": "9",
+   "birth_date": 1997
+ },
+ {
+   "id": 17,
+   "player": "Gabriel Martinelli",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 24,
+   "shirt": "11",
+   "birth_date": 2001
+ },
+ {
+   "id": 18,
+   "player": "Leandro Trossard",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BEL",
+   "age": 31,
+   "shirt": "19",
+   "birth_date": 1994
+ },
+ {
+   "id": 19,
+   "player": "Kai Haverz",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "GER",
+   "age": 26,
+   "shirt": "29",
+   "birth_date": 1999
+ },
+ {
+   "id": 20,
+   "player": "Cristhian Mosquera ",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ESP",
+   "age": 21,
+   "shirt": "3",
+   "birth_date": 2004
+ },
+ {
+   "id": 21,
+   "player": "Max Dowman ",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 16,
+   "shirt": "56",
+   "birth_date": 2009
+ },
+ {
+   "id": 22,
+   "player": "Eberechi Eze ",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 27,
+   "shirt": "11",
+   "birth_date": 1998
+ },
+ {
+   "id": 23,
+   "player": "Viktor Gyökeres ",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "SWE",
+   "age": 27,
+   "shirt": "14",
+   "birth_date": 1998
+ },
+ {
+   "id": 24,
+   "player": "Noni Madueke",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 23,
+   "shirt": "20",
+   "birth_date": 2002
+ },
+ {
+   "id": 25,
+   "player": "Christian Nørgaard ",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "DEN",
+   "age": 31,
+   "shirt": "16",
+   "birth_date": 1994
+ },
+ {
+   "id": 26,
+   "player": "Emiliano Martínez",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "ARG",
+   "age": 33,
+   "shirt": "23",
+   "birth_date": 1992
+ },
+ {
+   "id": 27,
+   "player": "Marco Bizot",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "NED",
+   "age": 34,
+   "shirt": "40",
+   "birth_date": 1991
+ },
+ {
+   "id": 28,
+   "player": "Matty Cash",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "POL",
+   "age": 28,
+   "shirt": "2",
+   "birth_date": 1997
+ },
+ {
+   "id": 29,
+   "player": "Victor Lindelöf",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "SWE",
+   "age": 31,
+   "shirt": "3",
+   "birth_date": 1994
+ },
+ {
+   "id": 30,
+   "player": "Ezri Konsa",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "4",
+   "birth_date": 1997
+ },
+ {
+   "id": 31,
+   "player": "Tyrone Mings",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 32,
+   "shirt": "5",
+   "birth_date": 1993
+ },
+ {
+   "id": 32,
+   "player": "Lucas Digne",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 32,
+   "shirt": "12",
+   "birth_date": 1993
+ },
+ {
+   "id": 33,
+   "player": "Pau Torres",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ESP",
+   "age": 28,
+   "shirt": "14",
+   "birth_date": 1997
+ },
+ {
+   "id": 34,
+   "player": "Andrés García",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ESP",
+   "age": 22,
+   "shirt": "16",
+   "birth_date": 2003
+ },
+ {
+   "id": 35,
+   "player": "Ian Maatsen",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "NED",
+   "age": 23,
+   "shirt": "22",
+   "birth_date": 2002
+ },
+ {
+   "id": 36,
+   "player": "Lamare Bogarde",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "NED",
+   "age": 22,
+   "shirt": "26",
+   "birth_date": 2003
+ },
+ {
+   "id": 37,
+   "player": "Ross Barkley",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 32,
+   "shirt": "6",
+   "birth_date": 1993
+ },
+ {
+   "id": 38,
+   "player": "John McGinn",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "SCO",
+   "age": 31,
+   "shirt": "7",
+   "birth_date": 1994
+ },
+ {
+   "id": 39,
+   "player": "Youri Tielemans",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "BEL",
+   "age": 28,
+   "shirt": "8",
+   "birth_date": 1997
+ },
+ {
+   "id": 40,
+   "player": "Harvey Elliott",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 22,
+   "shirt": "9",
+   "birth_date": 2003
+ },
+ {
+   "id": 41,
+   "player": "Emiliano Buendía",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ARG",
+   "age": 29,
+   "shirt": "10",
+   "birth_date": 1996
+ },
+ {
+   "id": 42,
+   "player": "Jamaldeen Jimoh-Aloba",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "20",
+   "birth_date": 2006
+ },
+ {
+   "id": 43,
+   "player": "Amadou Onana",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "BEL",
+   "age": 24,
+   "shirt": "24",
+   "birth_date": 2001
+ },
+ {
+   "id": 44,
+   "player": "Boubacar Kamara",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "FRA",
+   "age": 26,
+   "shirt": "44",
+   "birth_date": 1999
+ },
+ {
+   "id": 45,
+   "player": "Ollie Watkins",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 30,
+   "shirt": "11",
+   "birth_date": 1995
+ },
+ {
+   "id": 46,
+   "player": "Donyell Malen",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "NED",
+   "age": 27,
+   "shirt": "17",
+   "birth_date": 1998
+ },
+ {
+   "id": 47,
+   "player": "Jadon Sancho",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "19",
+   "birth_date": 2000
+ },
+ {
+   "id": 48,
+   "player": "Morgan Rogers",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 23,
+   "shirt": "27",
+   "birth_date": 2002
+ },
+ {
+   "id": 49,
+   "player": "Evann Guessand",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "CIV",
+   "age": 24,
+   "shirt": "29",
+   "birth_date": 2001
+ },
+ {
+   "id": 50,
+   "player": "Djordje Petrovic",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "SRB",
+   "age": 26,
+   "shirt": "1",
+   "birth_date": 1999
+ },
+ {
+   "id": 51,
+   "player": "Will Dennis",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "40",
+   "birth_date": 2000
+ },
+ {
+   "id": 52,
+   "player": "Adam Smith",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 34,
+   "shirt": "15",
+   "birth_date": 1991
+ },
+ {
+   "id": 53,
+   "player": "Julian Araujo",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "MEX",
+   "age": 24,
+   "shirt": "22",
+   "birth_date": 2001
+ },
+ {
+   "id": 54,
+   "player": "Marcos Senesi",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ARG",
+   "age": 28,
+   "shirt": "5",
+   "birth_date": 1997
+ },
+ {
+   "id": 55,
+   "player": "Adrien Truffert",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 24,
+   "shirt": "3",
+   "birth_date": 2001
+ },
+ {
+   "id": 56,
+   "player": "Julio Soler",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ARG",
+   "age": 20,
+   "shirt": "6",
+   "birth_date": 2005
+ },
+ {
+   "id": 57,
+   "player": "Bafodé Diakité",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 25,
+   "shirt": "18",
+   "birth_date": 2000
+ },
+ {
+   "id": 58,
+   "player": "Alex Jimenez",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ESP",
+   "age": 20,
+   "shirt": "20",
+   "birth_date": 2005
+ },
+ {
+   "id": 59,
+   "player": "James Hill",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "23",
+   "birth_date": 2001
+ },
+ {
+   "id": 60,
+   "player": "Lewis Cook",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "4",
+   "birth_date": 1997
+ },
+ {
+   "id": 61,
+   "player": "Ryan Christie",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "SCO",
+   "age": 30,
+   "shirt": "10",
+   "birth_date": 1995
+ },
+ {
+   "id": 62,
+   "player": "Alex Scott",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 22,
+   "shirt": "8",
+   "birth_date": 2003
+ },
+ {
+   "id": 63,
+   "player": "Tyler Adams",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "USA",
+   "age": 26,
+   "shirt": "12",
+   "birth_date": 1999
+ },
+ {
+   "id": 64,
+   "player": "Marcus Tavernier",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "16",
+   "birth_date": 1999
+ },
+ {
+   "id": 65,
+   "player": "David Brooks",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "WAL",
+   "age": 28,
+   "shirt": "7",
+   "birth_date": 1997
+ },
+ {
+   "id": 66,
+   "player": "Evanilson",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 26,
+   "shirt": "9",
+   "birth_date": 1999
+ },
+ {
+   "id": 67,
+   "player": "Ben Gannon-Doak",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "SCO",
+   "age": 20,
+   "shirt": "11",
+   "birth_date": 2005
+ },
+ {
+   "id": 68,
+   "player": "Justin Kluivert",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "NED",
+   "age": 26,
+   "shirt": "19",
+   "birth_date": 1999
+ },
+ {
+   "id": 69,
+   "player": "Antoine Semenyo",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "GHA",
+   "age": 26,
+   "shirt": "24",
+   "birth_date": 1999
+ },
+ {
+   "id": 70,
+   "player": "Amine Adli",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "MAR",
+   "age": 25,
+   "shirt": "21",
+   "birth_date": 2000
+ },
+ {
+   "id": 71,
+   "player": "Eli Kroupi",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 19,
+   "shirt": "22",
+   "birth_date": 2006
+ },
+ {
+   "id": 72,
+   "player": "Enes Ünal",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "TUR",
+   "age": 28,
+   "shirt": "26",
+   "birth_date": 1997
+ },
+ {
+   "id": 73,
+   "player": "Remy Rees-Dottin",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "50",
+   "birth_date": 2006
+ },
+ {
+   "id": 74,
+   "player": "Caoimhín Kelleher",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "IRL",
+   "age": 27,
+   "shirt": "1",
+   "birth_date": 1998
+ },
+ {
+   "id": 75,
+   "player": "Hákon Valdimarsson",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "ISL",
+   "age": 24,
+   "shirt": "12",
+   "birth_date": 2001
+ },
+ {
+   "id": 76,
+   "player": "Aaron Hickey",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "SCO",
+   "age": 23,
+   "shirt": "2",
+   "birth_date": 2002
+ },
+ {
+   "id": 77,
+   "player": "Rico Henry",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "JAM",
+   "age": 28,
+   "shirt": "3",
+   "birth_date": 1997
+ },
+ {
+   "id": 78,
+   "player": "Sepp van den Berg",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "NED",
+   "age": 24,
+   "shirt": "4",
+   "birth_date": 2001
+ },
+ {
+   "id": 79,
+   "player": "Ethan Pinnock",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "JAM",
+   "age": 32,
+   "shirt": "5",
+   "birth_date": 1993
+ },
+ {
+   "id": 80,
+   "player": "Kristoffer Ajer",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "NOR",
+   "age": 27,
+   "shirt": "20",
+   "birth_date": 1998
+ },
+ {
+   "id": 81,
+   "player": "Nathan Collins",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "IRL",
+   "age": 24,
+   "shirt": "22",
+   "birth_date": 2001
+ },
+ {
+   "id": 82,
+   "player": "Michael Kayode",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ITA",
+   "age": 21,
+   "shirt": "33",
+   "birth_date": 2004
+ },
+ {
+   "id": 83,
+   "player": "Benjamin Arthur",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 20,
+   "shirt": "43",
+   "birth_date": 2005
+ },
+ {
+   "id": 84,
+   "player": "Jordan Henderson",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 35,
+   "shirt": "6",
+   "birth_date": 1990
+ },
+ {
+   "id": 85,
+   "player": "Kevin Schade",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "GER",
+   "age": 24,
+   "shirt": "7",
+   "birth_date": 2001
+ },
+ {
+   "id": 86,
+   "player": "Mathias Jensen",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "DEN",
+   "age": 30,
+   "shirt": "8",
+   "birth_date": 1995
+ },
+ {
+   "id": 87,
+   "player": "Romelle Donovan",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "45",
+   "birth_date": 2006
+ },
+ {
+   "id": 88,
+   "player": "Fábio Carvalho",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "POR",
+   "age": 23,
+   "shirt": "14",
+   "birth_date": 2002
+ },
+ {
+   "id": 89,
+   "player": "Frank Onyeka",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "NIG",
+   "age": 28,
+   "shirt": "15",
+   "birth_date": 1997
+ },
+ {
+   "id": 90,
+   "player": "Antoni Milambo",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "NED",
+   "age": 20,
+   "shirt": "17",
+   "birth_date": 2005
+ },
+ {
+   "id": 91,
+   "player": "Yehor Yarmolyuk",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "UKR",
+   "age": 21,
+   "shirt": "18",
+   "birth_date": 2004
+ },
+ {
+   "id": 92,
+   "player": "Keane Lewis-Potter",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "23",
+   "birth_date": 2001
+ },
+ {
+   "id": 93,
+   "player": "Mikkel Damsgaard",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "DEN",
+   "age": 25,
+   "shirt": "24",
+   "birth_date": 2000
+ },
+ {
+   "id": 94,
+   "player": "Myles Peart-Harris",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 23,
+   "shirt": "25",
+   "birth_date": 2002
+ },
+ {
+   "id": 95,
+   "player": "Yunus Emre Konak",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "TUR",
+   "age": 20,
+   "shirt": "26",
+   "birth_date": 2005
+ },
+ {
+   "id": 96,
+   "player": "Vitaly Janelt",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "GER",
+   "age": 27,
+   "shirt": "27",
+   "birth_date": 1998
+ },
+ {
+   "id": 97,
+   "player": "Paris Maghoma",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "32",
+   "birth_date": 2001
+ },
+ {
+   "id": 98,
+   "player": "Reiss Nelson",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "11",
+   "birth_date": 1999
+ },
+ {
+   "id": 99,
+   "player": "Igor Thiago",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 24,
+   "shirt": "9",
+   "birth_date": 2001
+ },
+ {
+   "id": 100,
+   "player": "Dango Ouattara",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BFA",
+   "age": 23,
+   "shirt": "19",
+   "birth_date": 2002
+ },
+ {
+   "id": 101,
+   "player": "Gustavo Nunes",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 20,
+   "shirt": "39",
+   "birth_date": 2005
+ },
+ {
+   "id": 102,
+   "player": "Bart Verbruggen",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "NED",
+   "age": 23,
+   "shirt": "1",
+   "birth_date": 2002
+ },
+ {
+   "id": 103,
+   "player": "Jason Steele",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 35,
+   "shirt": "23",
+   "birth_date": 1990
+ },
+ {
+   "id": 104,
+   "player": "Adam Webster",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 31,
+   "shirt": "4",
+   "birth_date": 1994
+ },
+ {
+   "id": 105,
+   "player": "Lewis Dunk",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 34,
+   "shirt": "5",
+   "birth_date": 1991
+ },
+ {
+   "id": 106,
+   "player": "Jan Paul van Hecke",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "NED",
+   "age": 25,
+   "shirt": "6",
+   "birth_date": 2000
+ },
+ {
+   "id": 107,
+   "player": "Olivier Boscagli",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 28,
+   "shirt": "21",
+   "birth_date": 1997
+ },
+ {
+   "id": 108,
+   "player": "Ferdi Kadioglu",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "TUR",
+   "age": 26,
+   "shirt": "24",
+   "birth_date": 1999
+ },
+ {
+   "id": 109,
+   "player": "Maxim De Cuyper",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "BEL",
+   "age": 25,
+   "shirt": "29",
+   "birth_date": 2000
+ },
+ {
+   "id": 110,
+   "player": "Joël Veltman",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "NED",
+   "age": 34,
+   "shirt": "34",
+   "birth_date": 1991
+ },
+ {
+   "id": 111,
+   "player": "Diego Coppola",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ITA",
+   "age": 22,
+   "shirt": "42",
+   "birth_date": 2003
+ },
+ {
+   "id": 112,
+   "player": "Solly March",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 31,
+   "shirt": "7",
+   "birth_date": 1994
+ },
+ {
+   "id": 113,
+   "player": "Brajan Gruda",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "GER",
+   "age": 21,
+   "shirt": "8",
+   "birth_date": 2004
+ },
+ {
+   "id": 114,
+   "player": "Jack Hinshelwood",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 20,
+   "shirt": "13",
+   "birth_date": 2005
+ },
+ {
+   "id": 115,
+   "player": "Carlos Baleba",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "CMR",
+   "age": 22,
+   "shirt": "17",
+   "birth_date": 2003
+ },
+ {
+   "id": 116,
+   "player": "James Milner",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 40,
+   "shirt": "20",
+   "birth_date": 1985
+ },
+ {
+   "id": 117,
+   "player": "Kaoru Mitoma",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "JPN",
+   "age": 28,
+   "shirt": "22",
+   "birth_date": 1997
+ },
+ {
+   "id": 118,
+   "player": "Diego Gómez",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "PAR",
+   "age": 22,
+   "shirt": "25",
+   "birth_date": 2003
+ },
+ {
+   "id": 119,
+   "player": "Yasin Ayari",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "SWE",
+   "age": 22,
+   "shirt": "26",
+   "birth_date": 2003
+ },
+ {
+   "id": 120,
+   "player": "Mats Wieffer",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "NED",
+   "age": 26,
+   "shirt": "27",
+   "birth_date": 1999
+ },
+ {
+   "id": 121,
+   "player": "Harry Howell",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 17,
+   "shirt": "53",
+   "birth_date": 2008
+ },
+ {
+   "id": 122,
+   "player": "Stefanos Tzimas",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "GRE",
+   "age": 20,
+   "shirt": "9",
+   "birth_date": 2005
+ },
+ {
+   "id": 123,
+   "player": "Georginio Rutter",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 23,
+   "shirt": "10",
+   "birth_date": 2002
+ },
+ {
+   "id": 124,
+   "player": "Yankuba Minteh",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "GAM",
+   "age": 21,
+   "shirt": "11",
+   "birth_date": 2004
+ },
+ {
+   "id": 125,
+   "player": "Tom Watson",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "14",
+   "birth_date": 2006
+ },
+ {
+   "id": 126,
+   "player": "Danny Welbeck",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 35,
+   "shirt": "18",
+   "birth_date": 1990
+ },
+ {
+   "id": 127,
+   "player": "Charalampos Kostoulas",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "GRE",
+   "age": 18,
+   "shirt": "19",
+   "birth_date": 2007
+ },
+ {
+   "id": 128,
+   "player": "Martin Dúbravka",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "SVK",
+   "age": 37,
+   "shirt": "1",
+   "birth_date": 1988
+ },
+ {
+   "id": 129,
+   "player": "Max Weiss",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "GER",
+   "age": 21,
+   "shirt": "13",
+   "birth_date": 2004
+ },
+ {
+   "id": 130,
+   "player": "Kyle Walker",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 35,
+   "shirt": "2",
+   "birth_date": 1990
+ },
+ {
+   "id": 131,
+   "player": "Quilindschy Hartman",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "NED",
+   "age": 24,
+   "shirt": "3",
+   "birth_date": 2001
+ },
+ {
+   "id": 132,
+   "player": "Joe Worrall",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 29,
+   "shirt": "4",
+   "birth_date": 1996
+ },
+ {
+   "id": 133,
+   "player": "Maxime Estève",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 23,
+   "shirt": "5",
+   "birth_date": 2002
+ },
+ {
+   "id": 134,
+   "player": "Axel Tuanzebe",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "COD",
+   "age": 28,
+   "shirt": "6",
+   "birth_date": 1997
+ },
+ {
+   "id": 135,
+   "player": "Bashir Humphreys",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 22,
+   "shirt": "12",
+   "birth_date": 2003
+ },
+ {
+   "id": 136,
+   "player": "Connor Roberts",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "WAL",
+   "age": 30,
+   "shirt": "14",
+   "birth_date": 1995
+ },
+ {
+   "id": 137,
+   "player": "Hjalmar Ekdal",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "SWE",
+   "age": 27,
+   "shirt": "18",
+   "birth_date": 1998
+ },
+ {
+   "id": 138,
+   "player": "Oliver Sonne",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "PER",
+   "age": 25,
+   "shirt": "22",
+   "birth_date": 2000
+ },
+ {
+   "id": 139,
+   "player": "Lucas Pires",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "BRA",
+   "age": 24,
+   "shirt": "23",
+   "birth_date": 2001
+ },
+ {
+   "id": 140,
+   "player": "Jordan Beyer",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "GER",
+   "age": 25,
+   "shirt": "36",
+   "birth_date": 2000
+ },
+ {
+   "id": 141,
+   "player": "Hannes Delcroix",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "BEL",
+   "age": 26,
+   "shirt": "44",
+   "birth_date": 1999
+ },
+ {
+   "id": 142,
+   "player": "Lesley Ugochukwu",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "FRA",
+   "age": 21,
+   "shirt": "8",
+   "birth_date": 2004
+ },
+ {
+   "id": 143,
+   "player": "Florentino",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "POR",
+   "age": 26,
+   "shirt": "16",
+   "birth_date": 1999
+ },
+ {
+   "id": 144,
+   "player": "Zian Flemming",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "NED",
+   "age": 27,
+   "shirt": "19",
+   "birth_date": 1998
+ },
+ {
+   "id": 145,
+   "player": "Josh Cullen",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "IRL",
+   "age": 29,
+   "shirt": "24",
+   "birth_date": 1996
+ },
+ {
+   "id": 146,
+   "player": "Hannibal Mejbri",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "TUN",
+   "age": 23,
+   "shirt": "28",
+   "birth_date": 2002
+ },
+ {
+   "id": 147,
+   "player": "Josh Laurent",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 30,
+   "shirt": "29",
+   "birth_date": 1995
+ },
+ {
+   "id": 148,
+   "player": "Jacob Bruun Larsen",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "DEN",
+   "age": 27,
+   "shirt": "7",
+   "birth_date": 1998
+ },
+ {
+   "id": 149,
+   "player": "Lyle Foster",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "RSA",
+   "age": 25,
+   "shirt": "9",
+   "birth_date": 2000
+ },
+ {
+   "id": 150,
+   "player": "Marcus Edwards",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 27,
+   "shirt": "10",
+   "birth_date": 1998
+ },
+ {
+   "id": 151,
+   "player": "Jaidon Anthony",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "11",
+   "birth_date": 1999
+ },
+ {
+   "id": 152,
+   "player": "Loum Tchaouna",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 22,
+   "shirt": "17",
+   "birth_date": 2003
+ },
+ {
+   "id": 153,
+   "player": "Zeki Amdouni",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "SUI",
+   "age": 25,
+   "shirt": "25",
+   "birth_date": 2000
+ },
+ {
+   "id": 154,
+   "player": "Armando Broja",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ALB",
+   "age": 24,
+   "shirt": "27",
+   "birth_date": 2001
+ },
+ {
+   "id": 155,
+   "player": "Mike Trésor",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "BEL",
+   "age": 26,
+   "shirt": "31",
+   "birth_date": 1999
+ },
+ {
+   "id": 156,
+   "player": "Jaydon Banel",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "NED",
+   "age": 21,
+   "shirt": "34",
+   "birth_date": 2004
+ },
+ {
+   "id": 157,
+   "player": "Ashley Barnes",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 36,
+   "shirt": "35",
+   "birth_date": 1989
+ },
+ {
+   "id": 158,
+   "player": "Enock Agyei",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BEL",
+   "age": 21,
+   "shirt": "48",
+   "birth_date": 2004
+ },
+ {
+   "id": 159,
+   "player": "Robert Sanchez",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "ESP",
+   "age": 28,
+   "shirt": "1",
+   "birth_date": 1997
+ },
+ {
+   "id": 160,
+   "player": "Filip Jörgensen",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "DEN",
+   "age": 23,
+   "shirt": "12",
+   "birth_date": 2002
+ },
+ {
+   "id": 161,
+   "player": "Marc Cucurella",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ESP",
+   "age": 27,
+   "shirt": "3",
+   "birth_date": 1998
+ },
+ {
+   "id": 162,
+   "player": "Tosin Adarabioyo",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "4",
+   "birth_date": 1997
+ },
+ {
+   "id": 163,
+   "player": "Benoit Badiashile",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 24,
+   "shirt": "5",
+   "birth_date": 2001
+ },
+ {
+   "id": 164,
+   "player": "Levi Colwill",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 22,
+   "shirt": "6",
+   "birth_date": 2003
+ },
+ {
+   "id": 165,
+   "player": "Jorrel Hato",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "NED",
+   "age": 19,
+   "shirt": "21",
+   "birth_date": 2006
+ },
+ {
+   "id": 166,
+   "player": "Reece James",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "24",
+   "birth_date": 1999
+ },
+ {
+   "id": 167,
+   "player": "Trevoh Chalobah",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "23",
+   "birth_date": 1999
+ },
+ {
+   "id": 168,
+   "player": "Malo Gusto",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 22,
+   "shirt": "27",
+   "birth_date": 2003
+ },
+ {
+   "id": 169,
+   "player": "Wesley Fofana",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 25,
+   "shirt": "29",
+   "birth_date": 2000
+ },
+ {
+   "id": 170,
+   "player": "Josh Acheampong",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "34",
+   "birth_date": 2006
+ },
+ {
+   "id": 171,
+   "player": "Enzo Fernández",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ARG",
+   "age": 25,
+   "shirt": "8",
+   "birth_date": 2000
+ },
+ {
+   "id": 172,
+   "player": "Cole Palmer",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 23,
+   "shirt": "10",
+   "birth_date": 2002
+ },
+ {
+   "id": 173,
+   "player": "Dário Essugo",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "POR",
+   "age": 20,
+   "shirt": "14",
+   "birth_date": 2005
+ },
+ {
+   "id": 174,
+   "player": "Andrey Santos",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "BRA",
+   "age": 21,
+   "shirt": "17",
+   "birth_date": 2004
+ },
+ {
+   "id": 175,
+   "player": "Moisés Caicedo",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ECU",
+   "age": 24,
+   "shirt": "25",
+   "birth_date": 2001
+ },
+ {
+   "id": 176,
+   "player": "Facundo Buonanotte",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ARG",
+   "age": 21,
+   "shirt": "",
+   "birth_date": 2004
+ },
+ {
+   "id": 177,
+   "player": "Roméo Lavia",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "BEL",
+   "age": 22,
+   "shirt": "45",
+   "birth_date": 2003
+ },
+ {
+   "id": 178,
+   "player": "Pedro Neto",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "POR",
+   "age": 25,
+   "shirt": "7",
+   "birth_date": 2000
+ },
+ {
+   "id": 179,
+   "player": "Liam Delap",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 22,
+   "shirt": "9",
+   "birth_date": 2003
+ },
+ {
+   "id": 180,
+   "player": "Jamie Gittens",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 21,
+   "shirt": "11",
+   "birth_date": 2004
+ },
+ {
+   "id": 181,
+   "player": "Joao Pedro",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 24,
+   "shirt": "20",
+   "birth_date": 2001
+ },
+ {
+   "id": 182,
+   "player": "Tyrique George",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "32",
+   "birth_date": 2006
+ },
+ {
+   "id": 183,
+   "player": "Marc Guiu",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ESP",
+   "age": 20,
+   "shirt": "38",
+   "birth_date": 2005
+ },
+ {
+   "id": 184,
+   "player": "Estevao",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 18,
+   "shirt": "41",
+   "birth_date": 2007
+ },
+ {
+   "id": 185,
+   "player": "Alejandro Garnacho",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ARG",
+   "age": 21,
+   "shirt": "49",
+   "birth_date": 2004
+ },
+ {
+   "id": 186,
+   "player": "Dean Henderson",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "1",
+   "birth_date": 1997
+ },
+ {
+   "id": 187,
+   "player": "Remi Matthews",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 31,
+   "shirt": "31",
+   "birth_date": 1994
+ },
+ {
+   "id": 188,
+   "player": "Daniel Muñoz",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "COL",
+   "age": 29,
+   "shirt": "2",
+   "birth_date": 1996
+ },
+ {
+   "id": 189,
+   "player": "Tyrick Mitchell",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "3",
+   "birth_date": 1999
+ },
+ {
+   "id": 190,
+   "player": "Maxence Lacroix",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 25,
+   "shirt": "5",
+   "birth_date": 2000
+ },
+ {
+   "id": 191,
+   "player": "Marc Guéhi",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "6",
+   "birth_date": 2000
+ },
+ {
+   "id": 192,
+   "player": "Nathaniel Clyne",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 35,
+   "shirt": "17",
+   "birth_date": 1990
+ },
+ {
+   "id": 193,
+   "player": "Jaydee Canvot",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 19,
+   "shirt": "23",
+   "birth_date": 2006
+ },
+ {
+   "id": 194,
+   "player": "Borna Sosa",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "CRO",
+   "age": 28,
+   "shirt": "24",
+   "birth_date": 1997
+ },
+ {
+   "id": 195,
+   "player": "Chris Richards",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "USA",
+   "age": 25,
+   "shirt": "26",
+   "birth_date": 2000
+ },
+ {
+   "id": 196,
+   "player": "Chadi Riad",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "MAR",
+   "age": 22,
+   "shirt": "34",
+   "birth_date": 2003
+ },
+ {
+   "id": 197,
+   "player": "Caleb Kporha",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "38",
+   "birth_date": 2006
+ },
+ {
+   "id": 198,
+   "player": "Jefferson Lerma",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "COL",
+   "age": 31,
+   "shirt": "8",
+   "birth_date": 1994
+ },
+ {
+   "id": 199,
+   "player": "Yéremy Pino",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ESP",
+   "age": 23,
+   "shirt": "10",
+   "birth_date": 2002
+ },
+ {
+   "id": 200,
+   "player": "Christantus Uche",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "NIG",
+   "age": 22,
+   "shirt": "12",
+   "birth_date": 2003
+ },
+ {
+   "id": 201,
+   "player": "Daichi Kamada",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "JPN",
+   "age": 29,
+   "shirt": "18",
+   "birth_date": 1996
+ },
+ {
+   "id": 202,
+   "player": "Will Hughes",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 30,
+   "shirt": "19",
+   "birth_date": 1995
+ },
+ {
+   "id": 203,
+   "player": "Adam Wharton",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 21,
+   "shirt": "20",
+   "birth_date": 2004
+ },
+ {
+   "id": 204,
+   "player": "Romain Esse",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 20,
+   "shirt": "",
+   "birth_date": 2005
+ },
+ {
+   "id": 205,
+   "player": "Cheick Doucouré",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "MLI",
+   "age": 25,
+   "shirt": "28",
+   "birth_date": 2000
+ },
+ {
+   "id": 206,
+   "player": "Naouirou Ahamada",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "FRA",
+   "age": 23,
+   "shirt": "",
+   "birth_date": 2002
+ },
+ {
+   "id": 207,
+   "player": "Justin Devenny",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "NIR",
+   "age": 22,
+   "shirt": "55",
+   "birth_date": 2003
+ },
+ {
+   "id": 208,
+   "player": "Ismaila Sarr",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "SEN",
+   "age": 27,
+   "shirt": "7",
+   "birth_date": 1998
+ },
+ {
+   "id": 209,
+   "player": "Eddie Nketiah",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "9",
+   "birth_date": 1999
+ },
+ {
+   "id": 210,
+   "player": "Jean-Philippe Mateta",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 28,
+   "shirt": "14",
+   "birth_date": 1997
+ },
+ {
+   "id": 211,
+   "player": "Jordan Pickford",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 31,
+   "shirt": "1",
+   "birth_date": 1994
+ },
+ {
+   "id": 212,
+   "player": "Mark Travers",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "IRL",
+   "age": 26,
+   "shirt": "12",
+   "birth_date": 1999
+ },
+ {
+   "id": 213,
+   "player": "Nathan Patterson",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "SCO",
+   "age": 24,
+   "shirt": "2",
+   "birth_date": 2001
+ },
+ {
+   "id": 214,
+   "player": "Michael Keane",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 33,
+   "shirt": "3",
+   "birth_date": 1992
+ },
+ {
+   "id": 215,
+   "player": "James Tarkowski",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 33,
+   "shirt": "6",
+   "birth_date": 1992
+ },
+ {
+   "id": 216,
+   "player": "Jake O’Brien",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "IRL",
+   "age": 24,
+   "shirt": "15",
+   "birth_date": 2001
+ },
+ {
+   "id": 217,
+   "player": "Vitalii Mykolenko",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "UKR",
+   "age": 26,
+   "shirt": "16",
+   "birth_date": 1999
+ },
+ {
+   "id": 218,
+   "player": "Séamus Coleman",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "IRL",
+   "age": 37,
+   "shirt": "23",
+   "birth_date": 1988
+ },
+ {
+   "id": 219,
+   "player": "Jarrad Branthwaite",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 23,
+   "shirt": "32",
+   "birth_date": 2002
+ },
+ {
+   "id": 220,
+   "player": "Adam Aznou",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "MAR",
+   "age": 19,
+   "shirt": "39",
+   "birth_date": 2006
+ },
+ {
+   "id": 221,
+   "player": "Elijah Campbell",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 21,
+   "shirt": "73",
+   "birth_date": 2004
+ },
+ {
+   "id": 222,
+   "player": "Jack Grealish",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 30,
+   "shirt": "18",
+   "birth_date": 1995
+ },
+ {
+   "id": 223,
+   "player": "Tyler Dibling",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "20",
+   "birth_date": 2006
+ },
+ {
+   "id": 224,
+   "player": "Kiernan Dewsbury-Hall",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 27,
+   "shirt": "22",
+   "birth_date": 1998
+ },
+ {
+   "id": 225,
+   "player": "Charly Alcaraz",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ARG",
+   "age": 23,
+   "shirt": "24",
+   "birth_date": 2002
+ },
+ {
+   "id": 226,
+   "player": "Idrissa Gueye",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "SEN",
+   "age": 36,
+   "shirt": "27",
+   "birth_date": 1989
+ },
+ {
+   "id": 227,
+   "player": "Merlin Röhl",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "GER",
+   "age": 23,
+   "shirt": "34",
+   "birth_date": 2002
+ },
+ {
+   "id": 228,
+   "player": "James Garner",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "37",
+   "birth_date": 2001
+ },
+ {
+   "id": 229,
+   "player": "Tim Iroegbunam",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 22,
+   "shirt": "42",
+   "birth_date": 2003
+ },
+ {
+   "id": 230,
+   "player": "Dwight McNeil",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "7",
+   "birth_date": 1999
+ },
+ {
+   "id": 231,
+   "player": "Beto",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "GNB",
+   "age": 27,
+   "shirt": "9",
+   "birth_date": 1998
+ },
+ {
+   "id": 232,
+   "player": "Iliman Ndiaye",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "SEN",
+   "age": 25,
+   "shirt": "10",
+   "birth_date": 2000
+ },
+ {
+   "id": 233,
+   "player": "Thierno Barry",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 23,
+   "shirt": "11",
+   "birth_date": 2002
+ },
+ {
+   "id": 234,
+   "player": "Bernd Leno",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "GER",
+   "age": 33,
+   "shirt": "1",
+   "birth_date": 1992
+ },
+ {
+   "id": 235,
+   "player": "Benjamin Lecomte",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "FRA",
+   "age": 34,
+   "shirt": "23",
+   "birth_date": 1991
+ },
+ {
+   "id": 236,
+   "player": "Kenny Tete",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "NED",
+   "age": 30,
+   "shirt": "2",
+   "birth_date": 1995
+ },
+ {
+   "id": 237,
+   "player": "Calvin Bassey",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "NIG",
+   "age": 26,
+   "shirt": "3",
+   "birth_date": 1999
+ },
+ {
+   "id": 238,
+   "player": "Joachim Andersen",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "DEN",
+   "age": 29,
+   "shirt": "5",
+   "birth_date": 1996
+ },
+ {
+   "id": 239,
+   "player": "Jorge Cuenca",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ESP",
+   "age": 26,
+   "shirt": "15",
+   "birth_date": 1999
+ },
+ {
+   "id": 240,
+   "player": "Timothy Castagne",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "BEL",
+   "age": 30,
+   "shirt": "21",
+   "birth_date": 1995
+ },
+ {
+   "id": 241,
+   "player": "Issa Diop",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 29,
+   "shirt": "31",
+   "birth_date": 1996
+ },
+ {
+   "id": 242,
+   "player": "Antonee Robinson",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "USA",
+   "age": 28,
+   "shirt": "33",
+   "birth_date": 1997
+ },
+ {
+   "id": 243,
+   "player": "Harrison Reed",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 30,
+   "shirt": "6",
+   "birth_date": 1995
+ },
+ {
+   "id": 244,
+   "player": "Tom Cairney",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "SCO",
+   "age": 35,
+   "shirt": "10",
+   "birth_date": 1990
+ },
+ {
+   "id": 245,
+   "player": "Sander Berge",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "NOR",
+   "age": 27,
+   "shirt": "16",
+   "birth_date": 1998
+ },
+ {
+   "id": 246,
+   "player": "Sasa Lukic",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "SRB",
+   "age": 29,
+   "shirt": "20",
+   "birth_date": 1996
+ },
+ {
+   "id": 247,
+   "player": "Josh King",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "24",
+   "birth_date": 2006
+ },
+ {
+   "id": 248,
+   "player": "Ryan Sessegnon",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "30",
+   "birth_date": 2000
+ },
+ {
+   "id": 249,
+   "player": "Emile Smith Rowe",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "32",
+   "birth_date": 2000
+ },
+ {
+   "id": 250,
+   "player": "Raúl Jiménez",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "MEX",
+   "age": 34,
+   "shirt": "7",
+   "birth_date": 1991
+ },
+ {
+   "id": 251,
+   "player": "Harry Wilson",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "WAL",
+   "age": 28,
+   "shirt": "8",
+   "birth_date": 1997
+ },
+ {
+   "id": 252,
+   "player": "Rodrigo Muniz",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 24,
+   "shirt": "9",
+   "birth_date": 2001
+ },
+ {
+   "id": 253,
+   "player": "Adama Traoré",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ESP",
+   "age": 30,
+   "shirt": "11",
+   "birth_date": 1995
+ },
+ {
+   "id": 254,
+   "player": "Alex Iwobi",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "NIG",
+   "age": 29,
+   "shirt": "17",
+   "birth_date": 1996
+ },
+ {
+   "id": 255,
+   "player": "Jonah Kusi-Asare",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "SWE",
+   "age": 18,
+   "shirt": "18",
+   "birth_date": 2007
+ },
+ {
+   "id": 256,
+   "player": "Samuel Chukwueze",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "NIG",
+   "age": 26,
+   "shirt": "19",
+   "birth_date": 1999
+ },
+ {
+   "id": 257,
+   "player": "Kevin",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 23,
+   "shirt": "22",
+   "birth_date": 2002
+ },
+ {
+   "id": 258,
+   "player": "Lucas Perri",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "BRA",
+   "age": 28,
+   "shirt": "1",
+   "birth_date": 1997
+ },
+ {
+   "id": 259,
+   "player": "Illan Meslier",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "FRA",
+   "age": 25,
+   "shirt": "16",
+   "birth_date": 2000
+ },
+ {
+   "id": 260,
+   "player": "Karl Darlow",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "WAL",
+   "age": 35,
+   "shirt": "26",
+   "birth_date": 1990
+ },
+ {
+   "id": 261,
+   "player": "Jayden Bogle",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "2",
+   "birth_date": 2000
+ },
+ {
+   "id": 262,
+   "player": "Gabriel Gudmundsson",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "SWE",
+   "age": 26,
+   "shirt": "3",
+   "birth_date": 1999
+ },
+ {
+   "id": 263,
+   "player": "Ethan Ampadu",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "WAL",
+   "age": 25,
+   "shirt": "4",
+   "birth_date": 2000
+ },
+ {
+   "id": 264,
+   "player": "Pascal Struijk",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "NED",
+   "age": 26,
+   "shirt": "5",
+   "birth_date": 1999
+ },
+ {
+   "id": 265,
+   "player": "Joe Rodon",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "WAL",
+   "age": 28,
+   "shirt": "6",
+   "birth_date": 1997
+ },
+ {
+   "id": 266,
+   "player": "Jaka Bijol",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "SVN",
+   "age": 26,
+   "shirt": "15",
+   "birth_date": 1999
+ },
+ {
+   "id": 267,
+   "player": "Sebastiaan Bornauw",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "BEL",
+   "age": 26,
+   "shirt": "23",
+   "birth_date": 1999
+ },
+ {
+   "id": 268,
+   "player": "James Justin",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 27,
+   "shirt": "24",
+   "birth_date": 1998
+ },
+ {
+   "id": 269,
+   "player": "Sam Byram",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 32,
+   "shirt": "25",
+   "birth_date": 1993
+ },
+ {
+   "id": 270,
+   "player": "Daniel James",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "WAL",
+   "age": 28,
+   "shirt": "7",
+   "birth_date": 1997
+ },
+ {
+   "id": 271,
+   "player": "Sean Longstaff",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "8",
+   "birth_date": 1997
+ },
+ {
+   "id": 272,
+   "player": "Brenden Aaronson",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "USA",
+   "age": 25,
+   "shirt": "11",
+   "birth_date": 2000
+ },
+ {
+   "id": 273,
+   "player": "Anton Stach",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "GER",
+   "age": 27,
+   "shirt": "18",
+   "birth_date": 1998
+ },
+ {
+   "id": 274,
+   "player": "Ao Tanaka",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "JPN",
+   "age": 27,
+   "shirt": "22",
+   "birth_date": 1998
+ },
+ {
+   "id": 275,
+   "player": "Sam Chambers",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 18,
+   "shirt": "42",
+   "birth_date": 2007
+ },
+ {
+   "id": 276,
+   "player": "Ilia Gruev",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "BUL",
+   "age": 25,
+   "shirt": "44",
+   "birth_date": 2000
+ },
+ {
+   "id": 277,
+   "player": "Dominic Calvert-Lewin",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "9",
+   "birth_date": 1997
+ },
+ {
+   "id": 278,
+   "player": "Joël Piroe",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "NED",
+   "age": 26,
+   "shirt": "10",
+   "birth_date": 1999
+ },
+ {
+   "id": 279,
+   "player": "Lukas Nmecha",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "GER",
+   "age": 27,
+   "shirt": "14",
+   "birth_date": 1998
+ },
+ {
+   "id": 280,
+   "player": "Noah Okafor",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "SUI",
+   "age": 25,
+   "shirt": "19",
+   "birth_date": 2000
+ },
+ {
+   "id": 281,
+   "player": "Jack Harrison",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 29,
+   "shirt": "20",
+   "birth_date": 1996
+ },
+ {
+   "id": 282,
+   "player": "Wilfried Gnonto",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ITA",
+   "age": 22,
+   "shirt": "29",
+   "birth_date": 2003
+ },
+ {
+   "id": 283,
+   "player": "Harry Gray",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 17,
+   "shirt": "",
+   "birth_date": 2008
+ },
+ {
+   "id": 284,
+   "player": "Alisson Becker",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "BRA",
+   "age": 33,
+   "shirt": "1",
+   "birth_date": 1992
+ },
+ {
+   "id": 285,
+   "player": "Giorgi Mamardashvili",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "GEO",
+   "age": 25,
+   "shirt": "25",
+   "birth_date": 2000
+ },
+ {
+   "id": 286,
+   "player": "Ármin Pécsi",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "HUN",
+   "age": 20,
+   "shirt": "41",
+   "birth_date": 2005
+ },
+ {
+   "id": 287,
+   "player": "Joe Gomez",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "2",
+   "birth_date": 1997
+ },
+ {
+   "id": 288,
+   "player": "Virgil van Dijk",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "NED",
+   "age": 34,
+   "shirt": "4",
+   "birth_date": 1991
+ },
+ {
+   "id": 289,
+   "player": "Ibrahima Konaté",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 26,
+   "shirt": "5",
+   "birth_date": 1999
+ },
+ {
+   "id": 290,
+   "player": "Milos Kerkez",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "HUN",
+   "age": 22,
+   "shirt": "6",
+   "birth_date": 2003
+ },
+ {
+   "id": 291,
+   "player": "Conor Bradley",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "NIR",
+   "age": 22,
+   "shirt": "12",
+   "birth_date": 2003
+ },
+ {
+   "id": 292,
+   "player": "Giovanni Leoni",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ITA",
+   "age": 19,
+   "shirt": "15",
+   "birth_date": 2006
+ },
+ {
+   "id": 293,
+   "player": "Andy Robertson",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "SCO",
+   "age": 31,
+   "shirt": "26",
+   "birth_date": 1994
+ },
+ {
+   "id": 294,
+   "player": "Jeremie Frimpong",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "NED",
+   "age": 25,
+   "shirt": "30",
+   "birth_date": 2000
+ },
+ {
+   "id": 295,
+   "player": "Wataru Endo",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "JPN",
+   "age": 32,
+   "shirt": "3",
+   "birth_date": 1993
+ },
+ {
+   "id": 296,
+   "player": "Florian Wirtz",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "GER",
+   "age": 22,
+   "shirt": "7",
+   "birth_date": 2003
+ },
+ {
+   "id": 297,
+   "player": "Dominik Szoboszlai",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "HUN",
+   "age": 25,
+   "shirt": "8",
+   "birth_date": 2000
+ },
+ {
+   "id": 298,
+   "player": "Alexis Mac Allister",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ARG",
+   "age": 27,
+   "shirt": "10",
+   "birth_date": 1998
+ },
+ {
+   "id": 299,
+   "player": "Curtis Jones",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "17",
+   "birth_date": 2001
+ },
+ {
+   "id": 300,
+   "player": "Ryan Gravenberch",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "NED",
+   "age": 23,
+   "shirt": "38",
+   "birth_date": 2002
+ },
+ {
+   "id": 301,
+   "player": "Trey Nyoni",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 18,
+   "shirt": "42",
+   "birth_date": 2007
+ },
+ {
+   "id": 302,
+   "player": "Alexander Isak",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "SWE",
+   "age": 26,
+   "shirt": "9",
+   "birth_date": 1999
+ },
+ {
+   "id": 303,
+   "player": "Mohamed Salah",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "EGY",
+   "age": 33,
+   "shirt": "11",
+   "birth_date": 1992
+ },
+ {
+   "id": 304,
+   "player": "Federico Chiesa",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ITA",
+   "age": 28,
+   "shirt": "14",
+   "birth_date": 1997
+ },
+ {
+   "id": 305,
+   "player": "Cody Gakpo",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "NED",
+   "age": 26,
+   "shirt": "18",
+   "birth_date": 1999
+ },
+ {
+   "id": 306,
+   "player": "Hugo Ekitiké",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 23,
+   "shirt": "22",
+   "birth_date": 2002
+ },
+ {
+   "id": 307,
+   "player": "Rio Ngumoha",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 17,
+   "shirt": "73",
+   "birth_date": 2008
+ },
+ {
+   "id": 308,
+   "player": "James Trafford",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 23,
+   "shirt": "1",
+   "birth_date": 2002
+ },
+ {
+   "id": 309,
+   "player": "Stefan Ortega",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "GER",
+   "age": 33,
+   "shirt": "18",
+   "birth_date": 1992
+ },
+ {
+   "id": 310,
+   "player": "Gianluigi Donnarumma",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "ITA",
+   "age": 26,
+   "shirt": "25",
+   "birth_date": 1999
+ },
+ {
+   "id": 311,
+   "player": "Rúben Dias",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "POR",
+   "age": 28,
+   "shirt": "3",
+   "birth_date": 1997
+ },
+ {
+   "id": 312,
+   "player": "John Stones",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 31,
+   "shirt": "5",
+   "birth_date": 1994
+ },
+ {
+   "id": 313,
+   "player": "Nathan Aké",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "NED",
+   "age": 30,
+   "shirt": "6",
+   "birth_date": 1995
+ },
+ {
+   "id": 314,
+   "player": "Rayan Aït-Nouri",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ALG",
+   "age": 24,
+   "shirt": "21",
+   "birth_date": 2001
+ },
+ {
+   "id": 315,
+   "player": "Josko Gvardiol",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "CRO",
+   "age": 24,
+   "shirt": "24",
+   "birth_date": 2001
+ },
+ {
+   "id": 316,
+   "player": "Abdulkodir Khusanov",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "UZB",
+   "age": 21,
+   "shirt": "45",
+   "birth_date": 2004
+ },
+ {
+   "id": 317,
+   "player": "Rico Lewis",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 21,
+   "shirt": "82",
+   "birth_date": 2004
+ },
+ {
+   "id": 318,
+   "player": "Tijjani Reijnders",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "NED",
+   "age": 27,
+   "shirt": "4",
+   "birth_date": 1998
+ },
+ {
+   "id": 319,
+   "player": "Mateo Kovacic",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "CRO",
+   "age": 31,
+   "shirt": "8",
+   "birth_date": 1994
+ },
+ {
+   "id": 320,
+   "player": "Rayan Cherki",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "FRA",
+   "age": 22,
+   "shirt": "10",
+   "birth_date": 2003
+ },
+ {
+   "id": 321,
+   "player": "Nico González",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ESP",
+   "age": 24,
+   "shirt": "14",
+   "birth_date": 2001
+ },
+ {
+   "id": 322,
+   "player": "Rodri",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ESP",
+   "age": 29,
+   "shirt": "16",
+   "birth_date": 1996
+ },
+ {
+   "id": 323,
+   "player": "Bernardo Silva",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "POR",
+   "age": 31,
+   "shirt": "20",
+   "birth_date": 1994
+ },
+ {
+   "id": 324,
+   "player": "Matheus Nunes",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "POR",
+   "age": 27,
+   "shirt": "27",
+   "birth_date": 1998
+ },
+ {
+   "id": 325,
+   "player": "Nico O’Reilly",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 20,
+   "shirt": "33",
+   "birth_date": 2005
+ },
+ {
+   "id": 326,
+   "player": "Kalvin Phillips",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 30,
+   "shirt": "44",
+   "birth_date": 1995
+ },
+ {
+   "id": 327,
+   "player": "Phil Foden",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "47",
+   "birth_date": 2000
+ },
+ {
+   "id": 328,
+   "player": "Oscar Bobb",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "NOR",
+   "age": 22,
+   "shirt": "52",
+   "birth_date": 2003
+ },
+ {
+   "id": 329,
+   "player": "Omar Marmoush",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "EGY",
+   "age": 26,
+   "shirt": "7",
+   "birth_date": 1999
+ },
+ {
+   "id": 330,
+   "player": "Erling Haaland",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "NOR",
+   "age": 25,
+   "shirt": "9",
+   "birth_date": 2000
+ },
+ {
+   "id": 331,
+   "player": "Jérémy Doku",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BEL",
+   "age": 23,
+   "shirt": "11",
+   "birth_date": 2002
+ },
+ {
+   "id": 332,
+   "player": "Savinho",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 21,
+   "shirt": "26",
+   "birth_date": 2004
+ },
+ {
+   "id": 333,
+   "player": "Altay Bayindir",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "TUR",
+   "age": 27,
+   "shirt": "1",
+   "birth_date": 1998
+ },
+ {
+   "id": 334,
+   "player": "Tom Heaton",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 39,
+   "shirt": "22",
+   "birth_date": 1986
+ },
+ {
+   "id": 335,
+   "player": "Senne Lammens",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "BEL",
+   "age": 23,
+   "shirt": "31",
+   "birth_date": 2002
+ },
+ {
+   "id": 336,
+   "player": "Diogo Dalot",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "POR",
+   "age": 26,
+   "shirt": "2",
+   "birth_date": 1999
+ },
+ {
+   "id": 337,
+   "player": "Noussair Mazraoui",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "MAR",
+   "age": 28,
+   "shirt": "3",
+   "birth_date": 1997
+ },
+ {
+   "id": 338,
+   "player": "Matthijs de Ligt",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "NED",
+   "age": 26,
+   "shirt": "4",
+   "birth_date": 1999
+ },
+ {
+   "id": 339,
+   "player": "Harry Maguire",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 32,
+   "shirt": "5",
+   "birth_date": 1993
+ },
+ {
+   "id": 340,
+   "player": "Lisandro Martínez",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ARG",
+   "age": 28,
+   "shirt": "6",
+   "birth_date": 1997
+ },
+ {
+   "id": 341,
+   "player": "Tyrell Malacia",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "NED",
+   "age": 26,
+   "shirt": "12",
+   "birth_date": 1999
+ },
+ {
+   "id": 342,
+   "player": "Patrick Dorgu",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "DEN",
+   "age": 21,
+   "shirt": "13",
+   "birth_date": 2004
+ },
+ {
+   "id": 343,
+   "player": "Leny Yoro",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 20,
+   "shirt": "15",
+   "birth_date": 2005
+ },
+ {
+   "id": 344,
+   "player": "Luke Shaw",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 30,
+   "shirt": "23",
+   "birth_date": 1995
+ },
+ {
+   "id": 345,
+   "player": "Ayden Heaven",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "26",
+   "birth_date": 2006
+ },
+ {
+   "id": 346,
+   "player": "Tyler Fredricson",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 20,
+   "shirt": "33",
+   "birth_date": 2005
+ },
+ {
+   "id": 347,
+   "player": "Diego León",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "PAR",
+   "age": 18,
+   "shirt": "35",
+   "birth_date": 2007
+ },
+ {
+   "id": 348,
+   "player": "Mason Mount",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 27,
+   "shirt": "7",
+   "birth_date": 1998
+ },
+ {
+   "id": 349,
+   "player": "Bruno Fernandes",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "POR",
+   "age": 31,
+   "shirt": "8",
+   "birth_date": 1994
+ },
+ {
+   "id": 350,
+   "player": "Casemiro",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "BRA",
+   "age": 33,
+   "shirt": "18",
+   "birth_date": 1992
+ },
+ {
+   "id": 351,
+   "player": "Manuel Ugarte",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "URU",
+   "age": 24,
+   "shirt": "25",
+   "birth_date": 2001
+ },
+ {
+   "id": 352,
+   "player": "Kobbie Mainoo",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 20,
+   "shirt": "37",
+   "birth_date": 2005
+ },
+ {
+   "id": 353,
+   "player": "Matheus Cunha",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 26,
+   "shirt": "10",
+   "birth_date": 1999
+ },
+ {
+   "id": 354,
+   "player": "Joshua Zirkzee",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "NED",
+   "age": 24,
+   "shirt": "11",
+   "birth_date": 2001
+ },
+ {
+   "id": 355,
+   "player": "Amad Diallo",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "CIV",
+   "age": 23,
+   "shirt": "16",
+   "birth_date": 2002
+ },
+ {
+   "id": 356,
+   "player": "Bryan Mbeumo",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "CMR",
+   "age": 26,
+   "shirt": "19",
+   "birth_date": 1999
+ },
+ {
+   "id": 357,
+   "player": "Benjamin Sesko",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "SVN",
+   "age": 11,
+   "shirt": "30",
+   "birth_date": 2014
+ },
+ {
+   "id": 358,
+   "player": "Nick Pope",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 33,
+   "shirt": "1",
+   "birth_date": 1992
+ },
+ {
+   "id": 359,
+   "player": "Aaron Ramsdale",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 27,
+   "shirt": "32",
+   "birth_date": 1998
+ },
+ {
+   "id": 360,
+   "player": "Kieran Trippier",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 35,
+   "shirt": "2",
+   "birth_date": 1990
+ },
+ {
+   "id": 361,
+   "player": "Lewis Hall",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 21,
+   "shirt": "3",
+   "birth_date": 2004
+ },
+ {
+   "id": 362,
+   "player": "Sven Botman",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "NED",
+   "age": 26,
+   "shirt": "4",
+   "birth_date": 1999
+ },
+ {
+   "id": 363,
+   "player": "Fabian Schär",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "SUI",
+   "age": 34,
+   "shirt": "5",
+   "birth_date": 1991
+ },
+ {
+   "id": 364,
+   "player": "Jamaal Lascelles",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 32,
+   "shirt": "6",
+   "birth_date": 1993
+ },
+ {
+   "id": 365,
+   "player": "Malick Thiaw",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "GER",
+   "age": 24,
+   "shirt": "12",
+   "birth_date": 2001
+ },
+ {
+   "id": 366,
+   "player": "Emil Krafth",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "SWE",
+   "age": 31,
+   "shirt": "17",
+   "birth_date": 1994
+ },
+ {
+   "id": 367,
+   "player": "Tino Livramento",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 23,
+   "shirt": "21",
+   "birth_date": 2002
+ },
+ {
+   "id": 368,
+   "player": "Harrison Ashby",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "SCO",
+   "age": 24,
+   "shirt": "30",
+   "birth_date": 2001
+ },
+ {
+   "id": 369,
+   "player": "Dan Burn",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 33,
+   "shirt": "33",
+   "birth_date": 1992
+ },
+ {
+   "id": 370,
+   "player": "Alex Murphy",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "IRL",
+   "age": 21,
+   "shirt": "37",
+   "birth_date": 2004
+ },
+ {
+   "id": 371,
+   "player": "Joelinton",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "BRA",
+   "age": 29,
+   "shirt": "7",
+   "birth_date": 1996
+ },
+ {
+   "id": 372,
+   "player": "Sandro Tonali",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ITA",
+   "age": 25,
+   "shirt": "8",
+   "birth_date": 2000
+ },
+ {
+   "id": 373,
+   "player": "Harvey Barnes",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "11",
+   "birth_date": 1997
+ },
+ {
+   "id": 374,
+   "player": "Jacob Murphy",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 30,
+   "shirt": "23",
+   "birth_date": 1995
+ },
+ {
+   "id": 375,
+   "player": "Joe Willock",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "28",
+   "birth_date": 1999
+ },
+ {
+   "id": 376,
+   "player": "Bruno Guimarães",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "BRA",
+   "age": 28,
+   "shirt": "39",
+   "birth_date": 1997
+ },
+ {
+   "id": 377,
+   "player": "Jacob Ramsey",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "41",
+   "birth_date": 2001
+ },
+ {
+   "id": 378,
+   "player": "Lewis Miley",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "67",
+   "birth_date": 2006
+ },
+ {
+   "id": 379,
+   "player": "Yoane Wissa",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "COD",
+   "age": 29,
+   "shirt": "9",
+   "birth_date": 1996
+ },
+ {
+   "id": 380,
+   "player": "Anthony Gordon",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "10",
+   "birth_date": 2001
+ },
+ {
+   "id": 381,
+   "player": "William Osula",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "DEN",
+   "age": 22,
+   "shirt": "18",
+   "birth_date": 2003
+ },
+ {
+   "id": 382,
+   "player": "Anthony Elanga",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "SWE",
+   "age": 23,
+   "shirt": "20",
+   "birth_date": 2002
+ },
+ {
+   "id": 383,
+   "player": "Nick Woltemade",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "GER",
+   "age": 23,
+   "shirt": "27",
+   "birth_date": 2002
+ },
+ {
+   "id": 384,
+   "player": "Park Seung-Soo",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "KOR",
+   "age": 18,
+   "shirt": "64",
+   "birth_date": 2007
+ },
+ {
+   "id": 385,
+   "player": "John Victor",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "BRA",
+   "age": 29,
+   "shirt": "13",
+   "birth_date": 1996
+ },
+ {
+   "id": 386,
+   "player": "Angus Gunn",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "SCO",
+   "age": 30,
+   "shirt": "18",
+   "birth_date": 1995
+ },
+ {
+   "id": 387,
+   "player": "Matz Sels",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "BEL",
+   "age": 33,
+   "shirt": "26",
+   "birth_date": 1992
+ },
+ {
+   "id": 388,
+   "player": "Neco Williams",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "WAL",
+   "age": 24,
+   "shirt": "3",
+   "birth_date": 2001
+ },
+ {
+   "id": 389,
+   "player": "Morato",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "BRA",
+   "age": 24,
+   "shirt": "4",
+   "birth_date": 2001
+ },
+ {
+   "id": 390,
+   "player": "Murillo",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "BRA",
+   "age": 23,
+   "shirt": "5",
+   "birth_date": 2002
+ },
+ {
+   "id": 391,
+   "player": "Jair Cunha",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "BRA",
+   "age": 20,
+   "shirt": "23",
+   "birth_date": 2005
+ },
+ {
+   "id": 392,
+   "player": "Willy Boly",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "CIV",
+   "age": 34,
+   "shirt": "30",
+   "birth_date": 1991
+ },
+ {
+   "id": 393,
+   "player": "Nikola Milenkovic",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "SRB",
+   "age": 28,
+   "shirt": "31",
+   "birth_date": 1997
+ },
+ {
+   "id": 394,
+   "player": "Ola Aina",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "NIG",
+   "age": 29,
+   "shirt": "34",
+   "birth_date": 1996
+ },
+ {
+   "id": 395,
+   "player": "Oleksandr Zinchenko",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "UKR",
+   "age": 29,
+   "shirt": "35",
+   "birth_date": 1996
+ },
+ {
+   "id": 396,
+   "player": "Nicolò Savona",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ITA",
+   "age": 22,
+   "shirt": "37",
+   "birth_date": 2003
+ },
+ {
+   "id": 397,
+   "player": "Zach Abbott",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "44",
+   "birth_date": 2006
+ },
+ {
+   "id": 398,
+   "player": "Ibrahim Sangaré",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "CIV",
+   "age": 28,
+   "shirt": "6",
+   "birth_date": 1997
+ },
+ {
+   "id": 399,
+   "player": "Elliot Anderson",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 23,
+   "shirt": "8",
+   "birth_date": 2002
+ },
+ {
+   "id": 400,
+   "player": "Morgan Gibbs-White",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 26,
+   "shirt": "10",
+   "birth_date": 1999
+ },
+ {
+   "id": 401,
+   "player": "Douglas Luiz",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "BRA",
+   "age": 27,
+   "shirt": "12",
+   "birth_date": 1998
+ },
+ {
+   "id": 402,
+   "player": "Nicolás Domínguez",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ARG",
+   "age": 27,
+   "shirt": "16",
+   "birth_date": 1998
+ },
+ {
+   "id": 403,
+   "player": "Ryan Yates",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "22",
+   "birth_date": 1997
+ },
+ {
+   "id": 404,
+   "player": "James McAtee",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 23,
+   "shirt": "24",
+   "birth_date": 2002
+ },
+ {
+   "id": 405,
+   "player": "Callum Hudson-Odoi",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "7",
+   "birth_date": 2000
+ },
+ {
+   "id": 406,
+   "player": "Taiwo Awoniyi",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "NIG",
+   "age": 28,
+   "shirt": "9",
+   "birth_date": 1997
+ },
+ {
+   "id": 407,
+   "player": "Chris Wood",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "NZL",
+   "age": 34,
+   "shirt": "11",
+   "birth_date": 1991
+ },
+ {
+   "id": 408,
+   "player": "Dan Ndoye",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "SUI",
+   "age": 25,
+   "shirt": "14",
+   "birth_date": 2000
+ },
+ {
+   "id": 409,
+   "player": "Arnaud Kalimuendo",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 24,
+   "shirt": "17",
+   "birth_date": 2001
+ },
+ {
+   "id": 410,
+   "player": "Igor Jesus",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 24,
+   "shirt": "19",
+   "birth_date": 2001
+ },
+ {
+   "id": 411,
+   "player": "Omari Hutchinson",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 22,
+   "shirt": "21",
+   "birth_date": 2003
+ },
+ {
+   "id": 412,
+   "player": "Dilane Bakwa",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 23,
+   "shirt": "26",
+   "birth_date": 2002
+ },
+ {
+   "id": 413,
+   "player": "Anthony Patterson",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "1",
+   "birth_date": 2000
+ },
+ {
+   "id": 414,
+   "player": "Robin Roefs",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "NED",
+   "age": 23,
+   "shirt": "22",
+   "birth_date": 2002
+ },
+ {
+   "id": 415,
+   "player": "Timothée Pembélé",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "FRA",
+   "age": 23,
+   "shirt": "---",
+   "birth_date": 2002
+ },
+ {
+   "id": 416,
+   "player": "Dennis Cirkin",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 23,
+   "shirt": "3",
+   "birth_date": 2002
+ },
+ {
+   "id": 417,
+   "player": "Dan Ballard",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "NIR",
+   "age": 26,
+   "shirt": "5",
+   "birth_date": 1999
+ },
+ {
+   "id": 418,
+   "player": "Lutsharel Geertruida",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "NED",
+   "age": 25,
+   "shirt": "6",
+   "birth_date": 2000
+ },
+ {
+   "id": 419,
+   "player": "Omar Alderete",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "PAR",
+   "age": 29,
+   "shirt": "15",
+   "birth_date": 1996
+ },
+ {
+   "id": 420,
+   "player": "Reinildo Mandava",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "MOZ",
+   "age": 32,
+   "shirt": "17",
+   "birth_date": 1993
+ },
+ {
+   "id": 421,
+   "player": "Nordi Mukiele",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 28,
+   "shirt": "20",
+   "birth_date": 1997
+ },
+ {
+   "id": 422,
+   "player": "Arthur Masuaku",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "COD",
+   "age": 32,
+   "shirt": "---",
+   "birth_date": 1993
+ },
+ {
+   "id": 423,
+   "player": "Trai Hume",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "NIR",
+   "age": 23,
+   "shirt": "32",
+   "birth_date": 2002
+ },
+ {
+   "id": 424,
+   "player": "Zak Johnson",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 21,
+   "shirt": "41",
+   "birth_date": 2004
+ },
+ {
+   "id": 425,
+   "player": "Aji Alese",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "42",
+   "birth_date": 2000
+ },
+ {
+   "id": 426,
+   "player": "Joe Anderson",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "45",
+   "birth_date": 2001
+ },
+ {
+   "id": 427,
+   "player": "Jay Matete",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "48",
+   "birth_date": 2001
+ },
+ {
+   "id": 428,
+   "player": "Abdoullah Ba",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "FRA",
+   "age": 22,
+   "shirt": "46",
+   "birth_date": 2003
+ },
+ {
+   "id": 429,
+   "player": "Dan Neil",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 24,
+   "shirt": "---",
+   "birth_date": 2001
+ },
+ {
+   "id": 430,
+   "player": "Chris Rigg",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 18,
+   "shirt": "11",
+   "birth_date": 2014
+ },
+ {
+   "id": 431,
+   "player": "Luke O'Nien",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 31,
+   "shirt": "13",
+   "birth_date": 2012
+ },
+ {
+   "id": 432,
+   "player": "Habib Diarra",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "SEN",
+   "age": 22,
+   "shirt": "19",
+   "birth_date": 2006
+ },
+ {
+   "id": 433,
+   "player": "Noah Sadiki",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "COD",
+   "age": 21,
+   "shirt": "27",
+   "birth_date": 1998
+ },
+ {
+   "id": 434,
+   "player": "Enzo Le Fée",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "FRA",
+   "age": 25,
+   "shirt": "28",
+   "birth_date": 1997
+ },
+ {
+   "id": 435,
+   "player": "Granit Xhaka",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "SUI",
+   "age": 33,
+   "shirt": "34",
+   "birth_date": 1991
+ },
+ {
+   "id": 436,
+   "player": "Harrison Jones",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 21,
+   "shirt": "50",
+   "birth_date": 1975
+ },
+ {
+   "id": 437,
+   "player": "Chemsdine Talbi",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "MAR",
+   "age": 20,
+   "shirt": "7",
+   "birth_date": 2005
+ },
+ {
+   "id": 438,
+   "player": "Brian Brobbey",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "NED",
+   "age": 23,
+   "shirt": "9",
+   "birth_date": 2002
+ },
+ {
+   "id": 439,
+   "player": "Eliezer Mayenda",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ESP",
+   "age": 20,
+   "shirt": "12",
+   "birth_date": 2005
+ },
+ {
+   "id": 440,
+   "player": "Romaine Mundle",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 22,
+   "shirt": "14",
+   "birth_date": 2003
+ },
+ {
+   "id": 441,
+   "player": "Wilson Isidor",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 25,
+   "shirt": "18",
+   "birth_date": 2000
+ },
+ {
+   "id": 442,
+   "player": "Simon Adingra",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "CIV",
+   "age": 24,
+   "shirt": "24",
+   "birth_date": 2001
+ },
+ {
+   "id": 443,
+   "player": "Bertrand Traoré",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BFA",
+   "age": 30,
+   "shirt": "25",
+   "birth_date": 1995
+ },
+ {
+   "id": 444,
+   "player": "Ahmed Abdullahi",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "NIG",
+   "age": 21,
+   "shirt": "29",
+   "birth_date": 2004
+ },
+ {
+   "id": 445,
+   "player": "Ian Poveda",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "COL",
+   "age": 25,
+   "shirt": "36",
+   "birth_date": 2000
+ },
+ {
+   "id": 446,
+   "player": "Guglielmo Vicario",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "ITA",
+   "age": 29,
+   "shirt": "1",
+   "birth_date": 1996
+ },
+ {
+   "id": 447,
+   "player": "Antonin Kinsky",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "CZE",
+   "age": 22,
+   "shirt": "31",
+   "birth_date": 2003
+ },
+ {
+   "id": 448,
+   "player": "Radu Dragusin",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ROU",
+   "age": 23,
+   "shirt": "3",
+   "birth_date": 2002
+ },
+ {
+   "id": 449,
+   "player": "Kevin Danso",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "AUT",
+   "age": 27,
+   "shirt": "4",
+   "birth_date": 1998
+ },
+ {
+   "id": 450,
+   "player": "Destiny Udogie",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ITA",
+   "age": 23,
+   "shirt": "13",
+   "birth_date": 2002
+ },
+ {
+   "id": 451,
+   "player": "Cristian Romero",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "ARG",
+   "age": 27,
+   "shirt": "17",
+   "birth_date": 1998
+ },
+ {
+   "id": 452,
+   "player": "Pedro Porro",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ESP",
+   "age": 26,
+   "shirt": "23",
+   "birth_date": 1999
+ },
+ {
+   "id": 453,
+   "player": "Djed Spence",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 25,
+   "shirt": "24",
+   "birth_date": 2000
+ },
+ {
+   "id": 454,
+   "player": "Kota Takai",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "JPN",
+   "age": 21,
+   "shirt": "---",
+   "birth_date": 2004
+ },
+ {
+   "id": 455,
+   "player": "Ben Davies",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "WAL",
+   "age": 32,
+   "shirt": "33",
+   "birth_date": 1993
+ },
+ {
+   "id": 456,
+   "player": "Micky van de Ven",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "NED",
+   "age": 24,
+   "shirt": "37",
+   "birth_date": 2001
+ },
+ {
+   "id": 457,
+   "player": "João Palhinha",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "POR",
+   "age": 30,
+   "shirt": "6",
+   "birth_date": 1995
+ },
+ {
+   "id": 458,
+   "player": "Xavi Simons",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "NED",
+   "age": 22,
+   "shirt": "7",
+   "birth_date": 2003
+ },
+ {
+   "id": 459,
+   "player": "Yves Bissouma",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "MLI",
+   "age": 29,
+   "shirt": "8",
+   "birth_date": 1996
+ },
+ {
+   "id": 460,
+   "player": "James Maddison",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 29,
+   "shirt": "10",
+   "birth_date": 1996
+ },
+ {
+   "id": 461,
+   "player": "Archie Gray",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 19,
+   "shirt": "14",
+   "birth_date": 2006
+ },
+ {
+   "id": 462,
+   "player": "Lucas Bergvall",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "SWE",
+   "age": 19,
+   "shirt": "15",
+   "birth_date": 2006
+ },
+ {
+   "id": 463,
+   "player": "Mohammed Kudus",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "GHA",
+   "age": 25,
+   "shirt": "20",
+   "birth_date": 2000
+ },
+ {
+   "id": 464,
+   "player": "Dejan Kulusevski",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "SWE",
+   "age": 25,
+   "shirt": "21",
+   "birth_date": 2000
+ },
+ {
+   "id": 465,
+   "player": "Pape Matar Sarr",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "SEN",
+   "age": 23,
+   "shirt": "29",
+   "birth_date": 2002
+ },
+ {
+   "id": 466,
+   "player": "Rodrigo Bentancur",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "URU",
+   "age": 28,
+   "shirt": "30",
+   "birth_date": 1997
+ },
+ {
+   "id": 467,
+   "player": "Richarlison",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 28,
+   "shirt": "9",
+   "birth_date": 1997
+ },
+ {
+   "id": 468,
+   "player": "Mathys Tel",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 20,
+   "shirt": "11",
+   "birth_date": 2005
+ },
+ {
+   "id": 469,
+   "player": "Dominic Solanke",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "19",
+   "birth_date": 1997
+ },
+ {
+   "id": 470,
+   "player": "Brennan Johnson",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "WAL",
+   "age": 24,
+   "shirt": "22",
+   "birth_date": 2001
+ },
+ {
+   "id": 471,
+   "player": "Wilson Odobert",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 21,
+   "shirt": "28",
+   "birth_date": 2004
+ },
+ {
+   "id": 472,
+   "player": "Randal Kolo Muani",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "FRA",
+   "age": 27,
+   "shirt": "39",
+   "birth_date": 1998
+ },
+ {
+   "id": 473,
+   "player": "Dane Scarlett",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 21,
+   "shirt": "44",
+   "birth_date": 2004
+ },
+ {
+   "id": 474,
+   "player": "Mads Hermansen",
+   "difficulty": "medium",
+   "position": "GK",
+   "nation": "DEN",
+   "age": 25,
+   "shirt": "1",
+   "birth_date": 2000
+ },
+ {
+   "id": 475,
+   "player": "Lukasz Fabianski",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "POL",
+   "age": 40,
+   "shirt": "22",
+   "birth_date": 1985
+ },
+ {
+   "id": 476,
+   "player": "Alphonse Areola",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "FRA",
+   "age": 32,
+   "shirt": "23",
+   "birth_date": 1993
+ },
+ {
+   "id": 477,
+   "player": "Kyle Walker-Peters",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "2",
+   "birth_date": 1997
+ },
+ {
+   "id": 478,
+   "player": "Maximilian Kilman",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 28,
+   "shirt": "3",
+   "birth_date": 1997
+ },
+ {
+   "id": 479,
+   "player": "Igor Julio",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "BRA",
+   "age": 27,
+   "shirt": "5",
+   "birth_date": 1998
+ },
+ {
+   "id": 480,
+   "player": "El Hadji Malick Diouf",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "SEN",
+   "age": 21,
+   "shirt": "12",
+   "birth_date": 2004
+ },
+ {
+   "id": 481,
+   "player": "Konstantinos Mavropanos",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "GRE",
+   "age": 28,
+   "shirt": "15",
+   "birth_date": 1997
+ },
+ {
+   "id": 482,
+   "player": "Jean-Clair Todibo",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "FRA",
+   "age": 26,
+   "shirt": "25",
+   "birth_date": 1999
+ },
+ {
+   "id": 483,
+   "player": "Aaron Wan-Bissaka",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "COD",
+   "age": 28,
+   "shirt": "29",
+   "birth_date": 1997
+ },
+ {
+   "id": 484,
+   "player": "Ollie Scarles",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ENG",
+   "age": 20,
+   "shirt": "30",
+   "birth_date": 2005
+ },
+ {
+   "id": 485,
+   "player": "James Ward-Prowse",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 31,
+   "shirt": "8",
+   "birth_date": 1994
+ },
+ {
+   "id": 486,
+   "player": "Lucas Paquetá",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "BRA",
+   "age": 28,
+   "shirt": "10",
+   "birth_date": 1997
+ },
+ {
+   "id": 487,
+   "player": "Mateus Fernandes",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "POR",
+   "age": 21,
+   "shirt": "18",
+   "birth_date": 2004
+ },
+ {
+   "id": 488,
+   "player": "Guido Rodríguez",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "ARG",
+   "age": 31,
+   "shirt": "24",
+   "birth_date": 1994
+ },
+ {
+   "id": 489,
+   "player": "Soungoutou Magassa",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "FRA",
+   "age": 22,
+   "shirt": "27",
+   "birth_date": 2003
+ },
+ {
+   "id": 490,
+   "player": "Tomáš Souček",
+   "difficulty": "easy",
+   "position": "MF",
+   "nation": "CZE",
+   "age": 30,
+   "shirt": "28",
+   "birth_date": 1995
+ },
+ {
+   "id": 491,
+   "player": "Freddie Potts",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 22,
+   "shirt": "32",
+   "birth_date": 2003
+ },
+ {
+   "id": 492,
+   "player": "Andy Irving",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "SCO",
+   "age": 25,
+   "shirt": "39",
+   "birth_date": 2000
+ },
+ {
+   "id": 493,
+   "player": "George Earthy",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "ENG",
+   "age": 21,
+   "shirt": "40",
+   "birth_date": 2004
+ },
+ {
+   "id": 494,
+   "player": "Crysencio Summerville",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "NED",
+   "age": 24,
+   "shirt": "7",
+   "birth_date": 2001
+ },
+ {
+   "id": 495,
+   "player": "Callum Wilson",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 33,
+   "shirt": "9",
+   "birth_date": 1992
+ },
+ {
+   "id": 496,
+   "player": "Niclas Füllkrug",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "GER",
+   "age": 32,
+   "shirt": "11",
+   "birth_date": 1993
+ },
+ {
+   "id": 497,
+   "player": "Luis Guilherme",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "BRA",
+   "age": 19,
+   "shirt": "17",
+   "birth_date": 2006
+ },
+ {
+   "id": 498,
+   "player": "Jarrod Bowen",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "ENG",
+   "age": 29,
+   "shirt": "20",
+   "birth_date": 1996
+ },
+ {
+   "id": 499,
+   "player": "Callum Marshall",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "NIR",
+   "age": 21,
+   "shirt": "50",
+   "birth_date": 2004
+ },
+ {
+   "id": 500,
+   "player": "José Sá",
+   "difficulty": "easy",
+   "position": "GK",
+   "nation": "POR",
+   "age": 33,
+   "shirt": "1",
+   "birth_date": 2024
+ },
+ {
+   "id": 501,
+   "player": "Sam Johnstone",
+   "difficulty": "hard",
+   "position": "GK",
+   "nation": "ENG",
+   "age": 32,
+   "shirt": "31",
+   "birth_date": 1994
+ },
+ {
+   "id": 502,
+   "player": "Matt Doherty",
+   "difficulty": "easy",
+   "position": "DF",
+   "nation": "IRL",
+   "age": 34,
+   "shirt": "2",
+   "birth_date": 2023
+ },
+ {
+   "id": 503,
+   "player": "Hugo Bueno",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "ESP",
+   "age": 23,
+   "shirt": "3",
+   "birth_date": 2022
+ },
+ {
+   "id": 504,
+   "player": "Santiago Bueno",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "URU",
+   "age": 27,
+   "shirt": "4",
+   "birth_date": 2021
+ },
+ {
+   "id": 505,
+   "player": "David Møller Wolfe",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "NOR",
+   "age": 23,
+   "shirt": "6",
+   "birth_date": 2019
+ },
+ {
+   "id": 506,
+   "player": "Emmanuel Agbadou",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "CIV",
+   "age": 28,
+   "shirt": "12",
+   "birth_date": 2013
+ },
+ {
+   "id": 507,
+   "player": "Yerson Mosquera",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "COL",
+   "age": 24,
+   "shirt": "15",
+   "birth_date": 2010
+ },
+ {
+   "id": 508,
+   "player": "Rodrigo Gomes",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "POR",
+   "age": 22,
+   "shirt": "21",
+   "birth_date": 2004
+ },
+ {
+   "id": 509,
+   "player": "Toti Gomes",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "POR",
+   "age": 27,
+   "shirt": "24",
+   "birth_date": 2001
+ },
+ {
+   "id": 510,
+   "player": "Ki-Jana Hoever",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "NED",
+   "age": 24,
+   "shirt": "26",
+   "birth_date": 1999
+ },
+ {
+   "id": 511,
+   "player": "Ladislav Krejčí",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "CZE",
+   "age": 26,
+   "shirt": "37",
+   "birth_date": 1988
+ },
+ {
+   "id": 512,
+   "player": "Jackson Tchatchoua",
+   "difficulty": "hard",
+   "position": "DF",
+   "nation": "CMR",
+   "age": 24,
+   "shirt": "28",
+   "birth_date": 1997
+ },
+ {
+   "id": 513,
+   "player": "Marshall Munetsi",
+   "difficulty": "medium",
+   "position": "DF",
+   "nation": "ZIM",
+   "age": 29,
+   "shirt": "5",
+   "birth_date": 2020
+ },
+ {
+   "id": 514,
+   "player": "André",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "BRA",
+   "age": 24,
+   "shirt": "7",
+   "birth_date": 2018
+ },
+ {
+   "id": 515,
+   "player": "João Gomes",
+   "difficulty": "medium",
+   "position": "MF",
+   "nation": "BRA",
+   "age": 24,
+   "shirt": "8",
+   "birth_date": 2017
+ },
+ {
+   "id": 516,
+   "player": "Jhon Arias",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "COL",
+   "age": 28,
+   "shirt": "10",
+   "birth_date": 2015
+ },
+ {
+   "id": 517,
+   "player": "Jean-Ricner Bellegarde",
+   "difficulty": "hard",
+   "position": "MF",
+   "nation": "HAI",
+   "age": 27,
+   "shirt": "27",
+   "birth_date": 1998
+ },
+ {
+   "id": 518,
+   "player": "Jørgen Strand Larsen",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "NOR",
+   "age": 25,
+   "shirt": "9",
+   "birth_date": 2016
+ },
+ {
+   "id": 519,
+   "player": "Hwang Hee-Chan",
+   "difficulty": "easy",
+   "position": "FW",
+   "nation": "KOR",
+   "age": 30,
+   "shirt": "11",
+   "birth_date": 2014
+ },
+ {
+   "id": 520,
+   "player": "Tolu Arokodare",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "NIG",
+   "age": 25,
+   "shirt": "14",
+   "birth_date": 2011
+ },
+ {
+   "id": 521,
+   "player": "Tawanda Chirewa",
+   "difficulty": "hard",
+   "position": "FW",
+   "nation": "ZIM",
+   "age": 22,
+   "shirt": "23",
+   "birth_date": 2002
+ },
+ {
+   "id": 522,
+   "player": "Fer López",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "ESP",
+   "age": 21,
+   "shirt": "28",
+   "birth_date": 1997
+ },
+ {
+   "id": 523,
+   "player": "Enso González",
+   "difficulty": "medium",
+   "position": "FW",
+   "nation": "PAR",
+   "age": 21,
+   "shirt": "30",
+   "birth_date": 1995
+ }
+],
+
+    
     "teams": [
         {
             "id": 1,
@@ -4467,7 +7084,7 @@
         },
         {
             "id": 463,
-            "name": "FC Nordsj├Žlland"
+            "name": "FC Nordsjaelland"
         },
         {
             "id": 464,

@@ -1,10 +1,15 @@
 // app/api.js
 // Minden adat helyben, a bundle-ölt JSON-ból jön.
+
 import gameData from "./app/data/export-game-data.json";
 
+// export-game-data.json szerkezete:
+// { players: [...], teams: [...], transfers: [...] }
 const ALL_PLAYERS = Array.isArray(gameData.players) ? gameData.players : [];
 const ALL_TEAMS = Array.isArray(gameData.teams) ? gameData.teams : [];
-const ALL_TRANSFERS = Array.isArray(gameData.transfers) ? gameData.transfers : [];
+const ALL_TRANSFERS = Array.isArray(gameData.transfers)
+  ? gameData.transfers
+  : [];
 
 // Véletlen elem
 function randomItem(arr) {
@@ -13,27 +18,43 @@ function randomItem(arr) {
 
 // ---- 1) Játékos választása (csak difficulty-ra szűrünk, leagueId-t most hanyagoljuk) ----
 function getRandomPlayer(leagueId, difficulty) {
-  if (!ALL_PLAYERS.length) {
-    throw new Error("Nincs egyetlen játékos sem a JSON-ban.");
-  }
+  console.log("ALL_PLAYERS length:", ALL_PLAYERS.length);
 
   let pool = ALL_PLAYERS;
 
   if (difficulty) {
     const diff = String(difficulty).toLowerCase().trim();
     const filtered = ALL_PLAYERS.filter(
-      (p) =>
-        String(p.difficulty || "").toLowerCase().trim() === diff
+      (p) => String(p.difficulty || "").toLowerCase().trim() === diff
     );
     if (filtered.length) {
       pool = filtered;
     }
   }
 
+  // ha a szűrés után üres, essünk vissza az összesre
+  if (!pool.length && ALL_PLAYERS.length) {
+    pool = ALL_PLAYERS;
+  }
+
+  // végső fallback – ne dobjunk hibát, csak logoljunk
+  if (!pool.length) {
+    console.warn("Üres player pool – placeholder játékos");
+    return {
+      id: 0,
+      player: "Placeholder",
+      difficulty: "easy",
+      position: "MF",
+      nation: "N/A",
+      age: 0,
+      shirt: "0",
+    };
+  }
+
   return randomItem(pool);
 }
 
-// ---- 2) Csapatlista építése TRANSFERS alapján ----
+// ---- 2) Csapatlista építése TRANSFERS + TEAMS alapján ----
 function buildTeamsForPlayer(player) {
   // Megkeressük a transfers-ből a sorát
   const tr = ALL_TRANSFERS.find(
@@ -71,14 +92,14 @@ export async function fetchRound(leagueId, difficulty) {
   const player = getRandomPlayer(leagueId, difficulty);
   const teams = buildTeamsForPlayer(player);
 
-  if (!teams.length) {
-    throw new Error("Nincs átigazolási adat ehhez a játékoshoz.");
-  }
-
   const round = {
     player_id: player.id,
-    player_name: player.name,
+    player_name: player.player, // JSON-ban: "player"
     teams,
+    position: player.position,
+    nation: player.nation,
+    age: player.age,
+    shirt: player.shirt,
   };
 
   console.log("ROUND FROM FETCHROUND ===>", round);
@@ -91,7 +112,7 @@ export async function submitGuess(playerId, guess, elapsedMs) {
     (p) => String(p.id) === String(playerId)
   );
 
-  const realName = player ? player.name : "";
+  const realName = player ? player.player : "";
   const correct =
     realName.toLowerCase().trim() === guess.toLowerCase().trim();
 
@@ -108,11 +129,11 @@ export async function fetchSuggestions(q, leagueId, difficulty) {
 
   let pool = ALL_PLAYERS;
 
-  if (difficulty) {
+  // ha minden nehézséget akarsz, hívhatod "all"-lal, ilyenkor nem szűrünk
+  if (difficulty && difficulty !== "all") {
     const diff = String(difficulty).toLowerCase().trim();
     const filtered = pool.filter(
-      (p) =>
-        String(p.difficulty || "").toLowerCase().trim() === diff
+      (p) => String(p.difficulty || "").toLowerCase().trim() === diff
     );
     if (filtered.length) pool = filtered;
   }
@@ -120,10 +141,10 @@ export async function fetchSuggestions(q, leagueId, difficulty) {
   const qLower = q.toLowerCase();
 
   return pool
-    .filter((p) => (p.name || "").toLowerCase().includes(qLower))
+    .filter((p) => (p.player || "").toLowerCase().includes(qLower))
     .slice(0, 8)
     .map((p) => ({
       id: p.id,
-      name: p.name,
+      name: p.player,
     }));
 }

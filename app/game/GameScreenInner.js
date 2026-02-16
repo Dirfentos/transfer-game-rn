@@ -1,5 +1,5 @@
-
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import * as Notifications from "expo-notifications";
 import { useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -19,9 +19,11 @@ import { fetchRound, fetchSuggestions, submitGuess } from "../../api";
 import transferIcon from "../../assets/transfer_icon.png";
 import { useLanguage } from "../../langContext";
 
+const ROUND_TIME = 15000; // 15 mp
+const DAILY_LIMIT = 15;
+const HINT_PENALTY = 25;
 
-const ROUND_TIME = 15000; // 20 mp
-
+// idő formázása
 function formatMs(ms) {
   const totalSec = Math.max(0, Math.ceil(ms / 1000));
   const seconds = totalSec.toString().padStart(2, "0");
@@ -41,23 +43,26 @@ const isNameMatch = (expectedFullName, guess) => {
   const nGuess = normalizeName(guess);
 
   if (!nExpected || !nGuess) return false;
-
-  // teljes név egyezik
   if (nExpected === nGuess) return true;
 
-  // csak vezetéknév (utolsó szó) egyezés
   const expectedLast = nExpected.split(" ").slice(-1)[0];
   const guessLast = nGuess.split(" ").slice(-1)[0];
 
   return expectedLast && expectedLast === guessLast;
 };
 
+// napi állapot kulcs nehézségenként
+const DAILY_STATE_KEY = (difficulty) => `dailyQuizState_${difficulty}`;
+const getToday = () => new Date().toISOString().slice(0, 10);
+
 export default function GameScreenInner({ leagueId, difficulty }) {
   const router = useRouter();
+  const { t } = useLanguage();
+
   const [loading, setLoading] = useState(true);
   const [round, setRound] = useState(null);
   const [guess, setGuess] = useState("");
-  const [result, setResult] = useState(null); // { correct, expected, scoreGain?, finalScore? }
+  const [result, setResult] = useState(null); // { correct, expected, scoreGain?, finalScore?, source? }
 
   const [suggestions, setSuggestions] = useState([]);
   const [openSug, setOpenSug] = useState(false);
@@ -66,8 +71,8 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   const timerRef = useRef(null);
   const startRef = useRef(null);
 
-  const [score, setScore] = useState(0); // összpontszám
-  const [highScore, setHighScore] = useState(0); // ligánkénti rekord
+  const [score, setScore] = useState(0);
+  const [highScore, setHighScore] = useState(0);
 
   const [isGuessDisabled, setIsGuessDisabled] = useState(false);
   const [showConfirmReset, setShowConfirmReset] = useState(false);
@@ -76,7 +81,33 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   const [keyboardOffset, setKeyboardOffset] = useState(0);
   const debounceRef = useRef(null);
 
-  const { t } = useLanguage();
+  // napi limit state
+  const [answeredToday, setAnsweredToday] = useState(0);
+  const [hasScheduledNotifToday, setHasScheduledNotifToday] = useState(false);
+  const [showLimitModal, setShowLimitModal] = useState(false);
+
+  // hint boxok (4 darab)
+  const [visibleHints, setVisibleHints] = useState([
+    false,
+    false,
+    false,
+    false,
+  ]);
+  const [usedHints, setUsedHints] = useState(0);
+
+  // ----- Hint felfedése: csak számol, NEM von le azonnal -----
+  const revealHint = (index) => {
+    if (!round) return;
+
+    setVisibleHints((prev) => {
+      if (prev[index]) return prev; // már nyitva, ne számoljuk újra
+      const copy = [...prev];
+      copy[index] = true;
+      return copy;
+    });
+
+    setUsedHints((prev) => prev + 1);
+  };
 
   // ----- Liga rekord betöltése (AsyncStorage) -----
   useEffect(() => {
@@ -90,7 +121,6 @@ export default function GameScreenInner({ leagueId, difficulty }) {
         const obj = JSON.parse(raw);
         const key = `${leagueId}_${difficulty}`;
         setHighScore(obj[key] || 0);
-
       } catch (err) {
         console.log("Failed to load highscore", err);
         setHighScore(0);
@@ -109,7 +139,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
 
     const onShow = (e) => {
       const height = e.endCoordinates?.height ?? 0;
-      setKeyboardOffset(height * 0.3); // kb. a gombok alá tolja
+      setKeyboardOffset(height * 0.3);
     };
 
     const onHide = () => {
@@ -161,8 +191,83 @@ export default function GameScreenInner({ leagueId, difficulty }) {
     }
   };
 
+  // ----- Napi állapot betöltése nehézségenként -----
+  useEffect(() => {
+    const loadDailyState = async () => {
+      try {
+        const raw = await AsyncStorage.getItem(DAILY_STATE_KEY(difficulty));
+        const today = getToday();
+
+        if (!raw) {
+          setAnsweredToday(0);
+          setHasScheduledNotifToday(false);
+          return;
+        }
+
+        const data = JSON.parse(raw);
+
+        if (data.date !== today) {
+          setAnsweredToday(0);
+          setHasScheduledNotifToday(false);
+        } else {
+          setAnsweredToday(data.answered ?? 0);
+          setHasScheduledNotifToday(data.hasScheduledNotif ?? false);
+        }
+      } catch (e) {
+        console.log("loadDailyState error", e);
+        setAnsweredToday(0);
+        setHasScheduledNotifToday(false);
+      }
+    };
+
+    loadDailyState();
+  }, [difficulty]);
+
+  const saveDailyState = async (answered, scheduled) => {
+    try {
+      await AsyncStorage.setItem(
+        DAILY_STATE_KEY(difficulty),
+        JSON.stringify({
+          date: getToday(),
+          answered,
+          hasScheduledNotif: scheduled,
+        }),
+      );
+    } catch (e) {
+      console.log("saveDailyState error", e);
+    }
+  };
+
+  const scheduleNextDayQuizNotification = async () => {
+    try {
+      const now = new Date();
+      const tomorrow = new Date(now);
+      tomorrow.setDate(now.getDate() + 1);
+      tomorrow.setHours(9, 0, 0, 0);
+
+      await Notifications.scheduleNotificationAsync({
+        content: {
+          title: "Új kérdések elérhetők!",
+          body: "Gyere vissza a foci átigazolós kvízhez.",
+        },
+        trigger: {
+          type: Notifications.SchedulableTriggerInputTypes.DATE,
+          date: tomorrow,
+        },
+      });
+    } catch (e) {
+      console.log("scheduleNextDayQuizNotification error", e);
+    }
+  };
+
   // ----- Round betöltés -----
   const loadRound = async (retry = 0) => {
+    if (answeredToday >= DAILY_LIMIT) {
+      setShowLimitModal(true);
+      setIsGuessDisabled(false);
+      return;
+    }
+
     setLoading(true);
     try {
       const data = await fetchRound(leagueId, difficulty);
@@ -174,7 +279,8 @@ export default function GameScreenInner({ leagueId, difficulty }) {
       setOpenSug(false);
       setIsGuessDisabled(false);
       setHasGuessedThisRound(false);
-
+      setVisibleHints([false, false, false, false]);
+      setUsedHints(0);
       startTimer();
     } catch (e) {
       console.log("loadRound error", e);
@@ -190,6 +296,21 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   useEffect(() => {
     loadRound();
   }, [leagueId, difficulty]);
+
+  // ----- Napi számláló + értesítés közös logika -----
+  const incrementDailyCounter = async () => {
+    const newAnsweredToday = answeredToday + 1;
+    setAnsweredToday(newAnsweredToday);
+
+    let scheduled = hasScheduledNotifToday;
+    if (newAnsweredToday >= DAILY_LIMIT && !hasScheduledNotifToday) {
+      await scheduleNextDayQuizNotification();
+      scheduled = true;
+      setShowLimitModal(true);
+    }
+
+    await saveDailyState(newAnsweredToday, scheduled);
+  };
 
   // ----- Tipp beküldése -----
   const handleSubmitGuess = async () => {
@@ -209,7 +330,6 @@ export default function GameScreenInner({ leagueId, difficulty }) {
       const data = await submitGuess(round.player_id, finalGuess, elapsedMs);
       let updatedResult = data;
 
-      // ha az API szerint nem jó, de a név/vezetéknév stimmel, fogadjuk el
       if (!data.correct && data.expected) {
         if (isNameMatch(data.expected, finalGuess)) {
           updatedResult = { ...data, correct: true };
@@ -217,12 +337,13 @@ export default function GameScreenInner({ leagueId, difficulty }) {
       }
 
       if (updatedResult.correct) {
-        const bonus = Math.max(150 - elapsedSec * 10, 0); // 0 mp -> +150, minden mp -10
-        const scoreGain = 100 + bonus;
+        const bonus = Math.max(150 - elapsedSec * 10, 0);
+        const baseScore = 100 + bonus; // alappont idővel
+        const hintsPenalty = usedHints * HINT_PENALTY;
+        const scoreGain = Math.max(0, baseScore - hintsPenalty);
         const newScore = score + scoreGain;
         setScore(newScore);
 
-        // ligánkénti rekord frissítése
         try {
           const raw = await AsyncStorage.getItem("leagueHighScores");
           let leagueScores = {};
@@ -235,34 +356,65 @@ export default function GameScreenInner({ leagueId, difficulty }) {
           const key = `${leagueId}_${difficulty}`;
           const currentHigh = leagueScores[key] || 0;
 
-if (newScore > currentHigh) {
-  leagueScores[key] = newScore;
-  await AsyncStorage.setItem("leagueHighScores", JSON.stringify(leagueScores));
-  setHighScore(newScore);
-}
-
-
+          if (newScore > currentHigh) {
+            leagueScores[key] = newScore;
+            await AsyncStorage.setItem(
+              "leagueHighScores",
+              JSON.stringify(leagueScores),
+            );
+            setHighScore(newScore);
+          }
         } catch (err) {
           console.log("Failed to update highscore", err);
         }
 
         updatedResult = {
           ...updatedResult,
-          scoreGain,
+          scoreGain, // végső pont, levonás után
+          baseScore, // opcionálisan kiírható
+          hintsPenalty, // opcionálisan kiírható
           finalScore: newScore,
+          source: "guess",
         };
       } else {
         updatedResult = {
           ...updatedResult,
           finalScore: score,
+          source: "guess",
         };
-        setScore(0);
       }
+
+      await incrementDailyCounter();
 
       setResult(updatedResult);
       setOpenSug(false);
     } catch (err) {
       console.log("submitGuess error", err);
+    }
+  };
+
+  // ----- „Nem tudom” -----
+  const handleIDontKnow = async () => {
+    if (!round) return;
+    if (isGuessDisabled) return;
+
+    setHasGuessedThisRound(true);
+    stopTimer();
+
+    try {
+      const updatedResult = {
+        correct: false,
+        expected: round.player_name,
+        finalScore: score,
+        source: "idontknow",
+      };
+
+      await incrementDailyCounter();
+
+      setResult(updatedResult);
+      setOpenSug(false);
+    } catch (e) {
+      console.log("idontknow error", e);
     }
   };
 
@@ -280,29 +432,26 @@ if (newScore > currentHigh) {
     }
 
     debounceRef.current = setTimeout(async () => {
-  try {
-    const data = await fetchSuggestions(q, leagueId, difficulty);
+      try {
+        const data = await fetchSuggestions(q, leagueId, "all");
 
-    // ha csak egy találat van, és pont ugyanaz, mint amit beírtál,
-    // akkor ne mutassuk a legördülőt
-    if (
-      data.length === 1 &&
-      data[0].name.toLowerCase().trim() === q.toLowerCase()
-    ) {
-      setSuggestions([]);
-      setOpenSug(false);
-      return;
-    }
+        if (
+          data.length === 1 &&
+          data[0].name.toLowerCase().trim() === q.toLowerCase()
+        ) {
+          setSuggestions([]);
+          setOpenSug(false);
+          return;
+        }
 
-    setSuggestions(data);
-    setOpenSug(data.length > 0);
-  } catch (err) {
-    console.log("suggestions error", err);
-    setSuggestions([]);
-    setOpenSug(false);
-  }
-}, 300);
-
+        setSuggestions(data);
+        setOpenSug(data.length > 0);
+      } catch (err) {
+        console.log("suggestions error", err);
+        setSuggestions([]);
+        setOpenSug(false);
+      }
+    }, 300);
 
     return () => {
       if (debounceRef.current) {
@@ -314,7 +463,7 @@ if (newScore > currentHigh) {
   // ----- Popup bezárás / új kör a popupból -----
   const closeResult = () => {
     setResult(null);
-    setIsGuessDisabled(true);
+    // NEM tiltom le a guess gombot
   };
 
   const nextRoundFromPopup = () => {
@@ -322,7 +471,7 @@ if (newScore > currentHigh) {
     loadRound();
   };
 
-  // ----- Új játék (Új kör gomb) -----
+  // ----- Új játék (reset popup – opcionális) -----
   const handleNewGameClick = () => {
     if (score > 0 && !hasGuessedThisRound) {
       setShowConfirmReset(true);
@@ -342,29 +491,30 @@ if (newScore > currentHigh) {
   }
 
   if (!round?.teams?.length) {
+    if (answeredToday >= DAILY_LIMIT) {
+      return <View style={styles.noDataWrapper} />;
+    }
+
     return (
       <View style={styles.noDataWrapper}>
-        <Text style={styles.noDataText}>Nincs adat a körhöz.</Text>
+        <Text style={styles.noDataText}>No data.</Text>
       </View>
     );
   }
 
   // ----- UI -----
   return (
-    <View
-      style={[
-        styles.root
-      ]}
-    >
-    <Pressable
-                onPress={handleBack}
-                style={({ pressed }) => [
-                  styles.backButton,
-                  pressed && styles.backButtonPressed,
-                ]}
-              >
-                <Text style={styles.backButtonText}>{t("back")}</Text>
-              </Pressable>
+    <View style={[styles.root, { paddingBottom: 24 + keyboardOffset }]}>
+      <Pressable
+        onPress={handleBack}
+        style={({ pressed }) => [
+          styles.backButton,
+          pressed && styles.backButtonPressed,
+        ]}
+      >
+        <Text style={styles.backButtonText}>{t("back")}</Text>
+      </Pressable>
+
       {/* Idő + pontszám buborékok */}
       <View style={styles.topRightInfo}>
         <View
@@ -390,20 +540,78 @@ if (newScore > currentHigh) {
         <Text style={styles.boxTitle}>{t("game_ask")}?</Text>
 
         <View style={styles.transferRow}>
-  {round.teams.map((t, idx) => (
-    <View key={t.id ?? t.name + idx} style={styles.transferItem}>
-      {idx > 0 && (
-        <Image
-          source={transferIcon}
-          style={styles.transferIcon}
-          resizeMode="contain"
-        />
-      )}
-      <Text style={styles.transferText}>{t.name}</Text>
-    </View>
-  ))}
-</View>
+          {round.teams.map((t, idx) => (
+            <View key={t.id ?? t.name + idx} style={styles.transferItem}>
+              {idx > 0 && (
+                <Image
+                  source={transferIcon}
+                  style={styles.transferIcon}
+                  resizeMode="contain"
+                />
+              )}
+              <Text style={styles.transferText}>{t.name}</Text>
+            </View>
+          ))}
+        </View>
 
+        {/* Hint boxok */}
+        <View style={styles.hintsRow}>
+          {/* Position */}
+          <Pressable
+            onPress={() => {
+              if (!round?.position) return;
+              revealHint(0);
+            }}
+            style={[styles.hintBox, visibleHints[0] && styles.hintBoxActive]}
+          >
+            <Text style={styles.hintBoxLabel}>Position</Text>
+            {visibleHints[0] && (
+              <Text style={styles.hintBoxText}>{round.position}</Text>
+            )}
+          </Pressable>
+
+          {/* Nation */}
+          <Pressable
+            onPress={() => {
+              if (!round?.nation) return;
+              revealHint(1);
+            }}
+            style={[styles.hintBox, visibleHints[1] && styles.hintBoxActive]}
+          >
+            <Text style={styles.hintBoxLabel}>Nation</Text>
+            {visibleHints[1] && (
+              <Text style={styles.hintBoxText}>{round.nation}</Text>
+            )}
+          </Pressable>
+
+          {/* Age */}
+          <Pressable
+            onPress={() => {
+              if (!round?.age) return;
+              revealHint(2);
+            }}
+            style={[styles.hintBox, visibleHints[2] && styles.hintBoxActive]}
+          >
+            <Text style={styles.hintBoxLabel}>Age</Text>
+            {visibleHints[2] && (
+              <Text style={styles.hintBoxText}>{round.age}</Text>
+            )}
+          </Pressable>
+
+          {/* Shirt */}
+          <Pressable
+            onPress={() => {
+              if (!round?.shirt) return;
+              revealHint(3);
+            }}
+            style={[styles.hintBox, visibleHints[3] && styles.hintBoxActive]}
+          >
+            <Text style={styles.hintBoxLabel}>Shirt</Text>
+            {visibleHints[3] && (
+              <Text style={styles.hintBoxText}>{round.shirt}</Text>
+            )}
+          </Pressable>
+        </View>
 
         {/* Input + autocomplete */}
         <View style={styles.form}>
@@ -412,56 +620,43 @@ if (newScore > currentHigh) {
               value={guess}
               disableFullscreenUI={true}
               onChangeText={(text) => setGuess(text)}
-              // onFocus={() => {
-              //   if (suggestions.length > 0) setOpenSug(true);
-              // }}
-              // onBlur={() => {
-              //   // setTimeout(() => setOpenSug(false), 150);
-              // }}
               placeholder={t("placeholder")}
               editable={!isGuessDisabled}
-              style={[
-                styles.input,
-                isGuessDisabled && styles.inputDisabled,
-              ]}
+              style={[styles.input, isGuessDisabled && styles.inputDisabled]}
               autoCapitalize="none"
               autoCorrect={false}
             />
 
             {openSug && (
-  <View style={styles.suggestionsContainer}>
-    {suggestions.length === 0 ? (
-      <View style={styles.suggestionItem}>
-        <Text style={styles.suggestionEmpty}>{t("no_result")}</Text>
-      </View>
-    ) : (
-      <ScrollView style={{ maxHeight: 200 }}>
-        {suggestions.map((s, idx) => (
-          <Pressable
-            key={s.id ?? s.name + idx}
-            onPress={() => {
-              Keyboard.dismiss();     // 1) billentyűzet bezár
-              setGuess(s.name);       // 2) név beírása
-              setOpenSug(false); 
-            }}
-
-            style={styles.suggestionItem}
-          >
-            <Text style={styles.suggestionText}>{s.name}</Text>
-          </Pressable>
-        ))}
-      </ScrollView>
-    )}
-  </View>
-)}
-
+              <View style={styles.suggestionsContainer}>
+                {suggestions.length === 0 ? (
+                  <View style={styles.suggestionItem}>
+                    <Text style={styles.suggestionEmpty}>{t("no_result")}</Text>
+                  </View>
+                ) : (
+                  <ScrollView style={{ maxHeight: 200 }}>
+                    {suggestions.map((s, idx) => (
+                      <Pressable
+                        key={s.id ?? s.name + idx}
+                        onPress={() => {
+                          Keyboard.dismiss();
+                          setGuess(s.name);
+                          setOpenSug(false);
+                        }}
+                        style={styles.suggestionItem}
+                      >
+                        <Text style={styles.suggestionText}>{s.name}</Text>
+                      </Pressable>
+                    ))}
+                  </ScrollView>
+                )}
+              </View>
+            )}
           </View>
         </View>
-
-        
       </View>
 
-      {/* Gombok a box alatt */}
+      {/* Gombok a box alatt – Tippelj + Nem tudom */}
       <View style={styles.buttonsRow}>
         <Pressable
           onPress={handleSubmitGuess}
@@ -476,8 +671,8 @@ if (newScore > currentHigh) {
           <Text style={styles.mainButtonText}>{t("guess")}</Text>
         </Pressable>
 
-        <Pressable onPress={handleNewGameClick} style={styles.secondaryButton}>
-          <Text style={styles.secondaryButtonText}>{t("new_round")}</Text>
+        <Pressable onPress={handleIDontKnow} style={styles.secondaryButton}>
+          <Text style={styles.secondaryButtonText}>{t("dunno")}</Text>
         </Pressable>
       </View>
 
@@ -498,19 +693,25 @@ if (newScore > currentHigh) {
               ]}
             >
               <Text style={styles.modalIcon}>
-                {result.correct ? "✅" : "❌"}
+                {result.correct
+                  ? "✅"
+                  : result.source === "idontknow"
+                    ? "🤷"
+                    : "❌"}
               </Text>
-              <Text
-                style={[
-                  styles.modalTitle,
-                  result.correct
-                    ? styles.modalTitleCorrect
-                    : styles.modalTitleWrong,
-                ]}
-              >
-               {result.correct ? t("correct") : t("wrong")}
 
-              </Text>
+              {result.source !== "idontknow" && (
+                <Text
+                  style={[
+                    styles.modalTitle,
+                    result.correct
+                      ? styles.modalTitleCorrect
+                      : styles.modalTitleWrong,
+                  ]}
+                >
+                  {result.correct ? t("correct") : t("wrong")}
+                </Text>
+              )}
 
               {!result.correct && (
                 <Text style={styles.modalText}>
@@ -528,13 +729,7 @@ if (newScore > currentHigh) {
 
               <Text style={[styles.modalText, { marginTop: 4 }]}>
                 {t("total_points_gained")}{" "}
-                <Text style={styles.modalBold}>
-                  {result.finalScore ?? 0}
-                </Text>
-              </Text>
-
-              <Text style={styles.modalSubText}>
-                {t("time_left")}{formatMs(timeLeft)}
+                <Text style={styles.modalBold}>{result.finalScore ?? 0}</Text>
               </Text>
 
               <View style={styles.modalButtonsRow}>
@@ -542,14 +737,16 @@ if (newScore > currentHigh) {
                   onPress={nextRoundFromPopup}
                   style={styles.modalPrimaryButton}
                 >
-                  <Text style={styles.modalPrimaryButtonText}>{t("new_round")}</Text>
+                  <Text style={styles.modalPrimaryButtonText}>{t("next")}</Text>
                 </Pressable>
 
                 <Pressable
                   onPress={closeResult}
                   style={styles.modalSecondaryButton}
                 >
-                  <Text style={styles.modalSecondaryButtonText}>{t("close")}</Text>
+                  <Text style={styles.modalSecondaryButtonText}>
+                    {t("close")}
+                  </Text>
                 </Pressable>
               </View>
             </View>
@@ -557,7 +754,7 @@ if (newScore > currentHigh) {
         </Modal>
       )}
 
-      {/* Új kör megerősítő popup */}
+      {/* Új kör megerősítő popup – opcionális */}
       <Modal
         visible={showConfirmReset}
         transparent
@@ -591,7 +788,46 @@ if (newScore > currentHigh) {
                 onPress={() => setShowConfirmReset(false)}
                 style={styles.modalSecondaryButton}
               >
-                <Text style={styles.modalSecondaryButtonText}>{t("cancel")}</Text>
+                <Text style={styles.modalSecondaryButtonText}>
+                  {t("cancel")}
+                </Text>
+              </Pressable>
+            </View>
+          </View>
+        </View>
+      </Modal>
+
+      {/* Napi limit popup */}
+      <Modal
+        visible={showLimitModal}
+        transparent
+        animationType="fade"
+        statusBarTranslucent={true}
+        onRequestClose={() => setShowLimitModal(false)}
+      >
+        <View style={styles.modalOverlay}>
+          <View style={[styles.modalContent, styles.modalConfirm]}>
+            <Text style={styles.modalTitle}>{t("enough_question")}</Text>
+            <Text style={styles.modalText}>{t("come_back")}</Text>
+
+            <View style={styles.modalButtonsRow}>
+              <Pressable
+                onPress={() => {
+                  setShowLimitModal(false);
+                  router.replace("/leagues");
+                }}
+                style={styles.modalPrimaryButton}
+              >
+                <Text style={styles.modalPrimaryButtonText}>{t("back")}</Text>
+              </Pressable>
+
+              <Pressable
+                onPress={() => setShowLimitModal(false)}
+                style={styles.modalSecondaryButton}
+              >
+                <Text style={styles.modalSecondaryButtonText}>
+                  {t("close")}
+                </Text>
               </Pressable>
             </View>
           </View>
@@ -608,28 +844,27 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "flex-start",
     paddingTop: 150,
-    paddingBottom: 24,
   },
   backButton: {
-  position: "absolute",
-  top: 40,              // 20–40 között próbáld ki, mi néz ki jól
-  left: 20,
-  zIndex: 10,
-  flexDirection: "row",
-  alignItems: "center",
-  justifyContent: "center",
-  paddingVertical: 8,
-  paddingHorizontal: 18,
-  borderRadius: 999,
-  backgroundColor: "rgba(15,23,42,0.85)",
-  borderWidth: 1,
-  borderColor: "rgba(148,163,184,0.5)",
-  shadowColor: "#000",
-  shadowOpacity: 0.3,
-  shadowRadius: 5,
-  shadowOffset: { width: 0, height: 2 },
-  elevation: 3,
-},
+    position: "absolute",
+    top: 40,
+    left: 20,
+    zIndex: 10,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    paddingVertical: 8,
+    paddingHorizontal: 18,
+    borderRadius: 999,
+    backgroundColor: "rgba(15,23,42,0.85)",
+    borderWidth: 1,
+    borderColor: "rgba(148,163,184,0.5)",
+    shadowColor: "#000",
+    shadowOpacity: 0.3,
+    shadowRadius: 5,
+    shadowOffset: { width: 0, height: 2 },
+    elevation: 3,
+  },
   backButtonPressed: {
     opacity: 0.8,
     transform: [{ translateY: 1 }],
@@ -640,7 +875,6 @@ const styles = StyleSheet.create({
     fontWeight: "600",
     textAlign: "center",
   },
-
   loaderWrapper: {
     flex: 1,
     backgroundColor: "transparent",
@@ -707,7 +941,6 @@ const styles = StyleSheet.create({
     marginBottom: 10,
     textAlign: "center",
   },
-  
   transferRow: {
     flexDirection: "row",
     alignItems: "center",
@@ -725,8 +958,6 @@ const styles = StyleSheet.create({
     height: 24,
     marginRight: 1,
   },
-  // transferText maradhat, csak a marginBottom-ot vedd ki innen,
-  // mert azt már a transferRow kapja:
   transferText: {
     fontSize: 20,
     fontWeight: "500",
@@ -756,18 +987,18 @@ const styles = StyleSheet.create({
     backgroundColor: "#e5e7eb",
   },
   suggestionsContainer: {
-  marginTop: 6,
-  borderRadius: 12,
-  borderWidth: 1,
-  borderColor: "#111827",
-  backgroundColor: "#020817",
-  overflow: "hidden",
-  position: "absolute",  // <- fontos
-  top: 44,               // input alá igazítva (próbáld ki, mennyi jó)
-  left: 0,
-  right: 0,
-  zIndex: 20,
-},
+    marginTop: 6,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: "#111827",
+    backgroundColor: "#020817",
+    overflow: "hidden",
+    position: "absolute",
+    top: 44,
+    left: 0,
+    right: 0,
+    zIndex: 20,
+  },
   suggestionItem: {
     paddingVertical: 8,
     paddingHorizontal: 12,
@@ -818,12 +1049,12 @@ const styles = StyleSheet.create({
     borderRadius: 999,
     borderWidth: 1,
     borderColor: "#6b7280",
-    backgroundColor: "transparent",
+    backgroundColor: "#ffffff",
     minWidth: 120,
     alignItems: "center",
   },
   secondaryButtonText: {
-    color: "#e5e7eb",
+    color: "#000000",
     fontWeight: "500",
     fontSize: 15,
   },
@@ -914,5 +1145,38 @@ const styles = StyleSheet.create({
     color: "#e5e7eb",
     fontWeight: "500",
     fontSize: 14,
+  },
+  hintsRow: {
+    flexDirection: "row",
+    flexWrap: "nowrap",
+    justifyContent: "space-between",
+    columnGap: 8,
+    marginBottom: 12,
+  },
+  hintBox: {
+    flex: 1,
+    minWidth: 0,
+    paddingVertical: 8,
+    paddingHorizontal: 10,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: "#6b7280",
+    backgroundColor: "rgba(15,23,42,0.9)",
+  },
+  hintBoxActive: {
+    borderColor: "#38bdf8",
+    backgroundColor: "rgba(15,23,42,0.98)",
+  },
+  hintBoxLabel: {
+    color: "#e5e7eb",
+    fontWeight: "600",
+    fontSize: 13,
+    textAlign: "center",
+  },
+  hintBoxText: {
+    marginTop: 4,
+    color: "#cbd5f5",
+    fontSize: 12,
+    textAlign: "center",
   },
 });

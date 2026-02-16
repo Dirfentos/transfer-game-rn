@@ -2,8 +2,8 @@
   "expo": {
     "name": "Career Path",
     "slug": "Career_Path",
-    "version": "1.0.0",
-    "orientation": "portrait" ,
+    "version": "1.0.2",
+    "orientation": "portrait",
     "icon": "./assets/images/logo.png",
     "scheme": "transfergamern",
     "userInterfaceStyle": "automatic",
@@ -20,7 +20,8 @@
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
-      "package": "com.dirfentos.transfergamern"
+      "package": "com.dirfentos.transfergamern",
+      "versionCode": 5
     },
     "web": {
       "output": "static",

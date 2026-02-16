@@ -30,6 +30,10 @@ const translations = {
     scoring_line1: "Minden helyes találatért 100 alap pont jár.",
     scoring_line2: "Ehhez jön bónusz pont, ha 15 másodpercen belül kitalálod a játékost.",
     scoring_line3: "A bónusz 150 ponttal indul, és minden eltelt másodperccel 10 ponttal csökken(pl. 5 mp → 100 bónusz, 0 mp → 150 bónusz).",
+    enough_question: "Ma már elfogyott a 15 kérdésed ezen a nehézségen.",
+    come_back: "Gyere vissza holnap, vagy válassz másik nehézséget / ligát.",
+    dunno: "Nem tudom",
+    next: "Tovább",
   },
   en: {
     back: "Back",
@@ -60,8 +64,12 @@ const translations = {
     scoring_line1: "Correct answer gives 100 base points.",
     scoring_line2: "You can earn up to 150 bonus points if you answer within 15 seconds.",
     scoring_line3: "The bonus drops by 10 points every second (e.g. 5 seconds → 100 bonus, 0 seconds → 150 bonus).",
+    enough_question: "You have used all 15 questions for this difficulty today.",
+    come_back: "Come back tomorrow or choose another difficulty / league.",
+    dunno: "Don't know",
+    next: "Next",
   },
-
+  
   de: {
     back: "Zurück",
     choose_league: "Wähle eine Liga",
@@ -91,6 +99,10 @@ const translations = {
     scoring_line1: "Eine richtige Antwort bringt 100 Basispunkte.",
     scoring_line2: "Du kannst bis zu 150 Bonuspunkte erhalten, wenn du innerhalb von 15 Sekunden antwortest.",
     scoring_line3: "Der Bonus verringert sich jede Sekunde um 10 Punkte (z.B. 5 Sekunden → 100 Bonuspunkte, 0 Sekunden → 150 Bonuspunkte).",
+    enough_question: "Du hast heute bereits alle 15 Fragen für diese Schwierigkeitsstufe benutzt.",
+    come_back: "Komm morgen wieder oder wähle eine andere Schwierigkeitsstufe / Liga.",
+    dunno: "Weiß ich nicht",
+    next: "Weiter",
   }
 };
 

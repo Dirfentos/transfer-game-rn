@@ -15,6 +15,9 @@ import {
 import bg from "../assets/background.png";
 import logo from "../assets/logo.png";
 import { useLanguage } from "../langContext";
+import { useFocusEffect } from "@react-navigation/native";
+import { useCallback } from "react";
+
 
 const LEAGUES = [
   { id: 1, name: "Premier League", enabled: true },
@@ -30,37 +33,40 @@ export default function LeagueSelectScreen() {
   const [selectedLeague, setSelectedLeague] = useState(null);
   const [leagueBest, setLeagueBest] = useState({}); // { [leagueId]: { score, difficulty } }
 
-  useEffect(() => {
-    async function loadHighs() {
-      try {
-        const raw = await AsyncStorage.getItem("leagueHighScores");
-        if (!raw) {
-          setLeagueBest({});
-          return;
-        }
-        const obj = JSON.parse(raw); // { "1_easy": 1200, "1_hard": 800, ... }
-
-        const bestPerLeague = {};
-
-        Object.entries(obj).forEach(([key, value]) => {
-          const [leagueIdStr, diff] = key.split("_");
-          const leagueId = Number(leagueIdStr);
-          const current = bestPerLeague[leagueId];
-
-          if (!current || value > current.score) {
-            bestPerLeague[leagueId] = { score: value, difficulty: diff };
-          }
-        });
-
-        setLeagueBest(bestPerLeague);
-      } catch (e) {
-        console.log("Failed to load highs", e);
-        setLeagueBest({});
-      }
+  const loadHighs = async () => {
+  try {
+    const raw = await AsyncStorage.getItem("leagueHighScores");
+    if (!raw) {
+      setLeagueBest({});
+      return;
     }
+    const obj = JSON.parse(raw);
+    const bestPerLeague = {};
+    Object.entries(obj).forEach(([key, value]) => {
+      const [leagueIdStr, diff] = key.split("_");
+      const leagueId = Number(leagueIdStr);
+      const current = bestPerLeague[leagueId];
+      if (!current || value > current.score) {
+        bestPerLeague[leagueId] = { score: value, difficulty: diff };
+      }
+    });
+    setLeagueBest(bestPerLeague);
+  } catch (e) {
+    console.log("Failed to load highs", e);
+    setLeagueBest({});
+  }
+};
 
-    loadHighs();
-  }, []);
+useEffect(() => {
+  loadHighs();          // első betöltéskor
+}, []);
+
+useFocusEffect(
+  useCallback(() => {
+    loadHighs();        // minden visszalépéskor
+  }, [])
+);
+
 
   const handleDifficulty = (diff) => {
     if (!selectedLeague) return;
