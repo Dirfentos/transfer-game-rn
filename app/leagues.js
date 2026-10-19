@@ -21,10 +21,10 @@ import { useCallback } from "react";
 
 const LEAGUES = [
   { id: 1, name: "Premier League", enabled: true },
-  { id: 2, name: "Bundesliga", enabled: false },
-  { id: 3, name: "La Liga", enabled: false },
-  { id: 4, name: "Serie A", enabled: false },
-  { id: 5, name: "Ligue 1", enabled: false },
+  // { id: 2, name: "Bundesliga", enabled: false },
+  // { id: 3, name: "LaLiga", enabled: false },
+  // { id: 4, name: "Serie A", enabled: false },
+  // { id: 5, name: "Ligue 1", enabled: false },
 ];
 
 export default function LeagueSelectScreen() {
@@ -86,10 +86,11 @@ useFocusEffect(
   const baseBtn = styles.leagueButtonBase;
 
   const diffLabel = {
-    easy: "easy",
-    medium: "medium",
-    hard: "hard",
-  };
+  easy: t("easy"),
+  medium: t("medium"),
+  hard: t("hard"),
+};
+
 
   return (
     <ImageBackground source={bg} style={styles.bg} resizeMode="cover">
@@ -128,7 +129,7 @@ useFocusEffect(
             const difficultyText =
               best && best.difficulty && diffLabel[best.difficulty]
                 ? diffLabel[best.difficulty]
-                : "easy";
+                : t("easy");
 
             return (
               <View key={l.id} style={{ marginBottom: 8 }}>
@@ -139,15 +140,15 @@ useFocusEffect(
                     baseBtn,
                     {
                       backgroundColor: disabled
-                        ? "rgba(255,255,255,0.06)"
+                        ? "rgba(15,23,42,0.55)"
                         : isSelected
-                        ? "rgba(59,130,246,0.32)"
-                        : "rgba(59,130,246,0.18)",
-                      opacity: disabled ? 0.55 : 1,
+                        ? "rgba(42, 83, 149, 0.95)"
+                        : "rgba(42, 83, 149, 0.85)",
+                      opacity: disabled ? 0.85 : 1,
                       transform: [
                         {
                           translateY:
-                            !disabled && (pressed || isSelected) ? -2 : 0,
+                            !disabled && (pressed || isSelected) ? 1 : 0,
                         },
                       ],
                     },
@@ -189,19 +190,19 @@ useFocusEffect(
                       onPress={() => handleDifficulty("easy")}
                       style={[styles.diffButton, styles.diffEasy]}
                     >
-                      <Text style={styles.diffText}>Easy</Text>
+                      <Text style={styles.diffText}>{t("easy")}</Text>
                     </Pressable>
                     <Pressable
                       onPress={() => handleDifficulty("medium")}
                       style={[styles.diffButton, styles.diffMedium]}
                     >
-                      <Text style={styles.diffText}>Medium</Text>
+                      <Text style={styles.diffText}>{t("medium")}</Text>
                     </Pressable>
                     <Pressable
                       onPress={() => handleDifficulty("hard")}
                       style={[styles.diffButton, styles.diffHard]}
                     >
-                      <Text style={styles.diffText}>Hard</Text>
+                      <Text style={styles.diffText}>{t("hard")}</Text>
                     </Pressable>
                   </View>
                 )}
@@ -265,11 +266,11 @@ const styles = StyleSheet.create({
     textAlign: "center",
   },
   title: {
-    fontSize: 40,
+    fontSize: 34,
     color: "white",
     fontWeight: "700",
     textAlign: "center",
-    paddingBottom: 30,
+    paddingBottom: 24,
   },
   logo: {
     width: 80,
@@ -280,18 +281,23 @@ const styles = StyleSheet.create({
   listContainer: {
     paddingHorizontal: 16,
     paddingTop: 8,
-    paddingBottom: 24,
+    paddingBottom: 100,
   },
   leagueButtonBase: {
     width: "100%",
     paddingVertical: 16,
     paddingHorizontal: 16,
-    borderRadius: 12,
+    borderRadius: 16,
     borderWidth: 1,
-    borderColor: "rgba(255,255,255,0.15)",
+    borderColor: "rgba(15,23,42,0.9)",
     flexDirection: "row",
     justifyContent: "space-between",
     alignItems: "center",
+    shadowColor: "#000",
+    shadowOpacity: 0.3,
+    shadowRadius: 8,
+    shadowOffset: { width: 0, height: 4 },
+    elevation: 4,
   },
   leagueTextBlock: {
     flex: 1,
@@ -323,12 +329,12 @@ const styles = StyleSheet.create({
     paddingHorizontal: 8,
     borderRadius: 999,
     borderWidth: 1,
-    borderColor: "rgba(255,255,255,0.18)",
+    borderColor: "rgba(250,204,21,0.9)",
     backgroundColor: "rgba(255,255,255,0.12)",
   },
   badgeSoonText: {
     fontSize: 12,
-    color: "#e5e7eb",
+    color: "#FACC15",
   },
 
   diffRow: {
@@ -340,19 +346,19 @@ const styles = StyleSheet.create({
     flex: 1,
     marginHorizontal: 4,
     paddingVertical: 8,
-    borderRadius: 16,
+    borderRadius: 999,
     alignItems: "center",
     borderWidth: 1,
     borderColor: "rgba(255,255,255,0.15)",
   },
   diffEasy: {
-    backgroundColor: "rgba(34,197,94,0.22)",
+    backgroundColor: "rgba(46, 224, 19, 0.5)",
   },
   diffMedium: {
-    backgroundColor: "rgba(234,179,8,0.22)",
+    backgroundColor: "rgba(251, 255, 0, 0.64)",
   },
   diffHard: {
-    backgroundColor: "rgba(239,68,68,0.22)",
+    backgroundColor: "rgba(239, 68, 68, 0.76)",
   },
   diffText: {
     color: "white",

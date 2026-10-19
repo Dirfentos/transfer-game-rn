@@ -1,18 +1,26 @@
 {
   "build": {
+     "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "android": {
+        "buildType": "apk"
+      }
+    },
     "preview": {
       "android": {
         "buildType": "apk"
       }
     },
     "production": {
+      "autoIncrement": true,
       "android": {
         "buildType": "app-bundle"
       }
     }
   },
   "cli": {
-    "version": ">= 1.0.2",
+    "version": ">= 1.0.0",
     "appVersionSource": "local"
   }
 }

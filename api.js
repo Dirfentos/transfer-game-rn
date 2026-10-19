@@ -3,14 +3,19 @@
 
 import gameData from "./app/data/export-game-data.json";
 
-// export-game-data.json szerkezete:
-// { players: [...], teams: [...], transfers: [...] }
 const ALL_PLAYERS = Array.isArray(gameData.players) ? gameData.players : [];
 const ALL_TEAMS = Array.isArray(gameData.teams) ? gameData.teams : [];
 const ALL_TRANSFERS = Array.isArray(gameData.transfers)
   ? gameData.transfers
   : [];
 
+// DEBUG: milyen nehézségek vannak a JSON-ban
+const diffCounts = {};
+ALL_PLAYERS.forEach((p) => {
+  const d = String(p.difficulty ?? "(nincs)");
+  diffCounts[d] = (diffCounts[d] || 0) + 1;
+});
+console.log("DIFFICULTY ÉRTÉKEK A JSON-BAN:", diffCounts);
 // Véletlen elem
 function randomItem(arr) {
   return arr[Math.floor(Math.random() * arr.length)];
@@ -18,6 +23,7 @@ function randomItem(arr) {
 
 // ---- 1) Játékos választása (csak difficulty-ra szűrünk, leagueId-t most hanyagoljuk) ----
 function getRandomPlayer(leagueId, difficulty) {
+  console.log("KAPOTT DIFFICULTY:", difficulty);
   console.log("ALL_PLAYERS length:", ALL_PLAYERS.length);
 
   let pool = ALL_PLAYERS;

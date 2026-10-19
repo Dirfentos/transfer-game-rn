@@ -1,23 +1,61 @@
 // app/index.js
-import React, { useState } from "react";
-import {
-  SafeAreaView,
-  StatusBar,
-  View,
-  Text,
-  Image,
-  Pressable,
-  StyleSheet,
-  ImageBackground,
-  Modal,  
-} from "react-native";
+import * as Device from "expo-device";
+import * as Notifications from "expo-notifications";
 import { useRouter } from "expo-router";
+import { useEffect, useState } from "react";
+import {
+  Image,
+  ImageBackground,
+  Modal,
+  Pressable,
+  StatusBar,
+  StyleSheet,
+  Text,
+  View,
+} from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
+import bg from "../assets/background.png";
 import logo from "../assets/logo.png";
-import bg from "../assets/background.png"; // <-- háttérkép
-
 import { useLanguage } from "../langContext";
 
+Notifications.setNotificationHandler({
+  handleNotification: async () => ({
+    shouldShowAlert: true,
+    shouldPlaySound: true,
+    shouldSetBadge: false,
+  }),
+});
 
+// NAPI 8:00 ÉRTESÍTÉS ÜTEMEZÉSE (általános függvény)
+async function scheduleDaily8amNotification({ title, body }) {
+  await Notifications.scheduleNotificationAsync({
+    content: { title, body },
+    trigger: {
+      type: Notifications.SchedulableTriggerInputTypes.DAILY,
+      hour: 8,
+      minute: 0,
+      repeats: true,
+    },
+  });
+}
+
+// PERMISSION + ÜTEMEZÉS
+async function registerForPushNotificationsAsync({ title, body }) {
+  if (!Device.isDevice) return;
+
+  const { status: existingStatus } = await Notifications.getPermissionsAsync();
+  let finalStatus = existingStatus;
+
+  if (existingStatus !== "granted") {
+    const { status } = await Notifications.requestPermissionsAsync();
+    finalStatus = status;
+  }
+
+  if (finalStatus !== "granted") return;
+
+  // itt ütemezünk egy napi 8:00 értesítést
+  await scheduleDaily8amNotification({ title, body });
+}
 
 export default function StartScreen() {
   const router = useRouter();
@@ -25,102 +63,125 @@ export default function StartScreen() {
   const [showScoring, setShowScoring] = useState(false);
   const { lang, setLang, t } = useLanguage();
 
+  useEffect(() => {
+    // az aktuális nyelv alapján adjuk át a szöveget
+    registerForPushNotificationsAsync({
+      title: t("notifications_dailyTitle"),
+      body: t("notifications_dailyBody"),
+    });
+    // ha azt akarod, hogy nyelvváltáskor újraütemezzen,
+    // vedd fel a dependency listába: [lang]
+  }, []); // vagy [lang]
+
   const changeLang = async (code) => {
     await setLang(code);
     setLangMenuOpen(false);
+    // ha nyelvváltáskor újra akarod ütemezni:
+    // await registerForPushNotificationsAsync({
+    //   title: t("notifications.dailyTitle"),
+    //   body: t("notifications.dailyBody"),
+    // });
   };
 
   const handleStart = () => {
-  router.push("/leagues");
-};
-
-
+    router.push("/leagues");
+  };
 
   return (
     <ImageBackground source={bg} resizeMode="cover" style={styles.bg}>
       <SafeAreaView style={styles.safe}>
-    <StatusBar hidden={true} />
+        <StatusBar hidden={true} />
 
-    {/* ? gomb bal felső sarokban */}
-    <View style={styles.helpWrapper}>
-      <Pressable
-        onPress={() => setShowScoring(true)}
-        style={styles.helpButton}
-      >
-        <Text style={styles.helpButtonText}>?</Text>
-      </Pressable>
-    </View>
+        {/* ? gomb bal felső sarokban */}
+        <View style={styles.helpWrapper}>
+          <Pressable
+            onPress={() => setShowScoring(true)}
+            style={styles.helpButton}
+          >
+            <Text style={styles.helpButtonText}>?</Text>
+          </Pressable>
+        </View>
 
-    {/* nyelvválasztó jobb felső sarokban */}
-    {/* nyelvválasztó jobb felső sarokban */}
-<View style={styles.langWrapper}>
-  <Pressable
-    onPress={() => setLangMenuOpen((v) => !v)}
-    style={styles.langButton}
-  >
-    <Text style={styles.langButtonText}>
-      {lang === "hu" ? "HU" : lang === "de" ? "DE" : "EN"}
-    </Text>
-  </Pressable>
+        {/* nyelvválasztó jobb felső sarokban */}
+        <View style={styles.langWrapper}>
+          <Pressable
+            onPress={() => setLangMenuOpen((v) => !v)}
+            style={styles.langButton}
+          >
+            <Text style={styles.langButtonText}>
+              {lang === "hu" ? "HU" : lang === "de" ? "DE" : "EN"}
+            </Text>
+          </Pressable>
 
-  {langMenuOpen && (
-    <View style={styles.langMenu}>
-      <Pressable onPress={() => changeLang("en")} style={styles.langItem}>
-        <Text style={styles.langItemText}>English</Text>
-      </Pressable>
-      <Pressable onPress={() => changeLang("hu")} style={styles.langItem}>
-        <Text style={styles.langItemText}>Magyar</Text>
-      </Pressable>
-      <Pressable onPress={() => changeLang("de")} style={styles.langItem}>
-        <Text style={styles.langItemText}>Deutsch</Text>
-      </Pressable>
-    </View>
-  )}
-</View>
+          {langMenuOpen && (
+            <View style={styles.langMenu}>
+              <Pressable
+                onPress={() => changeLang("en")}
+                style={styles.langItem}
+              >
+                <Text style={styles.langItemText}>English</Text>
+              </Pressable>
+              <Pressable
+                onPress={() => changeLang("hu")}
+                style={styles.langItem}
+              >
+                <Text style={styles.langItemText}>Magyar</Text>
+              </Pressable>
+              <Pressable
+                onPress={() => changeLang("de")}
+                style={styles.langItem}
+              >
+                <Text style={styles.langItemText}>Deutsch</Text>
+              </Pressable>
+            </View>
+          )}
+        </View>
 
+        <View style={styles.root}>
+          <Image source={logo} style={styles.logo} resizeMode="contain" />
+        </View>
 
-    <View style={styles.root}>
-      <Image source={logo} style={styles.logo} resizeMode="contain" />
-    </View>
+        <View style={styles.startWrapper}>
+          <Pressable
+            onPress={handleStart}
+            style={({ pressed }) => [
+              styles.button,
+              pressed && styles.buttonPressed,
+            ]}
+          >
+            <Text style={styles.buttonText}>Start</Text>
+          </Pressable>
+        </View>
+      </SafeAreaView>
 
-    <View style={styles.startWrapper}>
-      <Pressable
-        onPress={handleStart}
-        style={({ pressed }) => [
-          styles.button,
-          pressed && styles.buttonPressed,
-        ]}
-      >
-        <Text style={styles.buttonText}>Start</Text>
-      </Pressable>
-    </View>
-  </SafeAreaView>
       <Modal
-  visible={showScoring}
-  transparent
-  animationType="fade"
-  onRequestClose={() => setShowScoring(false)}
->
-  <View style={styles.modalWrapper}>
-    <View style={styles.modalContent}>
-      <Text style={styles.modalTitle}>{t("scoring_title")}</Text>
-      <Text style={styles.modalText}>{t("scoring_line1")}</Text>
-      <Text style={styles.modalText}>{t("scoring_line2")}</Text>
-      <Text style={styles.modalText}>{t("scoring_line3")}</Text>
-
-      <Pressable
-        onPress={() => setShowScoring(false)}
-        style={styles.modalButton}
+        visible={showScoring}
+        transparent
+        animationType="fade"
+        onRequestClose={() => setShowScoring(false)}
       >
-        <Text style={styles.modalButtonText}>{t("close")}</Text>
-      </Pressable>
-    </View>
-  </View>
-</Modal>
+        <View style={styles.modalWrapper}>
+          <View style={styles.modalContent}>
+            <Text style={styles.modalTitle}>{t("scoring_title")}</Text>
+            <Text style={styles.modalText}>{t("scoring_line1")}</Text>
+            <Text style={styles.modalText}>{t("scoring_line2")}</Text>
+            <Text style={styles.modalText}>{t("scoring_line3")}</Text>
+            <Text style={styles.modalText}>{t("scoring_line4")}</Text>
 
+            <Pressable
+              onPress={() => setShowScoring(false)}
+              style={styles.modalButton}
+            >
+              <Text style={styles.modalButtonText}>{t("close")}</Text>
+            </Pressable>
+          </View>
+        </View>
+      </Modal>
     </ImageBackground>
   );
 }
+
+// (styles változatlan)
 
 const styles = StyleSheet.create({
   bg: { flex: 1, width: "100%", height: "100%" },
@@ -135,7 +196,7 @@ const styles = StyleSheet.create({
     position: "absolute",
     left: 0,
     right: 0,
-    bottom: 80,
+    bottom: 60,
     alignItems: "center",
   },
   logo: {
@@ -148,8 +209,8 @@ const styles = StyleSheet.create({
   button: {
     paddingVertical: 32,
     paddingHorizontal: 96,
-    borderRadius: 12,
-    backgroundColor: "#FFD700",
+    borderRadius: 999,
+    backgroundColor: "#fdde2c",
     shadowColor: "#000",
     shadowOpacity: 0.5,
     shadowRadius: 10,
@@ -180,6 +241,8 @@ const styles = StyleSheet.create({
     paddingHorizontal: 10,
     borderRadius: 999,
     backgroundColor: "rgba(15,23,42,0.9)",
+    borderWidth: 1,
+    borderColor: "rgba(148,163,184,0.5)",
   },
   langButtonText: {
     color: "#e5e7eb",
@@ -200,39 +263,26 @@ const styles = StyleSheet.create({
     color: "#e5e7eb",
     fontSize: 14,
   },
-    infoButton: {
-    marginBottom: 16,
-    paddingVertical: 8,
-    paddingHorizontal: 20,
-    borderRadius: 999,
-    backgroundColor: "rgba(15,23,42,0.9)",
-  },
-  infoButtonText: {
-    color: "#e5e7eb",
-    fontSize: 20,
-    fontWeight: "500",
-  },
 
   modalWrapper: {
-  flex: 1,
-  justifyContent: "center",
-  alignItems: "center",
-  // NINCS backgroundColor -> teljesen átlátszó
-},
-modalContent: {
-  width: "80%",
-  maxWidth: 320,
-  padding: 20,
-  borderRadius: 20,
-  backgroundColor: "rgba(15,23,42,0.9)", // csak a doboz fekete
-},
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  modalContent: {
+    width: "80%",
+    maxWidth: 320,
+    padding: 20,
+    borderRadius: 20,
+    backgroundColor: "rgba(15,23,42,0.9)",
+  },
   modalTitle: {
     fontSize: 20,
     fontWeight: "700",
     marginBottom: 8,
     color: "#e5e7eb",
-    textAlign: "center",    // <- ez igazítja középre a szöveget
-  alignSelf: "center",
+    textAlign: "center",
+    alignSelf: "center",
   },
   modalText: {
     fontSize: 14,
@@ -253,23 +303,25 @@ modalContent: {
   },
 
   helpWrapper: {
-  position: "absolute",
-  top: 16,
-  left: 16,
-  zIndex: 999,
-  marginTop: 20,
-},
-helpButton: {
-  width: 40,
-  height: 40,
-  borderRadius: 16,
-  backgroundColor: "rgba(15,23,42,0.9)",
-  alignItems: "center",
-  justifyContent: "center",
-},
-helpButtonText: {
-  color: "#e5e7eb",
-  fontSize: 20,
-  fontWeight: "700",
-},
+    position: "absolute",
+    top: 16,
+    left: 16,
+    zIndex: 999,
+    marginTop: 20,
+  },
+  helpButton: {
+    width: 40,
+    height: 40,
+    borderRadius: 999,
+    backgroundColor: "rgba(15,23,42,0.9)",
+    borderWidth: 1,
+    borderColor: "rgba(148,163,184,0.5)",
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  helpButtonText: {
+    color: "#e5e7eb",
+    fontSize: 20,
+    fontWeight: "700",
+  },
 });

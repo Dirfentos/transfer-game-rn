@@ -497,7 +497,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
 
     return (
       <View style={styles.noDataWrapper}>
-        <Text style={styles.noDataText}>No data.</Text>
+        <Text style={styles.noDataText}>{t("nodata")}</Text>
       </View>
     );
   }
@@ -564,7 +564,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             }}
             style={[styles.hintBox, visibleHints[0] && styles.hintBoxActive]}
           >
-            <Text style={styles.hintBoxLabel}>Position</Text>
+            <Text style={styles.hintBoxLabel}>{t("position")}</Text>
             {visibleHints[0] && (
               <Text style={styles.hintBoxText}>{round.position}</Text>
             )}
@@ -578,7 +578,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             }}
             style={[styles.hintBox, visibleHints[1] && styles.hintBoxActive]}
           >
-            <Text style={styles.hintBoxLabel}>Nation</Text>
+            <Text style={styles.hintBoxLabel}>{t("nation")}</Text>
             {visibleHints[1] && (
               <Text style={styles.hintBoxText}>{round.nation}</Text>
             )}
@@ -592,7 +592,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             }}
             style={[styles.hintBox, visibleHints[2] && styles.hintBoxActive]}
           >
-            <Text style={styles.hintBoxLabel}>Age</Text>
+            <Text style={styles.hintBoxLabel}>{t("age")}</Text>
             {visibleHints[2] && (
               <Text style={styles.hintBoxText}>{round.age}</Text>
             )}
@@ -606,7 +606,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             }}
             style={[styles.hintBox, visibleHints[3] && styles.hintBoxActive]}
           >
-            <Text style={styles.hintBoxLabel}>Shirt</Text>
+            <Text style={styles.hintBoxLabel}>{t("number")}</Text>
             {visibleHints[3] && (
               <Text style={styles.hintBoxText}>{round.shirt}</Text>
             )}
@@ -843,7 +843,7 @@ const styles = StyleSheet.create({
     backgroundColor: "transparent",
     alignItems: "center",
     justifyContent: "flex-start",
-    paddingTop: 150,
+    paddingTop: 0,
   },
   backButton: {
     position: "absolute",
@@ -927,10 +927,10 @@ const styles = StyleSheet.create({
     width: "96%",
     maxWidth: 900,
     padding: 24,
-    marginTop: 20,
+    marginTop: 80,
     marginBottom: 16,
     backgroundColor: "rgba(15,23,42,0.86)",
-    borderRadius: 24,
+    borderRadius: 30,
     borderWidth: 1,
     borderColor: "rgba(148,163,253,0.18)",
   },
@@ -975,7 +975,7 @@ const styles = StyleSheet.create({
     width: "100%",
     paddingVertical: 10,
     paddingHorizontal: 14,
-    borderRadius: 14,
+    borderRadius: 999,
     borderWidth: 1,
     borderColor: "rgba(148,163,253,0.45)",
     fontSize: 15,
@@ -988,7 +988,7 @@ const styles = StyleSheet.create({
   },
   suggestionsContainer: {
     marginTop: 6,
-    borderRadius: 12,
+    borderRadius: 24,
     borderWidth: 1,
     borderColor: "#111827",
     backgroundColor: "#020817",
@@ -1049,7 +1049,7 @@ const styles = StyleSheet.create({
     borderRadius: 999,
     borderWidth: 1,
     borderColor: "#6b7280",
-    backgroundColor: "#ffffff",
+    backgroundColor: "#fbfbfb",
     minWidth: 120,
     alignItems: "center",
   },
@@ -1158,7 +1158,7 @@ const styles = StyleSheet.create({
     minWidth: 0,
     paddingVertical: 8,
     paddingHorizontal: 10,
-    borderRadius: 12,
+    borderRadius: 999,
     borderWidth: 1,
     borderColor: "#6b7280",
     backgroundColor: "rgba(15,23,42,0.9)",

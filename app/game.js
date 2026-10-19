@@ -70,7 +70,7 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     paddingHorizontal: 20,
     borderRadius: 999,
-    backgroundColor: "rgba(15,23,42,0.85)",
+    backgroundColor: "rgba(15,23,42,0.9)",
     borderWidth: 1,
   borderColor: "rgba(148,163,184,0.5)",
   shadowColor: "#000",
