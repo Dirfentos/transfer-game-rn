@@ -1,5 +1,4356 @@
 {
-"players": [
+  "leagues" : [
+  {
+    "id": 1,
+    "name": "Premier League",
+    "country": "England"
+  },
+  {
+    "id": 2,
+    "name": "Bundesliga",
+    "country": "Germany"
+  },
+  {
+    "id": 3,
+    "name": "La Liga",
+    "country": "Spain"
+  },
+  {
+    "id": 4,
+    "name": "Seria A",
+    "country": "Italy"
+  },
+  {
+    "id": 5,
+    "name": "Ligue 1",
+    "country": "France"
+  },
+  {
+    "id": 6,
+    "name": "Championship",
+    "country": "England"
+  },
+  {
+    "id": 7,
+    "name": "League One",
+    "country": "England"
+  },
+  {
+    "id": 8,
+    "name": "League Two",
+    "country": "England"
+  },
+  {
+    "id": 9,
+    "name": "La Liga 2",
+    "country": "Spain"
+  },
+  {
+    "id": 10,
+    "name": "Bundesliga 2.",
+    "country": "Germany"
+  },
+  {
+    "id": 11,
+    "name": "Serie B",
+    "country": "Italy"
+  },
+  {
+    "id": 12,
+    "name": "Ligue 2",
+    "country": "France"
+  },
+  {
+    "id": 13,
+    "name": "Eredivisie",
+    "country": "Netherlands"
+  },
+  {
+    "id": 14,
+    "name": "Liga Portugal",
+    "country": "Portugal"
+  },
+  {
+    "id": 15,
+    "name": "Belgian Pro League",
+    "country": "Belgium"
+  },
+  {
+    "id": 16,
+    "name": "Austrian Bundesliga",
+    "country": "Austria"
+  },
+  {
+    "id": 17,
+    "name": "Fizz Liga",
+    "country": "Hungary"
+  },
+  {
+    "id": 18,
+    "name": "Croatian Prva NHL",
+    "country": "Croatia"
+  },
+  {
+    "id": 19,
+    "name": "Swiss Super League",
+    "country": "Switzerland"
+  },
+  {
+    "id": 20,
+    "name": "Argentine Primera Division",
+    "country": "Argentina"
+  },
+  {
+    "id": 21,
+    "name": "Brazil Serie A",
+    "country": "Brazil"
+  },
+  {
+    "id": 22,
+    "name": "Ekstraklasa",
+    "country": "Poland"
+  },
+  {
+    "id": 23,
+    "name": "Niké Liga",
+    "country": "Slovakia"
+  },
+  {
+    "id": 24,
+    "name": "Ukrainian Premier League",
+    "country": "Ukraine"
+  },
+  {
+    "id": 25,
+    "name": "Russian Premier League",
+    "country": "Russia"
+  },
+  {
+    "id": 26,
+    "name": "Other Clubs",
+    "country": ""
+  },
+  {
+    "id": 27,
+    "name": "3F Superliga",
+    "country": "Denmark"
+  },
+  {
+    "id": 28,
+    "name": "Scottish League",
+    "country": "Scottland"
+  },
+  {
+    "id": 29,
+    "name": "Süper Lig",
+    "country": "Turkey"
+  },
+  {
+    "id": 30,
+    "name": "Serbian League",
+    "country": "Serbia"
+  },
+  {
+    "id": 31,
+    "name": "MLS",
+    "country": "USA"
+  },
+  {
+    "id": 32,
+    "name": "Allsvenskan",
+    "country": "Sweden"
+  },
+  {
+    "id": 33,
+    "name": "Saudi Pro League",
+    "country": "Saudi Arabia"
+  },
+  {
+    "id": 34,
+    "name": "J1 League",
+    "country": "Japan"
+  },
+  {
+    "id": 35,
+    "name": "Super League Greece",
+    "country": "Greece"
+  },
+  {
+    "id": 36,
+    "name": "Czech First League",
+    "country": "Czech Republic"
+  },
+  {
+    "id": 37,
+    "name": "League of Ireland",
+    "country": "Ireland"
+  },
+  {
+    "id": 38,
+    "name": "Bundesliga 3.",
+    "country": "Germany"
+  },
+  {
+    "id": 39,
+    "name": "Eliteserien",
+    "country": "Norway"
+  },
+  {
+    "id": 40,
+    "name": "Liga MX",
+    "country": "Mexico"
+  }
+],
+  "teams":
+[
+  {
+    "id": 1,
+    "name": "Arsenal",
+    "league_id": 1
+  },
+  {
+    "id": 2,
+    "name": "Aston Villa",
+    "league_id": 1
+  },
+  {
+    "id": 3,
+    "name": "Bournemouth",
+    "league_id": 1
+  },
+  {
+    "id": 4,
+    "name": "Brentford",
+    "league_id": 1
+  },
+  {
+    "id": 5,
+    "name": "Brighton and Hove Albion",
+    "league_id": 1
+  },
+  {
+    "id": 6,
+    "name": "Burnley",
+    "league_id": 6
+  },
+  {
+    "id": 7,
+    "name": "Chelsea",
+    "league_id": 1
+  },
+  {
+    "id": 8,
+    "name": "Crystal Palace",
+    "league_id": 1
+  },
+  {
+    "id": 9,
+    "name": "Everton",
+    "league_id": 1
+  },
+  {
+    "id": 10,
+    "name": "Fulham",
+    "league_id": 1
+  },
+  {
+    "id": 11,
+    "name": "Leeds",
+    "league_id": 1
+  },
+  {
+    "id": 12,
+    "name": "Liverpool",
+    "league_id": 1
+  },
+  {
+    "id": 13,
+    "name": "Manchester City",
+    "league_id": 1
+  },
+  {
+    "id": 14,
+    "name": "Manchester United",
+    "league_id": 1
+  },
+  {
+    "id": 15,
+    "name": "Newcastle United",
+    "league_id": 1
+  },
+  {
+    "id": 16,
+    "name": "Nottingham Forest",
+    "league_id": 1
+  },
+  {
+    "id": 17,
+    "name": "Sunderland",
+    "league_id": 1
+  },
+  {
+    "id": 18,
+    "name": "Tottenham Hotspur",
+    "league_id": 1
+  },
+  {
+    "id": 19,
+    "name": "West Ham United",
+    "league_id": 6
+  },
+  {
+    "id": 20,
+    "name": "Wolverhampton",
+    "league_id": 6
+  },
+  {
+    "id": 21,
+    "name": "FC Bayern München",
+    "league_id": 2
+  },
+  {
+    "id": 22,
+    "name": "Bayer 04 Leverkusen",
+    "league_id": 2
+  },
+  {
+    "id": 23,
+    "name": "Eintracht Frankfurt",
+    "league_id": 2
+  },
+  {
+    "id": 24,
+    "name": "Borussia Dortmund",
+    "league_id": 2
+  },
+  {
+    "id": 25,
+    "name": "SC Freiburg",
+    "league_id": 2
+  },
+  {
+    "id": 26,
+    "name": "Mainz 05",
+    "league_id": 2
+  },
+  {
+    "id": 27,
+    "name": "RB Leipzig",
+    "league_id": 2
+  },
+  {
+    "id": 28,
+    "name": "Werder Bremen",
+    "league_id": 2
+  },
+  {
+    "id": 29,
+    "name": "VfB Stuttgart",
+    "league_id": 2
+  },
+  {
+    "id": 30,
+    "name": "Borussia Mönchengladbach",
+    "league_id": 2
+  },
+  {
+    "id": 31,
+    "name": "VfL Wolfsburg",
+    "league_id": 2
+  },
+  {
+    "id": 32,
+    "name": "FC Ausburg",
+    "league_id": 2
+  },
+  {
+    "id": 33,
+    "name": "Union Berlin",
+    "league_id": 2
+  },
+  {
+    "id": 34,
+    "name": "FC St. Pauli",
+    "league_id": 2
+  },
+  {
+    "id": 35,
+    "name": "TSG Hoffenheim",
+    "league_id": 2
+  },
+  {
+    "id": 36,
+    "name": "FC Heidenheim 1846",
+    "league_id": 2
+  },
+  {
+    "id": 37,
+    "name": "1. FC Köln",
+    "league_id": 2
+  },
+  {
+    "id": 38,
+    "name": "Hamburger SV",
+    "league_id": 2
+  },
+  {
+    "id": 39,
+    "name": "Sevilla FC",
+    "league_id": 3
+  },
+  {
+    "id": 40,
+    "name": "Athletic Club",
+    "league_id": 3
+  },
+  {
+    "id": 41,
+    "name": "FC Barcelona",
+    "league_id": 3
+  },
+  {
+    "id": 42,
+    "name": "RCD Espanyol",
+    "league_id": 3
+  },
+  {
+    "id": 43,
+    "name": "Real Madrid",
+    "league_id": 3
+  },
+  {
+    "id": 44,
+    "name": "Atlético Madrid",
+    "league_id": 3
+  },
+  {
+    "id": 45,
+    "name": "Real Betis",
+    "league_id": 3
+  },
+  {
+    "id": 46,
+    "name": "Real Sociedad",
+    "league_id": 3
+  },
+  {
+    "id": 47,
+    "name": "Levante UD",
+    "league_id": 3
+  },
+  {
+    "id": 48,
+    "name": "RCD Mallorca",
+    "league_id": 3
+  },
+  {
+    "id": 49,
+    "name": "Valencia CF",
+    "league_id": 3
+  },
+  {
+    "id": 50,
+    "name": "CA Osasuna",
+    "league_id": 3
+  },
+  {
+    "id": 51,
+    "name": "Deportivo Alavés",
+    "league_id": 3
+  },
+  {
+    "id": 52,
+    "name": "Elche CF",
+    "league_id": 3
+  },
+  {
+    "id": 53,
+    "name": "Villarreal CF",
+    "league_id": 3
+  },
+  {
+    "id": 54,
+    "name": "RC Celta Vigo",
+    "league_id": 3
+  },
+  {
+    "id": 55,
+    "name": "Rayo Vallecano",
+    "league_id": 3
+  },
+  {
+    "id": 56,
+    "name": "Real Oviedo",
+    "league_id": 3
+  },
+  {
+    "id": 57,
+    "name": "Girona FC",
+    "league_id": 3
+  },
+  {
+    "id": 58,
+    "name": "Getafe CF",
+    "league_id": 3
+  },
+  {
+    "id": 59,
+    "name": "Atalanta",
+    "league_id": 4
+  },
+  {
+    "id": 60,
+    "name": "Bologna",
+    "league_id": 4
+  },
+  {
+    "id": 61,
+    "name": "Cagliari",
+    "league_id": 4
+  },
+  {
+    "id": 62,
+    "name": "Como",
+    "league_id": 4
+  },
+  {
+    "id": 63,
+    "name": "Cremonese",
+    "league_id": 4
+  },
+  {
+    "id": 64,
+    "name": "Fiorentina",
+    "league_id": 4
+  },
+  {
+    "id": 65,
+    "name": "Genoa",
+    "league_id": 4
+  },
+  {
+    "id": 66,
+    "name": "Hellas Verona",
+    "league_id": 4
+  },
+  {
+    "id": 67,
+    "name": "Inter Milan",
+    "league_id": 4
+  },
+  {
+    "id": 68,
+    "name": "Juventus",
+    "league_id": 4
+  },
+  {
+    "id": 69,
+    "name": "Lazio",
+    "league_id": 4
+  },
+  {
+    "id": 70,
+    "name": "Lecce",
+    "league_id": 4
+  },
+  {
+    "id": 71,
+    "name": "AC Milan",
+    "league_id": 4
+  },
+  {
+    "id": 72,
+    "name": "Napoli",
+    "league_id": 4
+  },
+  {
+    "id": 73,
+    "name": "Parma",
+    "league_id": 4
+  },
+  {
+    "id": 74,
+    "name": "Pisa",
+    "league_id": 4
+  },
+  {
+    "id": 75,
+    "name": "Roma",
+    "league_id": 4
+  },
+  {
+    "id": 76,
+    "name": "Sassuolo",
+    "league_id": 4
+  },
+  {
+    "id": 77,
+    "name": "Torino",
+    "league_id": 4
+  },
+  {
+    "id": 78,
+    "name": "Udinese",
+    "league_id": 4
+  },
+  {
+    "id": 79,
+    "name": "Aj Auxerre",
+    "league_id": 5
+  },
+  {
+    "id": 80,
+    "name": "Angers SCO",
+    "league_id": 5
+  },
+  {
+    "id": 81,
+    "name": "AS Monaco",
+    "league_id": 5
+  },
+  {
+    "id": 82,
+    "name": "Brest",
+    "league_id": 5
+  },
+  {
+    "id": 83,
+    "name": "FC Lorient",
+    "league_id": 5
+  },
+  {
+    "id": 84,
+    "name": "FC Metz",
+    "league_id": 5
+  },
+  {
+    "id": 85,
+    "name": "FC Nantes",
+    "league_id": 5
+  },
+  {
+    "id": 86,
+    "name": "Le Havre AC",
+    "league_id": 5
+  },
+  {
+    "id": 87,
+    "name": "LOCS Lille",
+    "league_id": 5
+  },
+  {
+    "id": 88,
+    "name": "OGC Nice",
+    "league_id": 5
+  },
+  {
+    "id": 89,
+    "name": "Olympique Lyonnais",
+    "league_id": 5
+  },
+  {
+    "id": 90,
+    "name": "Marseille",
+    "league_id": 5
+  },
+  {
+    "id": 91,
+    "name": "Paris FC",
+    "league_id": 5
+  },
+  {
+    "id": 92,
+    "name": "PSG",
+    "league_id": 5
+  },
+  {
+    "id": 93,
+    "name": "RC Lens",
+    "league_id": 5
+  },
+  {
+    "id": 94,
+    "name": "Rennes",
+    "league_id": 5
+  },
+  {
+    "id": 95,
+    "name": "Strasbourg",
+    "league_id": 5
+  },
+  {
+    "id": 96,
+    "name": "Toulouse FC",
+    "league_id": 5
+  },
+  {
+    "id": 97,
+    "name": "Birmingham City",
+    "league_id": 6
+  },
+  {
+    "id": 98,
+    "name": "Blackburn Rovers",
+    "league_id": 6
+  },
+  {
+    "id": 99,
+    "name": "Bristol City",
+    "league_id": 6
+  },
+  {
+    "id": 100,
+    "name": "Charlton Athletic",
+    "league_id": 6
+  },
+  {
+    "id": 101,
+    "name": "Coventry City",
+    "league_id": 1
+  },
+  {
+    "id": 102,
+    "name": "Derby County",
+    "league_id": 6
+  },
+  {
+    "id": 103,
+    "name": "Hull City",
+    "league_id": 1
+  },
+  {
+    "id": 104,
+    "name": "Ipswich Town",
+    "league_id": 1
+  },
+  {
+    "id": 105,
+    "name": "Leicester City",
+    "league_id": 6
+  },
+  {
+    "id": 106,
+    "name": "Middlesbrough",
+    "league_id": 6
+  },
+  {
+    "id": 107,
+    "name": "Millwall",
+    "league_id": 6
+  },
+  {
+    "id": 108,
+    "name": "Norwich City",
+    "league_id": 6
+  },
+  {
+    "id": 109,
+    "name": "Oxford United",
+    "league_id": 6
+  },
+  {
+    "id": 110,
+    "name": "Portsmouth",
+    "league_id": 6
+  },
+  {
+    "id": 111,
+    "name": "Preston North End",
+    "league_id": 6
+  },
+  {
+    "id": 112,
+    "name": "QPR",
+    "league_id": 6
+  },
+  {
+    "id": 113,
+    "name": "Sheffield United",
+    "league_id": 6
+  },
+  {
+    "id": 114,
+    "name": "Sheffield Wednesday",
+    "league_id": 6
+  },
+  {
+    "id": 115,
+    "name": "Southampton",
+    "league_id": 6
+  },
+  {
+    "id": 116,
+    "name": "Stoke City",
+    "league_id": 6
+  },
+  {
+    "id": 117,
+    "name": "Swansea City",
+    "league_id": 6
+  },
+  {
+    "id": 118,
+    "name": "Watford",
+    "league_id": 6
+  },
+  {
+    "id": 119,
+    "name": "West Bromwich Albion",
+    "league_id": 6
+  },
+  {
+    "id": 120,
+    "name": "Wrexham",
+    "league_id": 6
+  },
+  {
+    "id": 121,
+    "name": "AFC Wimbledon",
+    "league_id": 7
+  },
+  {
+    "id": 122,
+    "name": "Barnsley",
+    "league_id": 7
+  },
+  {
+    "id": 123,
+    "name": "Blackpool",
+    "league_id": 7
+  },
+  {
+    "id": 124,
+    "name": "Bolton Wanderers",
+    "league_id": 7
+  },
+  {
+    "id": 125,
+    "name": "Bradford City",
+    "league_id": 7
+  },
+  {
+    "id": 126,
+    "name": "Burton Albion",
+    "league_id": 7
+  },
+  {
+    "id": 127,
+    "name": "Cardiff City",
+    "league_id": 7
+  },
+  {
+    "id": 128,
+    "name": "Doncaster Rovers",
+    "league_id": 7
+  },
+  {
+    "id": 129,
+    "name": "Exeter City",
+    "league_id": 7
+  },
+  {
+    "id": 130,
+    "name": "Huddersfield Town",
+    "league_id": 7
+  },
+  {
+    "id": 131,
+    "name": "Leyton Orient",
+    "league_id": 7
+  },
+  {
+    "id": 132,
+    "name": "Lincoln City",
+    "league_id": 7
+  },
+  {
+    "id": 133,
+    "name": "Luton Town",
+    "league_id": 7
+  },
+  {
+    "id": 134,
+    "name": "Mansfield Town",
+    "league_id": 7
+  },
+  {
+    "id": 135,
+    "name": "Plymouth Argyle",
+    "league_id": 7
+  },
+  {
+    "id": 136,
+    "name": "Stockport County",
+    "league_id": 7
+  },
+  {
+    "id": 137,
+    "name": "Wigan Athletic",
+    "league_id": 7
+  },
+  {
+    "id": 138,
+    "name": "Wycombe Wanderers",
+    "league_id": 7
+  },
+  {
+    "id": 139,
+    "name": "Northampton Town",
+    "league_id": 7
+  },
+  {
+    "id": 140,
+    "name": "Peterborough United",
+    "league_id": 7
+  },
+  {
+    "id": 141,
+    "name": "Port Vale",
+    "league_id": 7
+  },
+  {
+    "id": 142,
+    "name": "Reading",
+    "league_id": 7
+  },
+  {
+    "id": 143,
+    "name": "Rotherham United",
+    "league_id": 7
+  },
+  {
+    "id": 144,
+    "name": "Stevenage",
+    "league_id": 7
+  },
+  {
+    "id": 145,
+    "name": "Accrington Stanley",
+    "league_id": 8
+  },
+  {
+    "id": 146,
+    "name": "Barnet",
+    "league_id": 8
+  },
+  {
+    "id": 147,
+    "name": "Barrow",
+    "league_id": 8
+  },
+  {
+    "id": 148,
+    "name": "Bristol Rovers",
+    "league_id": 8
+  },
+  {
+    "id": 149,
+    "name": "Bromley",
+    "league_id": 8
+  },
+  {
+    "id": 150,
+    "name": "Cambridge United",
+    "league_id": 8
+  },
+  {
+    "id": 151,
+    "name": "Cheltenham Town",
+    "league_id": 8
+  },
+  {
+    "id": 152,
+    "name": "Chesterfield",
+    "league_id": 8
+  },
+  {
+    "id": 153,
+    "name": "Colchester United",
+    "league_id": 8
+  },
+  {
+    "id": 154,
+    "name": "Crawley Town",
+    "league_id": 8
+  },
+  {
+    "id": 155,
+    "name": "Crewe Alexandra",
+    "league_id": 8
+  },
+  {
+    "id": 156,
+    "name": "Fleetwood Town",
+    "league_id": 8
+  },
+  {
+    "id": 157,
+    "name": "Gillingham",
+    "league_id": 8
+  },
+  {
+    "id": 158,
+    "name": "Grimsby Town",
+    "league_id": 8
+  },
+  {
+    "id": 159,
+    "name": "Harrogate Town",
+    "league_id": 8
+  },
+  {
+    "id": 160,
+    "name": "MK Dons",
+    "league_id": 8
+  },
+  {
+    "id": 161,
+    "name": "Newport County",
+    "league_id": 8
+  },
+  {
+    "id": 162,
+    "name": "Notts County",
+    "league_id": 8
+  },
+  {
+    "id": 163,
+    "name": "Oldham Athletic",
+    "league_id": 8
+  },
+  {
+    "id": 164,
+    "name": "Salford City",
+    "league_id": 8
+  },
+  {
+    "id": 165,
+    "name": "Shrewsbury Town",
+    "league_id": 8
+  },
+  {
+    "id": 166,
+    "name": "Swindon Town",
+    "league_id": 8
+  },
+  {
+    "id": 167,
+    "name": "Tranmere Rovers",
+    "league_id": 8
+  },
+  {
+    "id": 168,
+    "name": "Walsall",
+    "league_id": 8
+  },
+  {
+    "id": 169,
+    "name": "Racing Santander",
+    "league_id": 9
+  },
+  {
+    "id": 170,
+    "name": "Real Sociedad B",
+    "league_id": 9
+  },
+  {
+    "id": 171,
+    "name": "Sporting Gijón",
+    "league_id": 9
+  },
+  {
+    "id": 172,
+    "name": "Valladolid",
+    "league_id": 9
+  },
+  {
+    "id": 173,
+    "name": "Zaragoza",
+    "league_id": 9
+  },
+  {
+    "id": 174,
+    "name": "Las Palmas",
+    "league_id": 9
+  },
+  {
+    "id": 175,
+    "name": "Córdoba",
+    "league_id": 9
+  },
+  {
+    "id": 176,
+    "name": "Cultural Leonesa",
+    "league_id": 9
+  },
+  {
+    "id": 177,
+    "name": "Cádiz",
+    "league_id": 9
+  },
+  {
+    "id": 178,
+    "name": "Castellón",
+    "league_id": 9
+  },
+  {
+    "id": 179,
+    "name": "FC Andorra",
+    "league_id": 9
+  },
+  {
+    "id": 180,
+    "name": "Albacete",
+    "league_id": 9
+  },
+  {
+    "id": 181,
+    "name": "Almería",
+    "league_id": 9
+  },
+  {
+    "id": 182,
+    "name": "Burgos",
+    "league_id": 9
+  },
+  {
+    "id": 183,
+    "name": "Ceuta",
+    "league_id": 9
+  },
+  {
+    "id": 184,
+    "name": "Deportivo de La Coruña",
+    "league_id": 9
+  },
+  {
+    "id": 185,
+    "name": "Eibar",
+    "league_id": 9
+  },
+  {
+    "id": 186,
+    "name": "Granada",
+    "league_id": 9
+  },
+  {
+    "id": 187,
+    "name": "Huesca",
+    "league_id": 9
+  },
+  {
+    "id": 188,
+    "name": "Leganés",
+    "league_id": 9
+  },
+  {
+    "id": 189,
+    "name": "Málaga",
+    "league_id": 9
+  },
+  {
+    "id": 190,
+    "name": "Mirandés",
+    "league_id": 9
+  },
+  {
+    "id": 191,
+    "name": "Hertha BSC",
+    "league_id": 10
+  },
+  {
+    "id": 192,
+    "name": "Arminia Bielefeld",
+    "league_id": 10
+  },
+  {
+    "id": 193,
+    "name": "VfL Bochum",
+    "league_id": 10
+  },
+  {
+    "id": 194,
+    "name": "Darmstadt 98",
+    "league_id": 10
+  },
+  {
+    "id": 195,
+    "name": "Dynamo Dresden",
+    "league_id": 10
+  },
+  {
+    "id": 196,
+    "name": "Fortuna Düsseldorf",
+    "league_id": 10
+  },
+  {
+    "id": 197,
+    "name": "Greuther Fürth",
+    "league_id": 10
+  },
+  {
+    "id": 198,
+    "name": "Hannover 96",
+    "league_id": 10
+  },
+  {
+    "id": 199,
+    "name": "1. FC Kaiserslautern",
+    "league_id": 10
+  },
+  {
+    "id": 200,
+    "name": "Holstein Kiel",
+    "league_id": 10
+  },
+  {
+    "id": 201,
+    "name": "1. FC Magdeburg",
+    "league_id": 10
+  },
+  {
+    "id": 202,
+    "name": "Preußen Münster",
+    "league_id": 10
+  },
+  {
+    "id": 203,
+    "name": "1. FC Nürnberg",
+    "league_id": 10
+  },
+  {
+    "id": 204,
+    "name": "SC Paderborn",
+    "league_id": 10
+  },
+  {
+    "id": 205,
+    "name": "Schalke 04",
+    "league_id": 10
+  },
+  {
+    "id": 206,
+    "name": "Eintracht Braunschweig",
+    "league_id": 10
+  },
+  {
+    "id": 207,
+    "name": "SV Elversberg",
+    "league_id": 10
+  },
+  {
+    "id": 208,
+    "name": "Karlsruher SC",
+    "league_id": 10
+  },
+  {
+    "id": 209,
+    "name": "Empoli",
+    "league_id": 11
+  },
+  {
+    "id": 210,
+    "name": "Venezia",
+    "league_id": 11
+  },
+  {
+    "id": 211,
+    "name": "Monza",
+    "league_id": 11
+  },
+  {
+    "id": 212,
+    "name": "Padova",
+    "league_id": 11
+  },
+  {
+    "id": 213,
+    "name": "Avellino",
+    "league_id": 11
+  },
+  {
+    "id": 214,
+    "name": "Virtus Entella",
+    "league_id": 11
+  },
+  {
+    "id": 215,
+    "name": "Pescara",
+    "league_id": 11
+  },
+  {
+    "id": 216,
+    "name": "Sampdoria",
+    "league_id": 11
+  },
+  {
+    "id": 217,
+    "name": "Spezia",
+    "league_id": 11
+  },
+  {
+    "id": 218,
+    "name": "Catanzaro",
+    "league_id": 11
+  },
+  {
+    "id": 219,
+    "name": "Cesena",
+    "league_id": 11
+  },
+  {
+    "id": 220,
+    "name": "Palermo",
+    "league_id": 11
+  },
+  {
+    "id": 221,
+    "name": "Bari",
+    "league_id": 11
+  },
+  {
+    "id": 222,
+    "name": "Frosinone",
+    "league_id": 11
+  },
+  {
+    "id": 223,
+    "name": "Südtirol",
+    "league_id": 11
+  },
+  {
+    "id": 224,
+    "name": "Modena",
+    "league_id": 11
+  },
+  {
+    "id": 225,
+    "name": "Carrarese",
+    "league_id": 11
+  },
+  {
+    "id": 226,
+    "name": "Reggiana",
+    "league_id": 11
+  },
+  {
+    "id": 227,
+    "name": "Mantova",
+    "league_id": 11
+  },
+  {
+    "id": 228,
+    "name": "Amiens",
+    "league_id": 12
+  },
+  {
+    "id": 229,
+    "name": "Annecy",
+    "league_id": 12
+  },
+  {
+    "id": 230,
+    "name": "Bastia",
+    "league_id": 12
+  },
+  {
+    "id": 231,
+    "name": "Boulogne",
+    "league_id": 12
+  },
+  {
+    "id": 232,
+    "name": "Clermont",
+    "league_id": 12
+  },
+  {
+    "id": 233,
+    "name": "Dunkerque",
+    "league_id": 12
+  },
+  {
+    "id": 234,
+    "name": "Grenoble",
+    "league_id": 12
+  },
+  {
+    "id": 235,
+    "name": "Guingamp",
+    "league_id": 12
+  },
+  {
+    "id": 236,
+    "name": "Laval",
+    "league_id": 12
+  },
+  {
+    "id": 237,
+    "name": "Le Mans",
+    "league_id": 12
+  },
+  {
+    "id": 238,
+    "name": "Montpellier",
+    "league_id": 12
+  },
+  {
+    "id": 239,
+    "name": "Nancy",
+    "league_id": 12
+  },
+  {
+    "id": 240,
+    "name": "Pau",
+    "league_id": 12
+  },
+  {
+    "id": 241,
+    "name": "Reims",
+    "league_id": 12
+  },
+  {
+    "id": 242,
+    "name": "Red Star",
+    "league_id": 12
+  },
+  {
+    "id": 243,
+    "name": "Rodez",
+    "league_id": 12
+  },
+  {
+    "id": 244,
+    "name": "Saint‑Étienne",
+    "league_id": 12
+  },
+  {
+    "id": 245,
+    "name": "Troyes",
+    "league_id": 12
+  },
+  {
+    "id": 246,
+    "name": "Ajax",
+    "league_id": 13
+  },
+  {
+    "id": 247,
+    "name": "AZ Alkmaar",
+    "league_id": 13
+  },
+  {
+    "id": 248,
+    "name": "Excelsior",
+    "league_id": 13
+  },
+  {
+    "id": 249,
+    "name": "Feyenoord",
+    "league_id": 13
+  },
+  {
+    "id": 250,
+    "name": "Fortuna Sittard",
+    "league_id": 13
+  },
+  {
+    "id": 251,
+    "name": "Go Ahead Eagles",
+    "league_id": 13
+  },
+  {
+    "id": 252,
+    "name": "Groningen",
+    "league_id": 13
+  },
+  {
+    "id": 253,
+    "name": "Heerenveen",
+    "league_id": 13
+  },
+  {
+    "id": 254,
+    "name": "Heracles Almelo",
+    "league_id": 13
+  },
+  {
+    "id": 255,
+    "name": "NAC Breda",
+    "league_id": 13
+  },
+  {
+    "id": 256,
+    "name": "NEC",
+    "league_id": 13
+  },
+  {
+    "id": 257,
+    "name": "PEC Zwolle",
+    "league_id": 13
+  },
+  {
+    "id": 258,
+    "name": "PSV Eindhoven",
+    "league_id": 13
+  },
+  {
+    "id": 259,
+    "name": "Sparta Rotterdam",
+    "league_id": 13
+  },
+  {
+    "id": 260,
+    "name": "Telstar",
+    "league_id": 13
+  },
+  {
+    "id": 261,
+    "name": "Twente",
+    "league_id": 13
+  },
+  {
+    "id": 262,
+    "name": "Utrecht",
+    "league_id": 13
+  },
+  {
+    "id": 263,
+    "name": "Volendam",
+    "league_id": 13
+  },
+  {
+    "id": 264,
+    "name": "Alverca",
+    "league_id": 14
+  },
+  {
+    "id": 265,
+    "name": "Arouca",
+    "league_id": 14
+  },
+  {
+    "id": 266,
+    "name": "AVS",
+    "league_id": 14
+  },
+  {
+    "id": 267,
+    "name": "Benfica",
+    "league_id": 14
+  },
+  {
+    "id": 268,
+    "name": "Casa Pia",
+    "league_id": 14
+  },
+  {
+    "id": 269,
+    "name": "Estoril",
+    "league_id": 14
+  },
+  {
+    "id": 270,
+    "name": "Estrela da Amadora",
+    "league_id": 14
+  },
+  {
+    "id": 271,
+    "name": "Famalicão",
+    "league_id": 14
+  },
+  {
+    "id": 272,
+    "name": "Gil Vicente",
+    "league_id": 14
+  },
+  {
+    "id": 273,
+    "name": "Moreirense",
+    "league_id": 14
+  },
+  {
+    "id": 274,
+    "name": "Nacional",
+    "league_id": 14
+  },
+  {
+    "id": 275,
+    "name": "Porto",
+    "league_id": 14
+  },
+  {
+    "id": 276,
+    "name": "Rio Ave",
+    "league_id": 14
+  },
+  {
+    "id": 277,
+    "name": "Santa Clara",
+    "league_id": 14
+  },
+  {
+    "id": 278,
+    "name": "Sporting Braga",
+    "league_id": 14
+  },
+  {
+    "id": 279,
+    "name": "Sporting CP",
+    "league_id": 14
+  },
+  {
+    "id": 280,
+    "name": "Tondela",
+    "league_id": 14
+  },
+  {
+    "id": 281,
+    "name": "Vitória Guimarães",
+    "league_id": 14
+  },
+  {
+    "id": 282,
+    "name": "Anderlecht",
+    "league_id": 15
+  },
+  {
+    "id": 283,
+    "name": "Royal Antwerp",
+    "league_id": 15
+  },
+  {
+    "id": 284,
+    "name": "Club Brugge",
+    "league_id": 15
+  },
+  {
+    "id": 285,
+    "name": "Cercle Brugge",
+    "league_id": 15
+  },
+  {
+    "id": 286,
+    "name": "Charleroi",
+    "league_id": 15
+  },
+  {
+    "id": 287,
+    "name": "Dender EH",
+    "league_id": 15
+  },
+  {
+    "id": 288,
+    "name": "Genk",
+    "league_id": 15
+  },
+  {
+    "id": 289,
+    "name": "Gent",
+    "league_id": 15
+  },
+  {
+    "id": 290,
+    "name": "La Louvière",
+    "league_id": 15
+  },
+  {
+    "id": 291,
+    "name": "Mechelen",
+    "league_id": 15
+  },
+  {
+    "id": 292,
+    "name": "OH Leuven",
+    "league_id": 15
+  },
+  {
+    "id": 293,
+    "name": "Sint-Truiden",
+    "league_id": 15
+  },
+  {
+    "id": 294,
+    "name": "Standard Liège",
+    "league_id": 15
+  },
+  {
+    "id": 295,
+    "name": "Union SG",
+    "league_id": 15
+  },
+  {
+    "id": 296,
+    "name": "Westerlo",
+    "league_id": 15
+  },
+  {
+    "id": 297,
+    "name": "Zulte Waregem",
+    "league_id": 15
+  },
+  {
+    "id": 298,
+    "name": "Austria Wien",
+    "league_id": 16
+  },
+  {
+    "id": 299,
+    "name": "Blau-Weiß Linz",
+    "league_id": 16
+  },
+  {
+    "id": 300,
+    "name": "Grazer AK",
+    "league_id": 16
+  },
+  {
+    "id": 301,
+    "name": "Hartberg",
+    "league_id": 16
+  },
+  {
+    "id": 302,
+    "name": "LASK",
+    "league_id": 16
+  },
+  {
+    "id": 303,
+    "name": "Rapid Wien",
+    "league_id": 16
+  },
+  {
+    "id": 304,
+    "name": "Red Bull Salzburg",
+    "league_id": 16
+  },
+  {
+    "id": 305,
+    "name": "Rheindorf Altach",
+    "league_id": 16
+  },
+  {
+    "id": 306,
+    "name": "Ried",
+    "league_id": 16
+  },
+  {
+    "id": 307,
+    "name": "Sturm Graz",
+    "league_id": 16
+  },
+  {
+    "id": 308,
+    "name": "Wolfsberger AC",
+    "league_id": 16
+  },
+  {
+    "id": 309,
+    "name": "WSG Tirol",
+    "league_id": 16
+  },
+  {
+    "id": 310,
+    "name": "Ferencváros",
+    "league_id": 17
+  },
+  {
+    "id": 311,
+    "name": "MTK",
+    "league_id": 17
+  },
+  {
+    "id": 312,
+    "name": "Újpest",
+    "league_id": 17
+  },
+  {
+    "id": 313,
+    "name": "Debrecen",
+    "league_id": 17
+  },
+  {
+    "id": 314,
+    "name": "Diósgyőr",
+    "league_id": 17
+  },
+  {
+    "id": 315,
+    "name": "Győr",
+    "league_id": 17
+  },
+  {
+    "id": 316,
+    "name": "Kazincbarcika",
+    "league_id": 17
+  },
+  {
+    "id": 317,
+    "name": "Kisvárda",
+    "league_id": 17
+  },
+  {
+    "id": 318,
+    "name": "Nyíregyháza",
+    "league_id": 17
+  },
+  {
+    "id": 319,
+    "name": "Paks",
+    "league_id": 17
+  },
+  {
+    "id": 320,
+    "name": "Puskás Akadémia",
+    "league_id": 17
+  },
+  {
+    "id": 321,
+    "name": "Zalaegerszeg",
+    "league_id": 17
+  },
+  {
+    "id": 322,
+    "name": "Dinamo Zagreb",
+    "league_id": 18
+  },
+  {
+    "id": 323,
+    "name": "Hajduk Split",
+    "league_id": 18
+  },
+  {
+    "id": 324,
+    "name": "Gorica",
+    "league_id": 18
+  },
+  {
+    "id": 325,
+    "name": "Istra 1961",
+    "league_id": 18
+  },
+  {
+    "id": 326,
+    "name": "Lokomotiva",
+    "league_id": 18
+  },
+  {
+    "id": 327,
+    "name": "Osijek",
+    "league_id": 18
+  },
+  {
+    "id": 328,
+    "name": "Rijeka",
+    "league_id": 18
+  },
+  {
+    "id": 329,
+    "name": "Slaven Belupo",
+    "league_id": 18
+  },
+  {
+    "id": 330,
+    "name": "Vukovar",
+    "league_id": 18
+  },
+  {
+    "id": 331,
+    "name": "Varaždin",
+    "league_id": 18
+  },
+  {
+    "id": 332,
+    "name": "FC Basel",
+    "league_id": 19
+  },
+  {
+    "id": 333,
+    "name": "Grasshopper Club Zürich",
+    "league_id": 19
+  },
+  {
+    "id": 334,
+    "name": "Lausanne-Sport",
+    "league_id": 19
+  },
+  {
+    "id": 335,
+    "name": "Lugano",
+    "league_id": 19
+  },
+  {
+    "id": 336,
+    "name": "Luzern",
+    "league_id": 19
+  },
+  {
+    "id": 337,
+    "name": "Servette",
+    "league_id": 19
+  },
+  {
+    "id": 338,
+    "name": "Sion",
+    "league_id": 19
+  },
+  {
+    "id": 339,
+    "name": "St. Gallen",
+    "league_id": 19
+  },
+  {
+    "id": 340,
+    "name": "Thun",
+    "league_id": 19
+  },
+  {
+    "id": 341,
+    "name": "Young Boys",
+    "league_id": 19
+  },
+  {
+    "id": 342,
+    "name": "Winterthur",
+    "league_id": 19
+  },
+  {
+    "id": 343,
+    "name": "Zürich",
+    "league_id": 19
+  },
+  {
+    "id": 344,
+    "name": "Aldosivi",
+    "league_id": 20
+  },
+  {
+    "id": 345,
+    "name": "San Martín (SJ)",
+    "league_id": 20
+  },
+  {
+    "id": 346,
+    "name": "Platense",
+    "league_id": 20
+  },
+  {
+    "id": 347,
+    "name": "Huracán",
+    "league_id": 20
+  },
+  {
+    "id": 348,
+    "name": "Boca Juniors",
+    "league_id": 20
+  },
+  {
+    "id": 349,
+    "name": "River Plate",
+    "league_id": 20
+  },
+  {
+    "id": 350,
+    "name": "Racing Club",
+    "league_id": 20
+  },
+  {
+    "id": 351,
+    "name": "Independiente",
+    "league_id": 20
+  },
+  {
+    "id": 352,
+    "name": "San Lorenzo",
+    "league_id": 20
+  },
+  {
+    "id": 353,
+    "name": "Estudiantes",
+    "league_id": 20
+  },
+  {
+    "id": 354,
+    "name": "Vélez Sarsfield",
+    "league_id": 20
+  },
+  {
+    "id": 355,
+    "name": "Lanús",
+    "league_id": 20
+  },
+  {
+    "id": 356,
+    "name": "Banfield",
+    "league_id": 20
+  },
+  {
+    "id": 357,
+    "name": "Rosario Central",
+    "league_id": 20
+  },
+  {
+    "id": 358,
+    "name": "Newell's Old Boys",
+    "league_id": 20
+  },
+  {
+    "id": 359,
+    "name": "Atlético Tucumán",
+    "league_id": 20
+  },
+  {
+    "id": 360,
+    "name": "Godoy Cruz",
+    "league_id": 20
+  },
+  {
+    "id": 361,
+    "name": "Colón",
+    "league_id": 20
+  },
+  {
+    "id": 362,
+    "name": "Defensa y Justicia",
+    "league_id": 20
+  },
+  {
+    "id": 363,
+    "name": "Tigre",
+    "league_id": 20
+  },
+  {
+    "id": 364,
+    "name": "Unión",
+    "league_id": 20
+  },
+  {
+    "id": 365,
+    "name": "Central Córdoba",
+    "league_id": 20
+  },
+  {
+    "id": 366,
+    "name": "Gimnasia La Plata",
+    "league_id": 20
+  },
+  {
+    "id": 367,
+    "name": "Barracas Central",
+    "league_id": 20
+  },
+  {
+    "id": 368,
+    "name": "Belgrano",
+    "league_id": 20
+  },
+  {
+    "id": 369,
+    "name": "Instituto",
+    "league_id": 20
+  },
+  {
+    "id": 370,
+    "name": "Arsenal de Sarandí",
+    "league_id": 20
+  },
+  {
+    "id": 371,
+    "name": "Quilmes",
+    "league_id": 20
+  },
+  {
+    "id": 372,
+    "name": "Patronato",
+    "league_id": 20
+  },
+  {
+    "id": 373,
+    "name": "Temperley",
+    "league_id": 20
+  },
+  {
+    "id": 374,
+    "name": "Flamengo",
+    "league_id": 21
+  },
+  {
+    "id": 375,
+    "name": "Palmeiras",
+    "league_id": 21
+  },
+  {
+    "id": 376,
+    "name": "Corinthians",
+    "league_id": 21
+  },
+  {
+    "id": 377,
+    "name": "Internacional",
+    "league_id": 21
+  },
+  {
+    "id": 378,
+    "name": "Cruzeiro",
+    "league_id": 21
+  },
+  {
+    "id": 379,
+    "name": "Atlético Mineiro",
+    "league_id": 21
+  },
+  {
+    "id": 380,
+    "name": "São Paulo",
+    "league_id": 21
+  },
+  {
+    "id": 381,
+    "name": "Grêmio",
+    "league_id": 21
+  },
+  {
+    "id": 382,
+    "name": "Fluminense",
+    "league_id": 21
+  },
+  {
+    "id": 383,
+    "name": "Botafogo",
+    "league_id": 21
+  },
+  {
+    "id": 384,
+    "name": "Santos",
+    "league_id": 21
+  },
+  {
+    "id": 385,
+    "name": "Bahia",
+    "league_id": 21
+  },
+  {
+    "id": 386,
+    "name": "Fortaleza",
+    "league_id": 21
+  },
+  {
+    "id": 387,
+    "name": "Cuiabá",
+    "league_id": 21
+  },
+  {
+    "id": 388,
+    "name": "Athletico Paranaense",
+    "league_id": 21
+  },
+  {
+    "id": 389,
+    "name": "Vasco da Gama",
+    "league_id": 21
+  },
+  {
+    "id": 390,
+    "name": "Juventude",
+    "league_id": 21
+  },
+  {
+    "id": 391,
+    "name": "Mirassol",
+    "league_id": 21
+  },
+  {
+    "id": 392,
+    "name": "Sport Recife",
+    "league_id": 21
+  },
+  {
+    "id": 393,
+    "name": "Ceará",
+    "league_id": 21
+  },
+  {
+    "id": 394,
+    "name": "Arka Gdynia",
+    "league_id": 22
+  },
+  {
+    "id": 395,
+    "name": "Bruk‑Bet Termalica Nieciecza",
+    "league_id": 22
+  },
+  {
+    "id": 396,
+    "name": "Cracovia (Kraków)",
+    "league_id": 22
+  },
+  {
+    "id": 397,
+    "name": "GKS Katowice",
+    "league_id": 22
+  },
+  {
+    "id": 398,
+    "name": "Górnik Zabrze",
+    "league_id": 22
+  },
+  {
+    "id": 399,
+    "name": "Jagiellonia Białystok",
+    "league_id": 22
+  },
+  {
+    "id": 400,
+    "name": "Korona Kielce",
+    "league_id": 22
+  },
+  {
+    "id": 401,
+    "name": "Lech Poznań",
+    "league_id": 22
+  },
+  {
+    "id": 402,
+    "name": "Lechia Gdańsk",
+    "league_id": 22
+  },
+  {
+    "id": 403,
+    "name": "Legia Warsaw",
+    "league_id": 22
+  },
+  {
+    "id": 404,
+    "name": "Motor Lublin",
+    "league_id": 22
+  },
+  {
+    "id": 405,
+    "name": "Piast Gliwice",
+    "league_id": 22
+  },
+  {
+    "id": 406,
+    "name": "Pogoń Szczecin",
+    "league_id": 22
+  },
+  {
+    "id": 407,
+    "name": "Radomiak Radom",
+    "league_id": 22
+  },
+  {
+    "id": 408,
+    "name": "Raków Częstochowa",
+    "league_id": 22
+  },
+  {
+    "id": 409,
+    "name": "Widzew Łódź",
+    "league_id": 22
+  },
+  {
+    "id": 410,
+    "name": "Wisła Płock",
+    "league_id": 22
+  },
+  {
+    "id": 411,
+    "name": "Zagłębie Lubin",
+    "league_id": 22
+  },
+  {
+    "id": 412,
+    "name": "DAC Dunajská Streda",
+    "league_id": 23
+  },
+  {
+    "id": 413,
+    "name": "Tatran Prešov",
+    "league_id": 23
+  },
+  {
+    "id": 414,
+    "name": "FC Košice",
+    "league_id": 23
+  },
+  {
+    "id": 415,
+    "name": "Železiarne Podbrezová",
+    "league_id": 23
+  },
+  {
+    "id": 416,
+    "name": "MFK Ružomberok",
+    "league_id": 23
+  },
+  {
+    "id": 417,
+    "name": "MFK Skalica",
+    "league_id": 23
+  },
+  {
+    "id": 418,
+    "name": "ŠK Slovan Bratislava",
+    "league_id": 23
+  },
+  {
+    "id": 419,
+    "name": "Spartak Trnava",
+    "league_id": 23
+  },
+  {
+    "id": 420,
+    "name": "AS Trenčín",
+    "league_id": 23
+  },
+  {
+    "id": 421,
+    "name": "Zemplín Michalovce",
+    "league_id": 23
+  },
+  {
+    "id": 422,
+    "name": "KFC Komárno",
+    "league_id": 23
+  },
+  {
+    "id": 423,
+    "name": "MŠK Žilina",
+    "league_id": 23
+  },
+  {
+    "id": 424,
+    "name": "Dynamo Kyiv",
+    "league_id": 24
+  },
+  {
+    "id": 425,
+    "name": "Shakhtar Donetsk",
+    "league_id": 24
+  },
+  {
+    "id": 426,
+    "name": "LNZ Cherkasy",
+    "league_id": 24
+  },
+  {
+    "id": 427,
+    "name": "Kolos Kovalivka",
+    "league_id": 24
+  },
+  {
+    "id": 428,
+    "name": "Obolon Kyiv",
+    "league_id": 24
+  },
+  {
+    "id": 429,
+    "name": "FC Kudrivka",
+    "league_id": 24
+  },
+  {
+    "id": 430,
+    "name": "Kryvbas Kryvyi Rih",
+    "league_id": 24
+  },
+  {
+    "id": 431,
+    "name": "Metalist 1925 Kharkiv",
+    "league_id": 24
+  },
+  {
+    "id": 432,
+    "name": "Zorya Luhansk",
+    "league_id": 24
+  },
+  {
+    "id": 433,
+    "name": "Rukh Lviv",
+    "league_id": 24
+  },
+  {
+    "id": 434,
+    "name": "Polissya Zhytomyr",
+    "league_id": 24
+  },
+  {
+    "id": 435,
+    "name": "SC Poltava",
+    "league_id": 24
+  },
+  {
+    "id": 436,
+    "name": "Karpaty Lviv",
+    "league_id": 24
+  },
+  {
+    "id": 437,
+    "name": "Veres Rivne",
+    "league_id": 24
+  },
+  {
+    "id": 438,
+    "name": "Epitsentr Kamianets‑Podilskyi",
+    "league_id": 24
+  },
+  {
+    "id": 439,
+    "name": "Oleksandriya",
+    "league_id": 24
+  },
+  {
+    "id": 440,
+    "name": "Akron Tolyatti",
+    "league_id": 25
+  },
+  {
+    "id": 441,
+    "name": "Akhmat Grozny",
+    "league_id": 25
+  },
+  {
+    "id": 442,
+    "name": "Baltika Kaliningrad",
+    "league_id": 25
+  },
+  {
+    "id": 443,
+    "name": "CSKA Moscow",
+    "league_id": 25
+  },
+  {
+    "id": 444,
+    "name": "Dynamo Makhachkala",
+    "league_id": 25
+  },
+  {
+    "id": 445,
+    "name": "Dynamo Moscow",
+    "league_id": 25
+  },
+  {
+    "id": 446,
+    "name": "Krasnodar",
+    "league_id": 25
+  },
+  {
+    "id": 447,
+    "name": "Krylia Sovetov Samara",
+    "league_id": 25
+  },
+  {
+    "id": 448,
+    "name": "Lokomotiv Moscow",
+    "league_id": 25
+  },
+  {
+    "id": 449,
+    "name": "FC Nizhny Novgorod",
+    "league_id": 25
+  },
+  {
+    "id": 450,
+    "name": "Rostov",
+    "league_id": 25
+  },
+  {
+    "id": 451,
+    "name": "Rubin Kazan",
+    "league_id": 25
+  },
+  {
+    "id": 452,
+    "name": "Sochi",
+    "league_id": 25
+  },
+  {
+    "id": 453,
+    "name": "Spartak Moscow",
+    "league_id": 25
+  },
+  {
+    "id": 454,
+    "name": "Torpedo Moscow",
+    "league_id": 25
+  },
+  {
+    "id": 455,
+    "name": "Zenit Saint Petersburg",
+    "league_id": 25
+  },
+  {
+    "id": 456,
+    "name": "Ufa",
+    "league_id": 26
+  },
+  {
+    "id": 457,
+    "name": "Ituano",
+    "league_id": 26
+  },
+  {
+    "id": 458,
+    "name": "AGF (Aarhus GF)",
+    "league_id": 27
+  },
+  {
+    "id": 459,
+    "name": "Brøndby IF",
+    "league_id": 27
+  },
+  {
+    "id": 460,
+    "name": "FC Copenhagen (København)",
+    "league_id": 27
+  },
+  {
+    "id": 461,
+    "name": "FC Fredericia",
+    "league_id": 27
+  },
+  {
+    "id": 462,
+    "name": "FC Midtjylland",
+    "league_id": 27
+  },
+  {
+    "id": 463,
+    "name": "FC Nordsjælland",
+    "league_id": 27
+  },
+  {
+    "id": 464,
+    "name": "OB (Odense Boldklub)",
+    "league_id": 27
+  },
+  {
+    "id": 465,
+    "name": "Randers FC",
+    "league_id": 27
+  },
+  {
+    "id": 466,
+    "name": "Silkeborg IF",
+    "league_id": 27
+  },
+  {
+    "id": 467,
+    "name": "Sønderjyske",
+    "league_id": 27
+  },
+  {
+    "id": 468,
+    "name": "Vejle BK",
+    "league_id": 27
+  },
+  {
+    "id": 469,
+    "name": "Viborg FF",
+    "league_id": 27
+  },
+  {
+    "id": 470,
+    "name": "Aberdeen",
+    "league_id": 28
+  },
+  {
+    "id": 471,
+    "name": "Celtic",
+    "league_id": 28
+  },
+  {
+    "id": 472,
+    "name": "Dundee",
+    "league_id": 28
+  },
+  {
+    "id": 473,
+    "name": "Dundee United",
+    "league_id": 28
+  },
+  {
+    "id": 474,
+    "name": "Falkirk",
+    "league_id": 28
+  },
+  {
+    "id": 475,
+    "name": "Heart of Midlothian (Hearts)",
+    "league_id": 28
+  },
+  {
+    "id": 476,
+    "name": "Hibernian (Hibs)",
+    "league_id": 28
+  },
+  {
+    "id": 477,
+    "name": "Kilmarnock",
+    "league_id": 28
+  },
+  {
+    "id": 478,
+    "name": "Livingston",
+    "league_id": 28
+  },
+  {
+    "id": 479,
+    "name": "Motherwell",
+    "league_id": 28
+  },
+  {
+    "id": 480,
+    "name": "Rangers",
+    "league_id": 28
+  },
+  {
+    "id": 481,
+    "name": "St Mirren",
+    "league_id": 28
+  },
+  {
+    "id": 482,
+    "name": "Alanyaspor",
+    "league_id": 29
+  },
+  {
+    "id": 483,
+    "name": "Antalyaspor",
+    "league_id": 29
+  },
+  {
+    "id": 484,
+    "name": "Başakşehir",
+    "league_id": 29
+  },
+  {
+    "id": 485,
+    "name": "Beşiktaş",
+    "league_id": 29
+  },
+  {
+    "id": 486,
+    "name": "Eyüpspor",
+    "league_id": 29
+  },
+  {
+    "id": 487,
+    "name": "Fatih Karagümrük",
+    "league_id": 29
+  },
+  {
+    "id": 488,
+    "name": "Fenerbahçe",
+    "league_id": 29
+  },
+  {
+    "id": 489,
+    "name": "Galatasaray",
+    "league_id": 29
+  },
+  {
+    "id": 490,
+    "name": "Gaziantep FK",
+    "league_id": 29
+  },
+  {
+    "id": 491,
+    "name": "Gençlerbirliği",
+    "league_id": 29
+  },
+  {
+    "id": 492,
+    "name": "Göztepe",
+    "league_id": 29
+  },
+  {
+    "id": 493,
+    "name": "Kasımpaşa",
+    "league_id": 29
+  },
+  {
+    "id": 494,
+    "name": "Kayserispor",
+    "league_id": 29
+  },
+  {
+    "id": 495,
+    "name": "Konyaspor",
+    "league_id": 29
+  },
+  {
+    "id": 496,
+    "name": "Kocaelispor",
+    "league_id": 29
+  },
+  {
+    "id": 497,
+    "name": "Samsunspor",
+    "league_id": 29
+  },
+  {
+    "id": 498,
+    "name": "Çaykur Rizespor",
+    "league_id": 29
+  },
+  {
+    "id": 499,
+    "name": "Trabzonspor",
+    "league_id": 29
+  },
+  {
+    "id": 500,
+    "name": "Bursaspor",
+    "league_id": 26
+  },
+  {
+    "id": 501,
+    "name": "Crvena zvezda",
+    "league_id": 30
+  },
+  {
+    "id": 502,
+    "name": "Partizan Belgrade",
+    "league_id": 30
+  },
+  {
+    "id": 503,
+    "name": "Vojvodina Novi Sad",
+    "league_id": 30
+  },
+  {
+    "id": 504,
+    "name": "Cukaricki",
+    "league_id": 30
+  },
+  {
+    "id": 505,
+    "name": "IMT Belgrad",
+    "league_id": 30
+  },
+  {
+    "id": 506,
+    "name": "OFK Belgrad",
+    "league_id": 30
+  },
+  {
+    "id": 507,
+    "name": "TSC Backa Topola",
+    "league_id": 30
+  },
+  {
+    "id": 508,
+    "name": "Zeleznicar Pancevo",
+    "league_id": 30
+  },
+  {
+    "id": 509,
+    "name": "Radnicki Nis",
+    "league_id": 30
+  },
+  {
+    "id": 510,
+    "name": "Radnicki 1923",
+    "league_id": 30
+  },
+  {
+    "id": 511,
+    "name": "Novi Pazar",
+    "league_id": 30
+  },
+  {
+    "id": 512,
+    "name": "Napredak Krusevac",
+    "league_id": 30
+  },
+  {
+    "id": 513,
+    "name": "Mladost Lucani",
+    "league_id": 30
+  },
+  {
+    "id": 514,
+    "name": "Spartak Subotica",
+    "league_id": 30
+  },
+  {
+    "id": 515,
+    "name": "Radnik Surdulica",
+    "league_id": 30
+  },
+  {
+    "id": 516,
+    "name": "Javor-Matis Ivanjica",
+    "league_id": 30
+  },
+  {
+    "id": 517,
+    "name": "Atlanta United",
+    "league_id": 31
+  },
+  {
+    "id": 518,
+    "name": "Austin FC",
+    "league_id": 31
+  },
+  {
+    "id": 519,
+    "name": "Charlotte FC",
+    "league_id": 31
+  },
+  {
+    "id": 520,
+    "name": "Chicago Fire FC",
+    "league_id": 31
+  },
+  {
+    "id": 521,
+    "name": "FC Cincinnati",
+    "league_id": 31
+  },
+  {
+    "id": 522,
+    "name": "CF Montréal",
+    "league_id": 31
+  },
+  {
+    "id": 523,
+    "name": "Colorado Rapids",
+    "league_id": 31
+  },
+  {
+    "id": 524,
+    "name": "Columbus Crew",
+    "league_id": 31
+  },
+  {
+    "id": 525,
+    "name": "D.C. United",
+    "league_id": 31
+  },
+  {
+    "id": 526,
+    "name": "FC Dallas",
+    "league_id": 31
+  },
+  {
+    "id": 527,
+    "name": "Houston Dynamo FC",
+    "league_id": 31
+  },
+  {
+    "id": 528,
+    "name": "Inter Miami CF",
+    "league_id": 31
+  },
+  {
+    "id": 529,
+    "name": "LA Galaxy",
+    "league_id": 31
+  },
+  {
+    "id": 530,
+    "name": "Los Angeles FC",
+    "league_id": 31
+  },
+  {
+    "id": 531,
+    "name": "Minnesota United FC",
+    "league_id": 31
+  },
+  {
+    "id": 532,
+    "name": "Montreal",
+    "league_id": 31
+  },
+  {
+    "id": 533,
+    "name": "Nashville SC",
+    "league_id": 31
+  },
+  {
+    "id": 534,
+    "name": "New England Revolution",
+    "league_id": 31
+  },
+  {
+    "id": 535,
+    "name": "New York City FC",
+    "league_id": 31
+  },
+  {
+    "id": 536,
+    "name": "New York Red Bulls",
+    "league_id": 31
+  },
+  {
+    "id": 537,
+    "name": "Orlando City SC",
+    "league_id": 31
+  },
+  {
+    "id": 538,
+    "name": "Philadelphia Union",
+    "league_id": 31
+  },
+  {
+    "id": 539,
+    "name": "Portland Timbers",
+    "league_id": 31
+  },
+  {
+    "id": 540,
+    "name": "Real Salt Lake",
+    "league_id": 31
+  },
+  {
+    "id": 541,
+    "name": "San Diego FC",
+    "league_id": 31
+  },
+  {
+    "id": 542,
+    "name": "San Jose Earthquakes",
+    "league_id": 31
+  },
+  {
+    "id": 543,
+    "name": "Seattle Sounders FC",
+    "league_id": 31
+  },
+  {
+    "id": 544,
+    "name": "St. Louis City SC",
+    "league_id": 31
+  },
+  {
+    "id": 545,
+    "name": "Toronto FC",
+    "league_id": 31
+  },
+  {
+    "id": 546,
+    "name": "Vancouver Whitecaps FC",
+    "league_id": 31
+  },
+  {
+    "id": 547,
+    "name": "Tombense",
+    "league_id": 26
+  },
+  {
+    "id": 548,
+    "name": "AIK",
+    "league_id": 32
+  },
+  {
+    "id": 549,
+    "name": "BK Häcken",
+    "league_id": 32
+  },
+  {
+    "id": 550,
+    "name": "Degerfors IF",
+    "league_id": 32
+  },
+  {
+    "id": 551,
+    "name": "Djurgårdens IF",
+    "league_id": 32
+  },
+  {
+    "id": 552,
+    "name": "GAIS",
+    "league_id": 32
+  },
+  {
+    "id": 553,
+    "name": "Halmstads BK",
+    "league_id": 32
+  },
+  {
+    "id": 554,
+    "name": "Hammarby IF",
+    "league_id": 32
+  },
+  {
+    "id": 555,
+    "name": "IF Brommapojkarna",
+    "league_id": 32
+  },
+  {
+    "id": 556,
+    "name": "IF Elfsborg",
+    "league_id": 32
+  },
+  {
+    "id": 557,
+    "name": "IFK Göteborg",
+    "league_id": 32
+  },
+  {
+    "id": 558,
+    "name": "IFK Norrköping",
+    "league_id": 32
+  },
+  {
+    "id": 559,
+    "name": "IFK Värnamo",
+    "league_id": 32
+  },
+  {
+    "id": 560,
+    "name": "IK Sirius",
+    "league_id": 32
+  },
+  {
+    "id": 561,
+    "name": "Malmö FF",
+    "league_id": 32
+  },
+  {
+    "id": 562,
+    "name": "Mjällby AIF",
+    "league_id": 32
+  },
+  {
+    "id": 563,
+    "name": "Östers IF",
+    "league_id": 32
+  },
+  {
+    "id": 564,
+    "name": "Forest Green Rovers",
+    "league_id": 26
+  },
+  {
+    "id": 565,
+    "name": "Al-Ahli",
+    "league_id": 33
+  },
+  {
+    "id": 566,
+    "name": "Al-Ettifaq",
+    "league_id": 33
+  },
+  {
+    "id": 567,
+    "name": "Al-Fateh",
+    "league_id": 33
+  },
+  {
+    "id": 568,
+    "name": "Al-Fayha",
+    "league_id": 33
+  },
+  {
+    "id": 569,
+    "name": "Al-Hazem",
+    "league_id": 33
+  },
+  {
+    "id": 570,
+    "name": "Al-Hilal",
+    "league_id": 33
+  },
+  {
+    "id": 571,
+    "name": "Al-Ittihad",
+    "league_id": 33
+  },
+  {
+    "id": 572,
+    "name": "Al-Khaleej",
+    "league_id": 33
+  },
+  {
+    "id": 573,
+    "name": "Al-Kholood",
+    "league_id": 33
+  },
+  {
+    "id": 574,
+    "name": "Al-Najma",
+    "league_id": 33
+  },
+  {
+    "id": 575,
+    "name": "Al-Nassr",
+    "league_id": 33
+  },
+  {
+    "id": 576,
+    "name": "Al-Okhdood",
+    "league_id": 33
+  },
+  {
+    "id": 577,
+    "name": "Al-Qadsiah",
+    "league_id": 33
+  },
+  {
+    "id": 578,
+    "name": "Al-Riyadh",
+    "league_id": 33
+  },
+  {
+    "id": 579,
+    "name": "Al-Shabab",
+    "league_id": 33
+  },
+  {
+    "id": 580,
+    "name": "Al-Taawoun",
+    "league_id": 33
+  },
+  {
+    "id": 581,
+    "name": "Damac",
+    "league_id": 33
+  },
+  {
+    "id": 582,
+    "name": "Neom",
+    "league_id": 33
+  },
+  {
+    "id": 583,
+    "name": "Sivasspor",
+    "league_id": 26
+  },
+  {
+    "id": 584,
+    "name": "Ludogorets",
+    "league_id": 26
+  },
+  {
+    "id": 585,
+    "name": "Lewes",
+    "league_id": 26
+  },
+  {
+    "id": 586,
+    "name": "Albirex Niigata",
+    "league_id": 34
+  },
+  {
+    "id": 587,
+    "name": "Avispa Fukuoka",
+    "league_id": 34
+  },
+  {
+    "id": 588,
+    "name": "Cerezo Osaka",
+    "league_id": 34
+  },
+  {
+    "id": 589,
+    "name": "Fagiano Okayama",
+    "league_id": 34
+  },
+  {
+    "id": 590,
+    "name": "FC Tokyo",
+    "league_id": 34
+  },
+  {
+    "id": 591,
+    "name": "Gamba Osaka",
+    "league_id": 34
+  },
+  {
+    "id": 592,
+    "name": "Kashima Antlers",
+    "league_id": 34
+  },
+  {
+    "id": 593,
+    "name": "Kashiwa Reysol",
+    "league_id": 34
+  },
+  {
+    "id": 594,
+    "name": "Kawasaki Frontale",
+    "league_id": 34
+  },
+  {
+    "id": 595,
+    "name": "Kyoto Sanga FC",
+    "league_id": 34
+  },
+  {
+    "id": 596,
+    "name": "Machida Zelvia",
+    "league_id": 34
+  },
+  {
+    "id": 597,
+    "name": "Nagoya Grampus",
+    "league_id": 34
+  },
+  {
+    "id": 598,
+    "name": "Sanfrecce Hiroshima",
+    "league_id": 34
+  },
+  {
+    "id": 599,
+    "name": "Shimizu S-Pulse",
+    "league_id": 34
+  },
+  {
+    "id": 600,
+    "name": "Shonan Bellmare",
+    "league_id": 34
+  },
+  {
+    "id": 601,
+    "name": "Tokyo Verdy",
+    "league_id": 34
+  },
+  {
+    "id": 602,
+    "name": "Urawa Red Diamonds",
+    "league_id": 34
+  },
+  {
+    "id": 603,
+    "name": "Vissel Kobe",
+    "league_id": 34
+  },
+  {
+    "id": 604,
+    "name": "Yokohama FC",
+    "league_id": 34
+  },
+  {
+    "id": 605,
+    "name": "Yokohama F. Marinos",
+    "league_id": 34
+  },
+  {
+    "id": 606,
+    "name": "Libertad",
+    "league_id": 26
+  },
+  {
+    "id": 607,
+    "name": "AEK Athens",
+    "league_id": 35
+  },
+  {
+    "id": 608,
+    "name": "A.E. Kifisia",
+    "league_id": 35
+  },
+  {
+    "id": 609,
+    "name": "AEL",
+    "league_id": 35
+  },
+  {
+    "id": 610,
+    "name": "Aris",
+    "league_id": 35
+  },
+  {
+    "id": 611,
+    "name": "Asteras Tripolis",
+    "league_id": 35
+  },
+  {
+    "id": 612,
+    "name": "Atromitos",
+    "league_id": 35
+  },
+  {
+    "id": 613,
+    "name": "Levadiakos",
+    "league_id": 35
+  },
+  {
+    "id": 614,
+    "name": "OFI",
+    "league_id": 35
+  },
+  {
+    "id": 615,
+    "name": "Olympiacos",
+    "league_id": 35
+  },
+  {
+    "id": 616,
+    "name": "Panathinaikos",
+    "league_id": 35
+  },
+  {
+    "id": 617,
+    "name": "Panetolikos",
+    "league_id": 35
+  },
+  {
+    "id": 618,
+    "name": "Panserraikos",
+    "league_id": 35
+  },
+  {
+    "id": 619,
+    "name": "PAOK",
+    "league_id": 35
+  },
+  {
+    "id": 620,
+    "name": "Volos",
+    "league_id": 35
+  },
+  {
+    "id": 621,
+    "name": "Esbjerg",
+    "league_id": 26
+  },
+  {
+    "id": 622,
+    "name": "Bohemians 1905",
+    "league_id": 36
+  },
+  {
+    "id": 623,
+    "name": "FK Dukla Prague",
+    "league_id": 36
+  },
+  {
+    "id": 624,
+    "name": "FC Hradec Králové",
+    "league_id": 36
+  },
+  {
+    "id": 625,
+    "name": "FK Jablonec",
+    "league_id": 36
+  },
+  {
+    "id": 626,
+    "name": "MFK Karviná",
+    "league_id": 36
+  },
+  {
+    "id": 627,
+    "name": "FC Slovan Liberec",
+    "league_id": 36
+  },
+  {
+    "id": 628,
+    "name": "FK Mladá Boleslav",
+    "league_id": 36
+  },
+  {
+    "id": 629,
+    "name": "SK Sigma Olomouc",
+    "league_id": 36
+  },
+  {
+    "id": 630,
+    "name": "FC Baník Ostrava",
+    "league_id": 36
+  },
+  {
+    "id": 631,
+    "name": "FK Pardubice",
+    "league_id": 36
+  },
+  {
+    "id": 632,
+    "name": "FC Viktoria Plzeň",
+    "league_id": 36
+  },
+  {
+    "id": 633,
+    "name": "SK Slavia Prague",
+    "league_id": 36
+  },
+  {
+    "id": 634,
+    "name": "FC Slovácko",
+    "league_id": 36
+  },
+  {
+    "id": 635,
+    "name": "AC Sparta Prague",
+    "league_id": 36
+  },
+  {
+    "id": 636,
+    "name": "FK Teplice",
+    "league_id": 36
+  },
+  {
+    "id": 637,
+    "name": "FC Zlín",
+    "league_id": 36
+  },
+  {
+    "id": 638,
+    "name": "Hartlepool United",
+    "league_id": 26
+  },
+  {
+    "id": 639,
+    "name": "Orlando Pirates",
+    "league_id": 26
+  },
+  {
+    "id": 640,
+    "name": "Salernitana",
+    "league_id": 26
+  },
+  {
+    "id": 641,
+    "name": "Willem II",
+    "league_id": 26
+  },
+  {
+    "id": 642,
+    "name": "Independiente del Valle",
+    "league_id": 26
+  },
+  {
+    "id": 643,
+    "name": "Chateauroux",
+    "league_id": 26
+  },
+  {
+    "id": 644,
+    "name": "Águilas Doradas",
+    "league_id": 26
+  },
+  {
+    "id": 645,
+    "name": "Atlético Nacional",
+    "league_id": 26
+  },
+  {
+    "id": 646,
+    "name": "Sochaux",
+    "league_id": 26
+  },
+  {
+    "id": 647,
+    "name": "Atlético Huila",
+    "league_id": 26
+  },
+  {
+    "id": 648,
+    "name": "Sagan Tosu",
+    "league_id": 26
+  },
+  {
+    "id": 649,
+    "name": "Airdrieonians",
+    "league_id": 26
+  },
+  {
+    "id": 650,
+    "name": "Bohemians",
+    "league_id": 37
+  },
+  {
+    "id": 651,
+    "name": "Cork City",
+    "league_id": 37
+  },
+  {
+    "id": 652,
+    "name": "Derry City",
+    "league_id": 37
+  },
+  {
+    "id": 653,
+    "name": "Drogheda United",
+    "league_id": 37
+  },
+  {
+    "id": 654,
+    "name": "Galway United",
+    "league_id": 37
+  },
+  {
+    "id": 655,
+    "name": "Shamrock Rovers",
+    "league_id": 37
+  },
+  {
+    "id": 656,
+    "name": "Shelbourne",
+    "league_id": 37
+  },
+  {
+    "id": 657,
+    "name": "Sligo Rovers",
+    "league_id": 37
+  },
+  {
+    "id": 658,
+    "name": "St Patrick’s Athletic",
+    "league_id": 37
+  },
+  {
+    "id": 659,
+    "name": "Waterford",
+    "league_id": 37
+  },
+  {
+    "id": 660,
+    "name": "Carlisle United",
+    "league_id": 26
+  },
+  {
+    "id": 661,
+    "name": "Alemannia Aachen",
+    "league_id": 38
+  },
+  {
+    "id": 662,
+    "name": "Erzgebirge Aue",
+    "league_id": 38
+  },
+  {
+    "id": 663,
+    "name": "Energie Cottbus",
+    "league_id": 38
+  },
+  {
+    "id": 664,
+    "name": "MSV Duisburg",
+    "league_id": 38
+  },
+  {
+    "id": 665,
+    "name": "Rot-Weiss Essen",
+    "league_id": 38
+  },
+  {
+    "id": 666,
+    "name": "TSV Havelse",
+    "league_id": 38
+  },
+  {
+    "id": 667,
+    "name": "TSG Hoffenheim II",
+    "league_id": 38
+  },
+  {
+    "id": 668,
+    "name": "FC Ingolstadt 04",
+    "league_id": 38
+  },
+  {
+    "id": 669,
+    "name": "Viktoria Köln",
+    "league_id": 38
+  },
+  {
+    "id": 670,
+    "name": "Waldhof Mannheim",
+    "league_id": 38
+  },
+  {
+    "id": 671,
+    "name": "TSV 1860 München",
+    "league_id": 38
+  },
+  {
+    "id": 672,
+    "name": "VfL Osnabrück",
+    "league_id": 38
+  },
+  {
+    "id": 673,
+    "name": "Jahn Regensburg",
+    "league_id": 38
+  },
+  {
+    "id": 674,
+    "name": "Hansa Rostock",
+    "league_id": 38
+  },
+  {
+    "id": 675,
+    "name": "FC Saarbrücken",
+    "league_id": 38
+  },
+  {
+    "id": 676,
+    "name": "FC Schweinfurt",
+    "league_id": 38
+  },
+  {
+    "id": 677,
+    "name": "VfB Stuttgart II",
+    "league_id": 38
+  },
+  {
+    "id": 678,
+    "name": "SSV Ulm",
+    "league_id": 38
+  },
+  {
+    "id": 679,
+    "name": "SC Verl",
+    "league_id": 38
+  },
+  {
+    "id": 680,
+    "name": "SV Wehen Wiesbaden",
+    "league_id": 38
+  },
+  {
+    "id": 681,
+    "name": "Uniao Tires",
+    "league_id": 26
+  },
+  {
+    "id": 682,
+    "name": "Olimpico Montijo",
+    "league_id": 26
+  },
+  {
+    "id": 683,
+    "name": "Portimonense",
+    "league_id": 26
+  },
+  {
+    "id": 684,
+    "name": "Beveren",
+    "league_id": 26
+  },
+  {
+    "id": 685,
+    "name": "Alcorcon",
+    "league_id": 26
+  },
+  {
+    "id": 686,
+    "name": "Bodø/Glimt",
+    "league_id": 39
+  },
+  {
+    "id": 687,
+    "name": "Brann",
+    "league_id": 39
+  },
+  {
+    "id": 688,
+    "name": "Bryne",
+    "league_id": 39
+  },
+  {
+    "id": 689,
+    "name": "Fredrikstad",
+    "league_id": 39
+  },
+  {
+    "id": 690,
+    "name": "HamKam",
+    "league_id": 39
+  },
+  {
+    "id": 691,
+    "name": "Haugesund",
+    "league_id": 39
+  },
+  {
+    "id": 692,
+    "name": "KFUM Oslo",
+    "league_id": 39
+  },
+  {
+    "id": 693,
+    "name": "Kristiansund",
+    "league_id": 39
+  },
+  {
+    "id": 694,
+    "name": "Molde",
+    "league_id": 39
+  },
+  {
+    "id": 695,
+    "name": "Rosenborg",
+    "league_id": 39
+  },
+  {
+    "id": 696,
+    "name": "Sandefjord",
+    "league_id": 39
+  },
+  {
+    "id": 697,
+    "name": "Sarpsborg 08",
+    "league_id": 39
+  },
+  {
+    "id": 698,
+    "name": "Strømsgodset",
+    "league_id": 39
+  },
+  {
+    "id": 699,
+    "name": "Tromsø",
+    "league_id": 39
+  },
+  {
+    "id": 700,
+    "name": "Viking",
+    "league_id": 39
+  },
+  {
+    "id": 701,
+    "name": "Vålerenga",
+    "league_id": 39
+  },
+  {
+    "id": 702,
+    "name": "Asker",
+    "league_id": 26
+  },
+  {
+    "id": 703,
+    "name": "América",
+    "league_id": 40
+  },
+  {
+    "id": 704,
+    "name": "Atlas",
+    "league_id": 40
+  },
+  {
+    "id": 705,
+    "name": "Atlético San Luis",
+    "league_id": 40
+  },
+  {
+    "id": 706,
+    "name": "Cruz Azul",
+    "league_id": 40
+  },
+  {
+    "id": 707,
+    "name": "Guadalajara",
+    "league_id": 40
+  },
+  {
+    "id": 708,
+    "name": "Juárez",
+    "league_id": 40
+  },
+  {
+    "id": 709,
+    "name": "León",
+    "league_id": 40
+  },
+  {
+    "id": 710,
+    "name": "Mazatlán",
+    "league_id": 40
+  },
+  {
+    "id": 711,
+    "name": "Monterrey",
+    "league_id": 40
+  },
+  {
+    "id": 712,
+    "name": "Necaxa",
+    "league_id": 40
+  },
+  {
+    "id": 713,
+    "name": "Pachuca",
+    "league_id": 40
+  },
+  {
+    "id": 714,
+    "name": "Puebla",
+    "league_id": 40
+  },
+  {
+    "id": 715,
+    "name": "Querétaro",
+    "league_id": 40
+  },
+  {
+    "id": 716,
+    "name": "Santos Laguna",
+    "league_id": 40
+  },
+  {
+    "id": 717,
+    "name": "Tijuana",
+    "league_id": 40
+  },
+  {
+    "id": 718,
+    "name": "Toluca",
+    "league_id": 40
+  },
+  {
+    "id": 719,
+    "name": "UANL (Tigres)",
+    "league_id": 40
+  },
+  {
+    "id": 720,
+    "name": "UNAM (Pumas)",
+    "league_id": 40
+  },
+  {
+    "id": 721,
+    "name": "Desportivo Brasil",
+    "league_id": 26
+  },
+  {
+    "id": 722,
+    "name": "Rudar Velenje",
+    "league_id": 26
+  },
+  {
+    "id": 723,
+    "name": "SSV Jeddeloh",
+    "league_id": 26
+  },
+  {
+    "id": 724,
+    "name": "Dinamo Tbilisi",
+    "league_id": 26
+  },
+  {
+    "id": 725,
+    "name": "Queen’s Park",
+    "league_id": 26
+  },
+  {
+    "id": 726,
+    "name": "Argentinos Juniors",
+    "league_id": 26
+  },
+  {
+    "id": 727,
+    "name": "Al-Mokawloon",
+    "league_id": 26
+  },
+  {
+    "id": 728,
+    "name": "Energetik-BGU Minsk",
+    "league_id": 26
+  },
+  {
+    "id": 729,
+    "name": "Ericeirense",
+    "league_id": 26
+  },
+  {
+    "id": 730,
+    "name": "Wadi Degla",
+    "league_id": 26
+  },
+  {
+    "id": 731,
+    "name": "Ankaragücü",
+    "league_id": 26
+  },
+  {
+    "id": 732,
+    "name": "Cerro Porteno",
+    "league_id": 26
+  },
+  {
+    "id": 733,
+    "name": "Novara",
+    "league_id": 26
+  },
+  {
+    "id": 734,
+    "name": "Fénix",
+    "league_id": 26
+  },
+  {
+    "id": 735,
+    "name": "Bury Town",
+    "league_id": 26
+  },
+  {
+    "id": 736,
+    "name": "FC Wil",
+    "league_id": 26
+  },
+  {
+    "id": 737,
+    "name": "Helsingborgs IF",
+    "league_id": 26
+  },
+  {
+    "id": 738,
+    "name": "Darlington",
+    "league_id": 26
+  },
+  {
+    "id": 739,
+    "name": "Brescia",
+    "league_id": 26
+  },
+  {
+    "id": 740,
+    "name": "Audax",
+    "league_id": 26
+  },
+  {
+    "id": 741,
+    "name": "Suwon Samsung Bluewings",
+    "league_id": 26
+  },
+  {
+    "id": 742,
+    "name": "Lierse",
+    "league_id": 26
+  },
+  {
+    "id": 743,
+    "name": "FSV Frankfurt",
+    "league_id": 26
+  },
+  {
+    "id": 744,
+    "name": "Mouscron",
+    "league_id": 26
+  },
+  {
+    "id": 745,
+    "name": "Hamilton Wanderers",
+    "league_id": 26
+  },
+  {
+    "id": 746,
+    "name": "Waikato",
+    "league_id": 26
+  },
+  {
+    "id": 747,
+    "name": "Coritiba",
+    "league_id": 26
+  },
+  {
+    "id": 748,
+    "name": "Shabab Al Ahli",
+    "league_id": 26
+  },
+  {
+    "id": 749,
+    "name": "Bordeaux",
+    "league_id": 26
+  },
+  {
+    "id": 750,
+    "name": "Fafe",
+    "league_id": 26
+  },
+  {
+    "id": 751,
+    "name": "Sporting Covilha",
+    "league_id": 26
+  },
+  {
+    "id": 752,
+    "name": "Belenenses SAD",
+    "league_id": 26
+  },
+  {
+    "id": 753,
+    "name": "Valenciennes",
+    "league_id": 26
+  },
+  {
+    "id": 754,
+    "name": "Linfield",
+    "league_id": 26
+  },
+  {
+    "id": 755,
+    "name": "Vitesse",
+    "league_id": 26
+  },
+  {
+    "id": 756,
+    "name": "Scunthorpe United",
+    "league_id": 26
+  },
+  {
+    "id": 757,
+    "name": "Yeovil Town",
+    "league_id": 26
+  },
+  {
+    "id": 758,
+    "name": "Maidenhead United",
+    "league_id": 26
+  },
+  {
+    "id": 759,
+    "name": "SPAL",
+    "league_id": 26
+  },
+  {
+    "id": 760,
+    "name": "PAS Giannina",
+    "league_id": 26
+  },
+  {
+    "id": 761,
+    "name": "Türkgücü München",
+    "league_id": 26
+  },
+  {
+    "id": 762,
+    "name": "Austria Klagenfurt",
+    "league_id": 26
+  },
+  {
+    "id": 763,
+    "name": "FC Dordrecht",
+    "league_id": 26
+  },
+  {
+    "id": 764,
+    "name": "ADO Den Haag",
+    "league_id": 26
+  },
+  {
+    "id": 765,
+    "name": "Hereford United",
+    "league_id": 26
+  },
+  {
+    "id": 766,
+    "name": "Marítimo",
+    "league_id": 26
+  },
+  {
+    "id": 767,
+    "name": "Bergen Nord",
+    "league_id": 26
+  },
+  {
+    "id": 768,
+    "name": "Monastir",
+    "league_id": 26
+  },
+  {
+    "id": 769,
+    "name": "Eupen",
+    "league_id": 26
+  },
+  {
+    "id": 770,
+    "name": "Zbrojovka Brno",
+    "league_id": 26
+  },
+  {
+    "id": 771,
+    "name": "Ubuntu Cape Town",
+    "league_id": 26
+  },
+  {
+    "id": 772,
+    "name": "Baroka",
+    "league_id": 26
+  },
+  {
+    "id": 773,
+    "name": "Patriotas",
+    "league_id": 26
+  },
+  {
+    "id": 774,
+    "name": "América de Cali",
+    "league_id": 26
+  },
+  {
+    "id": 775,
+    "name": "Santa Fe",
+    "league_id": 26
+  },
+  {
+    "id": 776,
+    "name": "Valmiera",
+    "league_id": 26
+  },
+  {
+    "id": 777,
+    "name": "Gran Pena",
+    "league_id": 26
+  },
+  {
+    "id": 778,
+    "name": "FK Borac Banja Luka",
+    "league_id": 26
+  },
+  {
+    "id": 779,
+    "name": "ASEC Mimosas",
+    "league_id": 26
+  },
+  {
+    "id": 780,
+    "name": "Hapoel Petah Tikva",
+    "league_id": 26
+  },
+  {
+    "id": 781,
+    "name": "Talleres",
+    "league_id": 26
+  },
+  {
+    "id": 782,
+    "name": "Avaí",
+    "league_id": 26
+  },
+  {
+    "id": 783,
+    "name": "Rochdale",
+    "league_id": 26
+  },
+  {
+    "id": 784,
+    "name": "Start",
+    "league_id": 26
+  },
+  {
+    "id": 785,
+    "name": "Stabæk",
+    "league_id": 26
+  },
+  {
+    "id": 786,
+    "name": "Seongnam FC",
+    "league_id": 26
+  },
+  {
+    "id": 787,
+    "name": "Simoiben",
+    "league_id": 26
+  },
+  {
+    "id": 788,
+    "name": "FC Dnipro",
+    "league_id": 26
+  },
+  {
+    "id": 789,
+    "name": "AS Dakar Sacré-Cœur",
+    "league_id": 26
+  },
+  {
+    "id": 790,
+    "name": "Guidars FC",
+    "league_id": 26
+  },
+  {
+    "id": 791,
+    "name": "Adelaide Blue Eagles",
+    "league_id": 26
+  },
+  {
+    "id": 792,
+    "name": "Merthyr Town",
+    "league_id": 26
+  },
+  {
+    "id": 793,
+    "name": "Beerschot",
+    "league_id": 26
+  },
+  {
+    "id": 794,
+    "name": "Southend United",
+    "league_id": 26
+  },
+  {
+    "id": 795,
+    "name": "Aldershot Town",
+    "league_id": 26
+  },
+  {
+    "id": 796,
+    "name": "Emmen",
+    "league_id": 26
+  },
+  {
+    "id": 797,
+    "name": "New York Cosmos",
+    "league_id": 26
+  },
+  {
+    "id": 798,
+    "name": "VVV-Venlo",
+    "league_id": 26
+  },
+  {
+    "id": 799,
+    "name": "Sandhausen",
+    "league_id": 26
+  },
+  {
+    "id": 800,
+    "name": "Ajaccio",
+    "league_id": 26
+  },
+  {
+    "id": 801,
+    "name": "St Johnstone",
+    "league_id": 26
+  },
+  {
+    "id": 802,
+    "name": "Sabadell",
+    "league_id": 26
+  },
+  {
+    "id": 803,
+    "name": "Maccabi Haifa",
+    "league_id": 26
+  },
+  {
+    "id": 804,
+    "name": "Alfreton Town",
+    "league_id": 26
+  },
+  {
+    "id": 805,
+    "name": "Weymouth",
+    "league_id": 26
+  },
+  {
+    "id": 806,
+    "name": "Welling United",
+    "league_id": 26
+  },
+  {
+    "id": 807,
+    "name": "Braintree Town",
+    "league_id": 26
+  },
+  {
+    "id": 808,
+    "name": "Maine Road",
+    "league_id": 26
+  },
+  {
+    "id": 809,
+    "name": "RWD Molenbeek",
+    "league_id": 26
+  },
+  {
+    "id": 810,
+    "name": "Lyngby",
+    "league_id": 26
+  },
+  {
+    "id": 811,
+    "name": "Brisbane Roar",
+    "league_id": 26
+  },
+  {
+    "id": 812,
+    "name": "SpVgg Unterhaching",
+    "league_id": 26
+  },
+  {
+    "id": 813,
+    "name": "Stalybridge Celtic",
+    "league_id": 26
+  },
+  {
+    "id": 814,
+    "name": "Juventus Next Gen",
+    "league_id": 26
+  },
+  {
+    "id": 815,
+    "name": "FC Rustavi",
+    "league_id": 26
+  },
+  {
+    "id": 816,
+    "name": "Locomotive Tbilisi",
+    "league_id": 26
+  },
+  {
+    "id": 817,
+    "name": "Boston River",
+    "league_id": 26
+  },
+  {
+    "id": 818,
+    "name": "Deportivo Maldonado",
+    "league_id": 26
+  },
+  {
+    "id": 819,
+    "name": "Västerås SK ",
+    "league_id": 26
+  },
+  {
+    "id": 820,
+    "name": "Inverness Caledonian Thistle ",
+    "league_id": 26
+  },
+  {
+    "id": 821,
+    "name": "SC Dnipro-1 ",
+    "league_id": 26
+  },
+  {
+    "id": 822,
+    "name": "Nõmme Kalju ",
+    "league_id": 26
+  },
+  {
+    "id": 823,
+    "name": "Montedio Yamagata",
+    "league_id": 26
+  },
+  {
+    "id": 824,
+    "name": "KV Oostende ",
+    "league_id": 26
+  },
+  {
+    "id": 825,
+    "name": "Universidad de Chile ",
+    "league_id": 26
+  },
+  {
+    "id": 826,
+    "name": "Universidad Católica ",
+    "league_id": 26
+  },
+  {
+    "id": 827,
+    "name": "Matsumoto Yamaga ",
+    "league_id": 26
+  },
+  {
+    "id": 828,
+    "name": "Rentistas ",
+    "league_id": 26
+  },
+  {
+    "id": 829,
+    "name": "Maccabi Netanya",
+    "league_id": 26
+  }
+],
+  "players": 
+  [
   {
     "id": 1,
     "player": "David Raya",
@@ -5741,4303 +10092,7 @@
     "birth_date": 2004
   }
 ],
-"leagues" : [
-  {
-    "id": 1,
-    "name": "Premier League",
-    "country": "England"
-  },
-  {
-    "id": 2,
-    "name": "Bundesliga",
-    "country": "Germany"
-  },
-  {
-    "id": 3,
-    "name": "La Liga",
-    "country": "Spain"
-  },
-  {
-    "id": 4,
-    "name": "Seria A",
-    "country": "Italy"
-  },
-  {
-    "id": 5,
-    "name": "Ligue 1",
-    "country": "France"
-  },
-  {
-    "id": 6,
-    "name": "Championship",
-    "country": "England"
-  },
-  {
-    "id": 7,
-    "name": "League One",
-    "country": "England"
-  },
-  {
-    "id": 8,
-    "name": "League Two",
-    "country": "England"
-  },
-  {
-    "id": 9,
-    "name": "La Liga 2",
-    "country": "Spain"
-  },
-  {
-    "id": 10,
-    "name": "Bundesliga 2.",
-    "country": "Germany"
-  },
-  {
-    "id": 11,
-    "name": "Serie B",
-    "country": "Italy"
-  },
-  {
-    "id": 12,
-    "name": "Ligue 2",
-    "country": "France"
-  },
-  {
-    "id": 13,
-    "name": "Eredivisie",
-    "country": "Netherlands"
-  },
-  {
-    "id": 14,
-    "name": "Liga Portugal",
-    "country": "Portugal"
-  },
-  {
-    "id": 15,
-    "name": "Belgian Pro League",
-    "country": "Belgium"
-  },
-  {
-    "id": 16,
-    "name": "Austrian Bundesliga",
-    "country": "Austria"
-  },
-  {
-    "id": 17,
-    "name": "Fizz Liga",
-    "country": "Hungary"
-  },
-  {
-    "id": 18,
-    "name": "Croatian Prva NHL",
-    "country": "Croatia"
-  },
-  {
-    "id": 19,
-    "name": "Swiss Super League",
-    "country": "Switzerland"
-  },
-  {
-    "id": 20,
-    "name": "Argentine Primera Division",
-    "country": "Argentina"
-  },
-  {
-    "id": 21,
-    "name": "Brazil Serie A",
-    "country": "Brazil"
-  },
-  {
-    "id": 22,
-    "name": "Ekstraklasa",
-    "country": "Poland"
-  },
-  {
-    "id": 23,
-    "name": "Niké Liga",
-    "country": "Slovakia"
-  },
-  {
-    "id": 24,
-    "name": "Ukrainian Premier League",
-    "country": "Ukraine"
-  },
-  {
-    "id": 25,
-    "name": "Russian Premier League",
-    "country": "Russia"
-  },
-  {
-    "id": 26,
-    "name": "Other Clubs",
-    "country": ""
-  },
-  {
-    "id": 27,
-    "name": "3F Superliga",
-    "country": "Denmark"
-  },
-  {
-    "id": 28,
-    "name": "Scottish League",
-    "country": "Scottland"
-  },
-  {
-    "id": 29,
-    "name": "Süper Lig",
-    "country": "Turkey"
-  },
-  {
-    "id": 30,
-    "name": "Serbian League",
-    "country": "Serbia"
-  },
-  {
-    "id": 31,
-    "name": "MLS",
-    "country": "USA"
-  },
-  {
-    "id": 32,
-    "name": "Allsvenskan",
-    "country": "Sweden"
-  },
-  {
-    "id": 33,
-    "name": "Saudi Pro League",
-    "country": "Saudi Arabia"
-  },
-  {
-    "id": 34,
-    "name": "J1 League",
-    "country": "Japan"
-  },
-  {
-    "id": 35,
-    "name": "Super League Greece",
-    "country": "Greece"
-  },
-  {
-    "id": 36,
-    "name": "Czech First League",
-    "country": "Czech Republic"
-  },
-  {
-    "id": 37,
-    "name": "League of Ireland",
-    "country": "Ireland"
-  },
-  {
-    "id": 38,
-    "name": "Bundesliga 3.",
-    "country": "Germany"
-  },
-  {
-    "id": 39,
-    "name": "Eliteserien",
-    "country": "Norway"
-  },
-  {
-    "id": 40,
-    "name": "Liga MX",
-    "country": "Mexico"
-  }
-],
-
-"teams": [
-  {
-    "id": 1,
-    "name": "Arsenal",
-    "league_id": 1
-  },
-  {
-    "id": 2,
-    "name": "Aston Villa",
-    "league_id": 1
-  },
-  {
-    "id": 3,
-    "name": "Bournemouth",
-    "league_id": 1
-  },
-  {
-    "id": 4,
-    "name": "Brentford",
-    "league_id": 1
-  },
-  {
-    "id": 5,
-    "name": "Brighton and Hove Albion",
-    "league_id": 1
-  },
-  {
-    "id": 6,
-    "name": "Burnley",
-    "league_id": 1
-  },
-  {
-    "id": 7,
-    "name": "Chelsea",
-    "league_id": 1
-  },
-  {
-    "id": 8,
-    "name": "Crystal Palace",
-    "league_id": 1
-  },
-  {
-    "id": 9,
-    "name": "Everton",
-    "league_id": 1
-  },
-  {
-    "id": 10,
-    "name": "Fulham",
-    "league_id": 1
-  },
-  {
-    "id": 11,
-    "name": "Leeds",
-    "league_id": 1
-  },
-  {
-    "id": 12,
-    "name": "Liverpool",
-    "league_id": 1
-  },
-  {
-    "id": 13,
-    "name": "Manchester City",
-    "league_id": 1
-  },
-  {
-    "id": 14,
-    "name": "Manchester United",
-    "league_id": 1
-  },
-  {
-    "id": 15,
-    "name": "Newcastle United",
-    "league_id": 1
-  },
-  {
-    "id": 16,
-    "name": "Nottingham Forest",
-    "league_id": 1
-  },
-  {
-    "id": 17,
-    "name": "Sunderland",
-    "league_id": 1
-  },
-  {
-    "id": 18,
-    "name": "Tottenham Hotspur",
-    "league_id": 1
-  },
-  {
-    "id": 19,
-    "name": "West Ham United",
-    "league_id": 1
-  },
-  {
-    "id": 20,
-    "name": "Wolverhampton",
-    "league_id": 1
-  },
-  {
-    "id": 21,
-    "name": "FC Bayern München",
-    "league_id": 2
-  },
-  {
-    "id": 22,
-    "name": "Bayer 04 Leverkusen",
-    "league_id": 2
-  },
-  {
-    "id": 23,
-    "name": "Eintracht Frankfurt",
-    "league_id": 2
-  },
-  {
-    "id": 24,
-    "name": "Borussia Dortmund",
-    "league_id": 2
-  },
-  {
-    "id": 25,
-    "name": "SC Freiburg",
-    "league_id": 2
-  },
-  {
-    "id": 26,
-    "name": "Mainz 05",
-    "league_id": 2
-  },
-  {
-    "id": 27,
-    "name": "RB Leipzig",
-    "league_id": 2
-  },
-  {
-    "id": 28,
-    "name": "Werder Bremen",
-    "league_id": 2
-  },
-  {
-    "id": 29,
-    "name": "VfB Stuttgart",
-    "league_id": 2
-  },
-  {
-    "id": 30,
-    "name": "Borussia Mönchengladbach",
-    "league_id": 2
-  },
-  {
-    "id": 31,
-    "name": "VfL Wolfsburg",
-    "league_id": 2
-  },
-  {
-    "id": 32,
-    "name": "FC Ausburg",
-    "league_id": 2
-  },
-  {
-    "id": 33,
-    "name": "Union Berlin",
-    "league_id": 2
-  },
-  {
-    "id": 34,
-    "name": "FC St. Pauli",
-    "league_id": 2
-  },
-  {
-    "id": 35,
-    "name": "TSG Hoffenheim",
-    "league_id": 2
-  },
-  {
-    "id": 36,
-    "name": "FC Heidenheim 1846",
-    "league_id": 2
-  },
-  {
-    "id": 37,
-    "name": "1. FC Köln",
-    "league_id": 2
-  },
-  {
-    "id": 38,
-    "name": "Hamburger SV",
-    "league_id": 2
-  },
-  {
-    "id": 39,
-    "name": "Sevilla FC",
-    "league_id": 3
-  },
-  {
-    "id": 40,
-    "name": "Athletic Club",
-    "league_id": 3
-  },
-  {
-    "id": 41,
-    "name": "FC Barcelona",
-    "league_id": 3
-  },
-  {
-    "id": 42,
-    "name": "RCD Espanyol",
-    "league_id": 3
-  },
-  {
-    "id": 43,
-    "name": "Real Madrid",
-    "league_id": 3
-  },
-  {
-    "id": 44,
-    "name": "Atlético Madrid",
-    "league_id": 3
-  },
-  {
-    "id": 45,
-    "name": "Real Betis",
-    "league_id": 3
-  },
-  {
-    "id": 46,
-    "name": "Real Sociedad",
-    "league_id": 3
-  },
-  {
-    "id": 47,
-    "name": "Levante UD",
-    "league_id": 3
-  },
-  {
-    "id": 48,
-    "name": "RCD Mallorca",
-    "league_id": 3
-  },
-  {
-    "id": 49,
-    "name": "Valencia CF",
-    "league_id": 3
-  },
-  {
-    "id": 50,
-    "name": "CA Osasuna",
-    "league_id": 3
-  },
-  {
-    "id": 51,
-    "name": "Deportivo Alavés",
-    "league_id": 3
-  },
-  {
-    "id": 52,
-    "name": "Elche CF",
-    "league_id": 3
-  },
-  {
-    "id": 53,
-    "name": "Villarreal CF",
-    "league_id": 3
-  },
-  {
-    "id": 54,
-    "name": "RC Celta Vigo",
-    "league_id": 3
-  },
-  {
-    "id": 55,
-    "name": "Rayo Vallecano",
-    "league_id": 3
-  },
-  {
-    "id": 56,
-    "name": "Real Oviedo",
-    "league_id": 3
-  },
-  {
-    "id": 57,
-    "name": "Girona FC",
-    "league_id": 3
-  },
-  {
-    "id": 58,
-    "name": "Getafe CF",
-    "league_id": 3
-  },
-  {
-    "id": 59,
-    "name": "Atalanta",
-    "league_id": 4
-  },
-  {
-    "id": 60,
-    "name": "Bologna",
-    "league_id": 4
-  },
-  {
-    "id": 61,
-    "name": "Cagliari",
-    "league_id": 4
-  },
-  {
-    "id": 62,
-    "name": "Como",
-    "league_id": 4
-  },
-  {
-    "id": 63,
-    "name": "Cremonese",
-    "league_id": 4
-  },
-  {
-    "id": 64,
-    "name": "Fiorentina",
-    "league_id": 4
-  },
-  {
-    "id": 65,
-    "name": "Genoa",
-    "league_id": 4
-  },
-  {
-    "id": 66,
-    "name": "Hellas Verona",
-    "league_id": 4
-  },
-  {
-    "id": 67,
-    "name": "Inter Milan",
-    "league_id": 4
-  },
-  {
-    "id": 68,
-    "name": "Juventus",
-    "league_id": 4
-  },
-  {
-    "id": 69,
-    "name": "Lazio",
-    "league_id": 4
-  },
-  {
-    "id": 70,
-    "name": "Lecce",
-    "league_id": 4
-  },
-  {
-    "id": 71,
-    "name": "AC Milan",
-    "league_id": 4
-  },
-  {
-    "id": 72,
-    "name": "Napoli",
-    "league_id": 4
-  },
-  {
-    "id": 73,
-    "name": "Parma",
-    "league_id": 4
-  },
-  {
-    "id": 74,
-    "name": "Pisa",
-    "league_id": 4
-  },
-  {
-    "id": 75,
-    "name": "Roma",
-    "league_id": 4
-  },
-  {
-    "id": 76,
-    "name": "Sassuolo",
-    "league_id": 4
-  },
-  {
-    "id": 77,
-    "name": "Torino",
-    "league_id": 4
-  },
-  {
-    "id": 78,
-    "name": "Udinese",
-    "league_id": 4
-  },
-  {
-    "id": 79,
-    "name": "Aj Auxerre",
-    "league_id": 5
-  },
-  {
-    "id": 80,
-    "name": "Angers SCO",
-    "league_id": 5
-  },
-  {
-    "id": 81,
-    "name": "AS Monaco",
-    "league_id": 5
-  },
-  {
-    "id": 82,
-    "name": "Brest",
-    "league_id": 5
-  },
-  {
-    "id": 83,
-    "name": "FC Lorient",
-    "league_id": 5
-  },
-  {
-    "id": 84,
-    "name": "FC Metz",
-    "league_id": 5
-  },
-  {
-    "id": 85,
-    "name": "FC Nantes",
-    "league_id": 5
-  },
-  {
-    "id": 86,
-    "name": "Le Havre AC",
-    "league_id": 5
-  },
-  {
-    "id": 87,
-    "name": "LOCS Lille",
-    "league_id": 5
-  },
-  {
-    "id": 88,
-    "name": "OGC Nice",
-    "league_id": 5
-  },
-  {
-    "id": 89,
-    "name": "Olympique Lyonnais",
-    "league_id": 5
-  },
-  {
-    "id": 90,
-    "name": "Marseille",
-    "league_id": 5
-  },
-  {
-    "id": 91,
-    "name": "Paris FC",
-    "league_id": 5
-  },
-  {
-    "id": 92,
-    "name": "PSG",
-    "league_id": 5
-  },
-  {
-    "id": 93,
-    "name": "RC Lens",
-    "league_id": 5
-  },
-  {
-    "id": 94,
-    "name": "Rennes",
-    "league_id": 5
-  },
-  {
-    "id": 95,
-    "name": "Strasbourg",
-    "league_id": 5
-  },
-  {
-    "id": 96,
-    "name": "Toulouse FC",
-    "league_id": 5
-  },
-  {
-    "id": 97,
-    "name": "Birmingham City",
-    "league_id": 6
-  },
-  {
-    "id": 98,
-    "name": "Blackburn Rovers",
-    "league_id": 6
-  },
-  {
-    "id": 99,
-    "name": "Bristol City",
-    "league_id": 6
-  },
-  {
-    "id": 100,
-    "name": "Charlton Athletic",
-    "league_id": 6
-  },
-  {
-    "id": 101,
-    "name": "Coventry City",
-    "league_id": 6
-  },
-  {
-    "id": 102,
-    "name": "Derby County",
-    "league_id": 6
-  },
-  {
-    "id": 103,
-    "name": "Hull City",
-    "league_id": 6
-  },
-  {
-    "id": 104,
-    "name": "Ipswich Town",
-    "league_id": 6
-  },
-  {
-    "id": 105,
-    "name": "Leicester City",
-    "league_id": 6
-  },
-  {
-    "id": 106,
-    "name": "Middlesbrough",
-    "league_id": 6
-  },
-  {
-    "id": 107,
-    "name": "Millwall",
-    "league_id": 6
-  },
-  {
-    "id": 108,
-    "name": "Norwich City",
-    "league_id": 6
-  },
-  {
-    "id": 109,
-    "name": "Oxford United",
-    "league_id": 6
-  },
-  {
-    "id": 110,
-    "name": "Portsmouth",
-    "league_id": 6
-  },
-  {
-    "id": 111,
-    "name": "Preston North End",
-    "league_id": 6
-  },
-  {
-    "id": 112,
-    "name": "QPR",
-    "league_id": 6
-  },
-  {
-    "id": 113,
-    "name": "Sheffield United",
-    "league_id": 6
-  },
-  {
-    "id": 114,
-    "name": "Sheffield Wednesday",
-    "league_id": 6
-  },
-  {
-    "id": 115,
-    "name": "Southampton",
-    "league_id": 6
-  },
-  {
-    "id": 116,
-    "name": "Stoke City",
-    "league_id": 6
-  },
-  {
-    "id": 117,
-    "name": "Swansea City",
-    "league_id": 6
-  },
-  {
-    "id": 118,
-    "name": "Watford",
-    "league_id": 6
-  },
-  {
-    "id": 119,
-    "name": "West Bromwich Albion",
-    "league_id": 6
-  },
-  {
-    "id": 120,
-    "name": "Wrexham",
-    "league_id": 6
-  },
-  {
-    "id": 121,
-    "name": "AFC Wimbledon",
-    "league_id": 7
-  },
-  {
-    "id": 122,
-    "name": "Barnsley",
-    "league_id": 7
-  },
-  {
-    "id": 123,
-    "name": "Blackpool",
-    "league_id": 7
-  },
-  {
-    "id": 124,
-    "name": "Bolton Wanderers",
-    "league_id": 7
-  },
-  {
-    "id": 125,
-    "name": "Bradford City",
-    "league_id": 7
-  },
-  {
-    "id": 126,
-    "name": "Burton Albion",
-    "league_id": 7
-  },
-  {
-    "id": 127,
-    "name": "Cardiff City",
-    "league_id": 7
-  },
-  {
-    "id": 128,
-    "name": "Doncaster Rovers",
-    "league_id": 7
-  },
-  {
-    "id": 129,
-    "name": "Exeter City",
-    "league_id": 7
-  },
-  {
-    "id": 130,
-    "name": "Huddersfield Town",
-    "league_id": 7
-  },
-  {
-    "id": 131,
-    "name": "Leyton Orient",
-    "league_id": 7
-  },
-  {
-    "id": 132,
-    "name": "Lincoln City",
-    "league_id": 7
-  },
-  {
-    "id": 133,
-    "name": "Luton Town",
-    "league_id": 7
-  },
-  {
-    "id": 134,
-    "name": "Mansfield Town",
-    "league_id": 7
-  },
-  {
-    "id": 135,
-    "name": "Plymouth Argyle",
-    "league_id": 7
-  },
-  {
-    "id": 136,
-    "name": "Stockport County",
-    "league_id": 7
-  },
-  {
-    "id": 137,
-    "name": "Wigan Athletic",
-    "league_id": 7
-  },
-  {
-    "id": 138,
-    "name": "Wycombe Wanderers",
-    "league_id": 7
-  },
-  {
-    "id": 139,
-    "name": "Northampton Town",
-    "league_id": 7
-  },
-  {
-    "id": 140,
-    "name": "Peterborough United",
-    "league_id": 7
-  },
-  {
-    "id": 141,
-    "name": "Port Vale",
-    "league_id": 7
-  },
-  {
-    "id": 142,
-    "name": "Reading",
-    "league_id": 7
-  },
-  {
-    "id": 143,
-    "name": "Rotherham United",
-    "league_id": 7
-  },
-  {
-    "id": 144,
-    "name": "Stevenage",
-    "league_id": 7
-  },
-  {
-    "id": 145,
-    "name": "Accrington Stanley",
-    "league_id": 8
-  },
-  {
-    "id": 146,
-    "name": "Barnet",
-    "league_id": 8
-  },
-  {
-    "id": 147,
-    "name": "Barrow",
-    "league_id": 8
-  },
-  {
-    "id": 148,
-    "name": "Bristol Rovers",
-    "league_id": 8
-  },
-  {
-    "id": 149,
-    "name": "Bromley",
-    "league_id": 8
-  },
-  {
-    "id": 150,
-    "name": "Cambridge United",
-    "league_id": 8
-  },
-  {
-    "id": 151,
-    "name": "Cheltenham Town",
-    "league_id": 8
-  },
-  {
-    "id": 152,
-    "name": "Chesterfield",
-    "league_id": 8
-  },
-  {
-    "id": 153,
-    "name": "Colchester United",
-    "league_id": 8
-  },
-  {
-    "id": 154,
-    "name": "Crawley Town",
-    "league_id": 8
-  },
-  {
-    "id": 155,
-    "name": "Crewe Alexandra",
-    "league_id": 8
-  },
-  {
-    "id": 156,
-    "name": "Fleetwood Town",
-    "league_id": 8
-  },
-  {
-    "id": 157,
-    "name": "Gillingham",
-    "league_id": 8
-  },
-  {
-    "id": 158,
-    "name": "Grimsby Town",
-    "league_id": 8
-  },
-  {
-    "id": 159,
-    "name": "Harrogate Town",
-    "league_id": 8
-  },
-  {
-    "id": 160,
-    "name": "MK Dons",
-    "league_id": 8
-  },
-  {
-    "id": 161,
-    "name": "Newport County",
-    "league_id": 8
-  },
-  {
-    "id": 162,
-    "name": "Notts County",
-    "league_id": 8
-  },
-  {
-    "id": 163,
-    "name": "Oldham Athletic",
-    "league_id": 8
-  },
-  {
-    "id": 164,
-    "name": "Salford City",
-    "league_id": 8
-  },
-  {
-    "id": 165,
-    "name": "Shrewsbury Town",
-    "league_id": 8
-  },
-  {
-    "id": 166,
-    "name": "Swindon Town",
-    "league_id": 8
-  },
-  {
-    "id": 167,
-    "name": "Tranmere Rovers",
-    "league_id": 8
-  },
-  {
-    "id": 168,
-    "name": "Walsall",
-    "league_id": 8
-  },
-  {
-    "id": 169,
-    "name": "Racing Santander",
-    "league_id": 9
-  },
-  {
-    "id": 170,
-    "name": "Real Sociedad B",
-    "league_id": 9
-  },
-  {
-    "id": 171,
-    "name": "Sporting Gijón",
-    "league_id": 9
-  },
-  {
-    "id": 172,
-    "name": "Valladolid",
-    "league_id": 9
-  },
-  {
-    "id": 173,
-    "name": "Zaragoza",
-    "league_id": 9
-  },
-  {
-    "id": 174,
-    "name": "Las Palmas",
-    "league_id": 9
-  },
-  {
-    "id": 175,
-    "name": "Córdoba",
-    "league_id": 9
-  },
-  {
-    "id": 176,
-    "name": "Cultural Leonesa",
-    "league_id": 9
-  },
-  {
-    "id": 177,
-    "name": "Cádiz",
-    "league_id": 9
-  },
-  {
-    "id": 178,
-    "name": "Castellón",
-    "league_id": 9
-  },
-  {
-    "id": 179,
-    "name": "FC Andorra",
-    "league_id": 9
-  },
-  {
-    "id": 180,
-    "name": "Albacete",
-    "league_id": 9
-  },
-  {
-    "id": 181,
-    "name": "Almería",
-    "league_id": 9
-  },
-  {
-    "id": 182,
-    "name": "Burgos",
-    "league_id": 9
-  },
-  {
-    "id": 183,
-    "name": "Ceuta",
-    "league_id": 9
-  },
-  {
-    "id": 184,
-    "name": "Deportivo de La Coruña",
-    "league_id": 9
-  },
-  {
-    "id": 185,
-    "name": "Eibar",
-    "league_id": 9
-  },
-  {
-    "id": 186,
-    "name": "Granada",
-    "league_id": 9
-  },
-  {
-    "id": 187,
-    "name": "Huesca",
-    "league_id": 9
-  },
-  {
-    "id": 188,
-    "name": "Leganés",
-    "league_id": 9
-  },
-  {
-    "id": 189,
-    "name": "Málaga",
-    "league_id": 9
-  },
-  {
-    "id": 190,
-    "name": "Mirandés",
-    "league_id": 9
-  },
-  {
-    "id": 191,
-    "name": "Hertha BSC",
-    "league_id": 10
-  },
-  {
-    "id": 192,
-    "name": "Arminia Bielefeld",
-    "league_id": 10
-  },
-  {
-    "id": 193,
-    "name": "VfL Bochum",
-    "league_id": 10
-  },
-  {
-    "id": 194,
-    "name": "Darmstadt 98",
-    "league_id": 10
-  },
-  {
-    "id": 195,
-    "name": "Dynamo Dresden",
-    "league_id": 10
-  },
-  {
-    "id": 196,
-    "name": "Fortuna Düsseldorf",
-    "league_id": 10
-  },
-  {
-    "id": 197,
-    "name": "Greuther Fürth",
-    "league_id": 10
-  },
-  {
-    "id": 198,
-    "name": "Hannover 96",
-    "league_id": 10
-  },
-  {
-    "id": 199,
-    "name": "1. FC Kaiserslautern",
-    "league_id": 10
-  },
-  {
-    "id": 200,
-    "name": "Holstein Kiel",
-    "league_id": 10
-  },
-  {
-    "id": 201,
-    "name": "1. FC Magdeburg",
-    "league_id": 10
-  },
-  {
-    "id": 202,
-    "name": "Preußen Münster",
-    "league_id": 10
-  },
-  {
-    "id": 203,
-    "name": "1. FC Nürnberg",
-    "league_id": 10
-  },
-  {
-    "id": 204,
-    "name": "SC Paderborn",
-    "league_id": 10
-  },
-  {
-    "id": 205,
-    "name": "Schalke 04",
-    "league_id": 10
-  },
-  {
-    "id": 206,
-    "name": "Eintracht Braunschweig",
-    "league_id": 10
-  },
-  {
-    "id": 207,
-    "name": "SV Elversberg",
-    "league_id": 10
-  },
-  {
-    "id": 208,
-    "name": "Karlsruher SC",
-    "league_id": 10
-  },
-  {
-    "id": 209,
-    "name": "Empoli",
-    "league_id": 11
-  },
-  {
-    "id": 210,
-    "name": "Venezia",
-    "league_id": 11
-  },
-  {
-    "id": 211,
-    "name": "Monza",
-    "league_id": 11
-  },
-  {
-    "id": 212,
-    "name": "Padova",
-    "league_id": 11
-  },
-  {
-    "id": 213,
-    "name": "Avellino",
-    "league_id": 11
-  },
-  {
-    "id": 214,
-    "name": "Virtus Entella",
-    "league_id": 11
-  },
-  {
-    "id": 215,
-    "name": "Pescara",
-    "league_id": 11
-  },
-  {
-    "id": 216,
-    "name": "Sampdoria",
-    "league_id": 11
-  },
-  {
-    "id": 217,
-    "name": "Spezia",
-    "league_id": 11
-  },
-  {
-    "id": 218,
-    "name": "Catanzaro",
-    "league_id": 11
-  },
-  {
-    "id": 219,
-    "name": "Cesena",
-    "league_id": 11
-  },
-  {
-    "id": 220,
-    "name": "Palermo",
-    "league_id": 11
-  },
-  {
-    "id": 221,
-    "name": "Bari",
-    "league_id": 11
-  },
-  {
-    "id": 222,
-    "name": "Frosinone",
-    "league_id": 11
-  },
-  {
-    "id": 223,
-    "name": "Südtirol",
-    "league_id": 11
-  },
-  {
-    "id": 224,
-    "name": "Modena",
-    "league_id": 11
-  },
-  {
-    "id": 225,
-    "name": "Carrarese",
-    "league_id": 11
-  },
-  {
-    "id": 226,
-    "name": "Reggiana",
-    "league_id": 11
-  },
-  {
-    "id": 227,
-    "name": "Mantova",
-    "league_id": 11
-  },
-  {
-    "id": 228,
-    "name": "Amiens",
-    "league_id": 12
-  },
-  {
-    "id": 229,
-    "name": "Annecy",
-    "league_id": 12
-  },
-  {
-    "id": 230,
-    "name": "Bastia",
-    "league_id": 12
-  },
-  {
-    "id": 231,
-    "name": "Boulogne",
-    "league_id": 12
-  },
-  {
-    "id": 232,
-    "name": "Clermont",
-    "league_id": 12
-  },
-  {
-    "id": 233,
-    "name": "Dunkerque",
-    "league_id": 12
-  },
-  {
-    "id": 234,
-    "name": "Grenoble",
-    "league_id": 12
-  },
-  {
-    "id": 235,
-    "name": "Guingamp",
-    "league_id": 12
-  },
-  {
-    "id": 236,
-    "name": "Laval",
-    "league_id": 12
-  },
-  {
-    "id": 237,
-    "name": "Le Mans",
-    "league_id": 12
-  },
-  {
-    "id": 238,
-    "name": "Montpellier",
-    "league_id": 12
-  },
-  {
-    "id": 239,
-    "name": "Nancy",
-    "league_id": 12
-  },
-  {
-    "id": 240,
-    "name": "Pau",
-    "league_id": 12
-  },
-  {
-    "id": 241,
-    "name": "Reims",
-    "league_id": 12
-  },
-  {
-    "id": 242,
-    "name": "Red Star",
-    "league_id": 12
-  },
-  {
-    "id": 243,
-    "name": "Rodez",
-    "league_id": 12
-  },
-  {
-    "id": 244,
-    "name": "Saint‑Étienne",
-    "league_id": 12
-  },
-  {
-    "id": 245,
-    "name": "Troyes",
-    "league_id": 12
-  },
-  {
-    "id": 246,
-    "name": "Ajax",
-    "league_id": 13
-  },
-  {
-    "id": 247,
-    "name": "AZ Alkmaar",
-    "league_id": 13
-  },
-  {
-    "id": 248,
-    "name": "Excelsior",
-    "league_id": 13
-  },
-  {
-    "id": 249,
-    "name": "Feyenoord",
-    "league_id": 13
-  },
-  {
-    "id": 250,
-    "name": "Fortuna Sittard",
-    "league_id": 13
-  },
-  {
-    "id": 251,
-    "name": "Go Ahead Eagles",
-    "league_id": 13
-  },
-  {
-    "id": 252,
-    "name": "Groningen",
-    "league_id": 13
-  },
-  {
-    "id": 253,
-    "name": "Heerenveen",
-    "league_id": 13
-  },
-  {
-    "id": 254,
-    "name": "Heracles Almelo",
-    "league_id": 13
-  },
-  {
-    "id": 255,
-    "name": "NAC Breda",
-    "league_id": 13
-  },
-  {
-    "id": 256,
-    "name": "NEC",
-    "league_id": 13
-  },
-  {
-    "id": 257,
-    "name": "PEC Zwolle",
-    "league_id": 13
-  },
-  {
-    "id": 258,
-    "name": "PSV Eindhoven",
-    "league_id": 13
-  },
-  {
-    "id": 259,
-    "name": "Sparta Rotterdam",
-    "league_id": 13
-  },
-  {
-    "id": 260,
-    "name": "Telstar",
-    "league_id": 13
-  },
-  {
-    "id": 261,
-    "name": "Twente",
-    "league_id": 13
-  },
-  {
-    "id": 262,
-    "name": "Utrecht",
-    "league_id": 13
-  },
-  {
-    "id": 263,
-    "name": "Volendam",
-    "league_id": 13
-  },
-  {
-    "id": 264,
-    "name": "Alverca",
-    "league_id": 14
-  },
-  {
-    "id": 265,
-    "name": "Arouca",
-    "league_id": 14
-  },
-  {
-    "id": 266,
-    "name": "AVS",
-    "league_id": 14
-  },
-  {
-    "id": 267,
-    "name": "Benfica",
-    "league_id": 14
-  },
-  {
-    "id": 268,
-    "name": "Casa Pia",
-    "league_id": 14
-  },
-  {
-    "id": 269,
-    "name": "Estoril",
-    "league_id": 14
-  },
-  {
-    "id": 270,
-    "name": "Estrela da Amadora",
-    "league_id": 14
-  },
-  {
-    "id": 271,
-    "name": "Famalicão",
-    "league_id": 14
-  },
-  {
-    "id": 272,
-    "name": "Gil Vicente",
-    "league_id": 14
-  },
-  {
-    "id": 273,
-    "name": "Moreirense",
-    "league_id": 14
-  },
-  {
-    "id": 274,
-    "name": "Nacional",
-    "league_id": 14
-  },
-  {
-    "id": 275,
-    "name": "Porto",
-    "league_id": 14
-  },
-  {
-    "id": 276,
-    "name": "Rio Ave",
-    "league_id": 14
-  },
-  {
-    "id": 277,
-    "name": "Santa Clara",
-    "league_id": 14
-  },
-  {
-    "id": 278,
-    "name": "Sporting Braga",
-    "league_id": 14
-  },
-  {
-    "id": 279,
-    "name": "Sporting CP",
-    "league_id": 14
-  },
-  {
-    "id": 280,
-    "name": "Tondela",
-    "league_id": 14
-  },
-  {
-    "id": 281,
-    "name": "Vitória Guimarães",
-    "league_id": 14
-  },
-  {
-    "id": 282,
-    "name": "Anderlecht",
-    "league_id": 15
-  },
-  {
-    "id": 283,
-    "name": "Royal Antwerp",
-    "league_id": 15
-  },
-  {
-    "id": 284,
-    "name": "Club Brugge",
-    "league_id": 15
-  },
-  {
-    "id": 285,
-    "name": "Cercle Brugge",
-    "league_id": 15
-  },
-  {
-    "id": 286,
-    "name": "Charleroi",
-    "league_id": 15
-  },
-  {
-    "id": 287,
-    "name": "Dender EH",
-    "league_id": 15
-  },
-  {
-    "id": 288,
-    "name": "Genk",
-    "league_id": 15
-  },
-  {
-    "id": 289,
-    "name": "Gent",
-    "league_id": 15
-  },
-  {
-    "id": 290,
-    "name": "La Louvière",
-    "league_id": 15
-  },
-  {
-    "id": 291,
-    "name": "Mechelen",
-    "league_id": 15
-  },
-  {
-    "id": 292,
-    "name": "OH Leuven",
-    "league_id": 15
-  },
-  {
-    "id": 293,
-    "name": "Sint-Truiden",
-    "league_id": 15
-  },
-  {
-    "id": 294,
-    "name": "Standard Liège",
-    "league_id": 15
-  },
-  {
-    "id": 295,
-    "name": "Union SG",
-    "league_id": 15
-  },
-  {
-    "id": 296,
-    "name": "Westerlo",
-    "league_id": 15
-  },
-  {
-    "id": 297,
-    "name": "Zulte Waregem",
-    "league_id": 15
-  },
-  {
-    "id": 298,
-    "name": "Austria Wien",
-    "league_id": 16
-  },
-  {
-    "id": 299,
-    "name": "Blau-Weiß Linz",
-    "league_id": 16
-  },
-  {
-    "id": 300,
-    "name": "Grazer AK",
-    "league_id": 16
-  },
-  {
-    "id": 301,
-    "name": "Hartberg",
-    "league_id": 16
-  },
-  {
-    "id": 302,
-    "name": "LASK",
-    "league_id": 16
-  },
-  {
-    "id": 303,
-    "name": "Rapid Wien",
-    "league_id": 16
-  },
-  {
-    "id": 304,
-    "name": "Red Bull Salzburg",
-    "league_id": 16
-  },
-  {
-    "id": 305,
-    "name": "Rheindorf Altach",
-    "league_id": 16
-  },
-  {
-    "id": 306,
-    "name": "Ried",
-    "league_id": 16
-  },
-  {
-    "id": 307,
-    "name": "Sturm Graz",
-    "league_id": 16
-  },
-  {
-    "id": 308,
-    "name": "Wolfsberger AC",
-    "league_id": 16
-  },
-  {
-    "id": 309,
-    "name": "WSG Tirol",
-    "league_id": 16
-  },
-  {
-    "id": 310,
-    "name": "Ferencváros",
-    "league_id": 17
-  },
-  {
-    "id": 311,
-    "name": "MTK",
-    "league_id": 17
-  },
-  {
-    "id": 312,
-    "name": "Újpest",
-    "league_id": 17
-  },
-  {
-    "id": 313,
-    "name": "Debrecen",
-    "league_id": 17
-  },
-  {
-    "id": 314,
-    "name": "Diósgyőr",
-    "league_id": 17
-  },
-  {
-    "id": 315,
-    "name": "Győr",
-    "league_id": 17
-  },
-  {
-    "id": 316,
-    "name": "Kazincbarcika",
-    "league_id": 17
-  },
-  {
-    "id": 317,
-    "name": "Kisvárda",
-    "league_id": 17
-  },
-  {
-    "id": 318,
-    "name": "Nyíregyháza",
-    "league_id": 17
-  },
-  {
-    "id": 319,
-    "name": "Paks",
-    "league_id": 17
-  },
-  {
-    "id": 320,
-    "name": "Puskás Akadémia",
-    "league_id": 17
-  },
-  {
-    "id": 321,
-    "name": "Zalaegerszeg",
-    "league_id": 17
-  },
-  {
-    "id": 322,
-    "name": "Dinamo Zagreb",
-    "league_id": 18
-  },
-  {
-    "id": 323,
-    "name": "Hajduk Split",
-    "league_id": 18
-  },
-  {
-    "id": 324,
-    "name": "Gorica",
-    "league_id": 18
-  },
-  {
-    "id": 325,
-    "name": "Istra 1961",
-    "league_id": 18
-  },
-  {
-    "id": 326,
-    "name": "Lokomotiva",
-    "league_id": 18
-  },
-  {
-    "id": 327,
-    "name": "Osijek",
-    "league_id": 18
-  },
-  {
-    "id": 328,
-    "name": "Rijeka",
-    "league_id": 18
-  },
-  {
-    "id": 329,
-    "name": "Slaven Belupo",
-    "league_id": 18
-  },
-  {
-    "id": 330,
-    "name": "Vukovar",
-    "league_id": 18
-  },
-  {
-    "id": 331,
-    "name": "Varaždin",
-    "league_id": 18
-  },
-  {
-    "id": 332,
-    "name": "FC Basel",
-    "league_id": 19
-  },
-  {
-    "id": 333,
-    "name": "Grasshopper Club Zürich",
-    "league_id": 19
-  },
-  {
-    "id": 334,
-    "name": "Lausanne-Sport",
-    "league_id": 19
-  },
-  {
-    "id": 335,
-    "name": "Lugano",
-    "league_id": 19
-  },
-  {
-    "id": 336,
-    "name": "Luzern",
-    "league_id": 19
-  },
-  {
-    "id": 337,
-    "name": "Servette",
-    "league_id": 19
-  },
-  {
-    "id": 338,
-    "name": "Sion",
-    "league_id": 19
-  },
-  {
-    "id": 339,
-    "name": "St. Gallen",
-    "league_id": 19
-  },
-  {
-    "id": 340,
-    "name": "Thun",
-    "league_id": 19
-  },
-  {
-    "id": 341,
-    "name": "Young Boys",
-    "league_id": 19
-  },
-  {
-    "id": 342,
-    "name": "Winterthur",
-    "league_id": 19
-  },
-  {
-    "id": 343,
-    "name": "Zürich",
-    "league_id": 19
-  },
-  {
-    "id": 344,
-    "name": "Aldosivi",
-    "league_id": 20
-  },
-  {
-    "id": 345,
-    "name": "San Martín (SJ)",
-    "league_id": 20
-  },
-  {
-    "id": 346,
-    "name": "Platense",
-    "league_id": 20
-  },
-  {
-    "id": 347,
-    "name": "Huracán",
-    "league_id": 20
-  },
-  {
-    "id": 348,
-    "name": "Boca Juniors",
-    "league_id": 20
-  },
-  {
-    "id": 349,
-    "name": "River Plate",
-    "league_id": 20
-  },
-  {
-    "id": 350,
-    "name": "Racing Club",
-    "league_id": 20
-  },
-  {
-    "id": 351,
-    "name": "Independiente",
-    "league_id": 20
-  },
-  {
-    "id": 352,
-    "name": "San Lorenzo",
-    "league_id": 20
-  },
-  {
-    "id": 353,
-    "name": "Estudiantes",
-    "league_id": 20
-  },
-  {
-    "id": 354,
-    "name": "Vélez Sarsfield",
-    "league_id": 20
-  },
-  {
-    "id": 355,
-    "name": "Lanús",
-    "league_id": 20
-  },
-  {
-    "id": 356,
-    "name": "Banfield",
-    "league_id": 20
-  },
-  {
-    "id": 357,
-    "name": "Rosario Central",
-    "league_id": 20
-  },
-  {
-    "id": 358,
-    "name": "Newell's Old Boys",
-    "league_id": 20
-  },
-  {
-    "id": 359,
-    "name": "Atlético Tucumán",
-    "league_id": 20
-  },
-  {
-    "id": 360,
-    "name": "Godoy Cruz",
-    "league_id": 20
-  },
-  {
-    "id": 361,
-    "name": "Colón",
-    "league_id": 20
-  },
-  {
-    "id": 362,
-    "name": "Defensa y Justicia",
-    "league_id": 20
-  },
-  {
-    "id": 363,
-    "name": "Tigre",
-    "league_id": 20
-  },
-  {
-    "id": 364,
-    "name": "Unión",
-    "league_id": 20
-  },
-  {
-    "id": 365,
-    "name": "Central Córdoba",
-    "league_id": 20
-  },
-  {
-    "id": 366,
-    "name": "Gimnasia La Plata",
-    "league_id": 20
-  },
-  {
-    "id": 367,
-    "name": "Barracas Central",
-    "league_id": 20
-  },
-  {
-    "id": 368,
-    "name": "Belgrano",
-    "league_id": 20
-  },
-  {
-    "id": 369,
-    "name": "Instituto",
-    "league_id": 20
-  },
-  {
-    "id": 370,
-    "name": "Arsenal de Sarandí",
-    "league_id": 20
-  },
-  {
-    "id": 371,
-    "name": "Quilmes",
-    "league_id": 20
-  },
-  {
-    "id": 372,
-    "name": "Patronato",
-    "league_id": 20
-  },
-  {
-    "id": 373,
-    "name": "Temperley",
-    "league_id": 20
-  },
-  {
-    "id": 374,
-    "name": "Flamengo",
-    "league_id": 21
-  },
-  {
-    "id": 375,
-    "name": "Palmeiras",
-    "league_id": 21
-  },
-  {
-    "id": 376,
-    "name": "Corinthians",
-    "league_id": 21
-  },
-  {
-    "id": 377,
-    "name": "Internacional",
-    "league_id": 21
-  },
-  {
-    "id": 378,
-    "name": "Cruzeiro",
-    "league_id": 21
-  },
-  {
-    "id": 379,
-    "name": "Atlético Mineiro",
-    "league_id": 21
-  },
-  {
-    "id": 380,
-    "name": "São Paulo",
-    "league_id": 21
-  },
-  {
-    "id": 381,
-    "name": "Grêmio",
-    "league_id": 21
-  },
-  {
-    "id": 382,
-    "name": "Fluminense",
-    "league_id": 21
-  },
-  {
-    "id": 383,
-    "name": "Botafogo",
-    "league_id": 21
-  },
-  {
-    "id": 384,
-    "name": "Santos",
-    "league_id": 21
-  },
-  {
-    "id": 385,
-    "name": "Bahia",
-    "league_id": 21
-  },
-  {
-    "id": 386,
-    "name": "Fortaleza",
-    "league_id": 21
-  },
-  {
-    "id": 387,
-    "name": "Cuiabá",
-    "league_id": 21
-  },
-  {
-    "id": 388,
-    "name": "Athletico Paranaense",
-    "league_id": 21
-  },
-  {
-    "id": 389,
-    "name": "Vasco da Gama",
-    "league_id": 21
-  },
-  {
-    "id": 390,
-    "name": "Juventude",
-    "league_id": 21
-  },
-  {
-    "id": 391,
-    "name": "Mirassol",
-    "league_id": 21
-  },
-  {
-    "id": 392,
-    "name": "Sport Recife",
-    "league_id": 21
-  },
-  {
-    "id": 393,
-    "name": "Ceará",
-    "league_id": 21
-  },
-  {
-    "id": 394,
-    "name": "Arka Gdynia",
-    "league_id": 22
-  },
-  {
-    "id": 395,
-    "name": "Bruk‑Bet Termalica Nieciecza",
-    "league_id": 22
-  },
-  {
-    "id": 396,
-    "name": "Cracovia (Kraków)",
-    "league_id": 22
-  },
-  {
-    "id": 397,
-    "name": "GKS Katowice",
-    "league_id": 22
-  },
-  {
-    "id": 398,
-    "name": "Górnik Zabrze",
-    "league_id": 22
-  },
-  {
-    "id": 399,
-    "name": "Jagiellonia Białystok",
-    "league_id": 22
-  },
-  {
-    "id": 400,
-    "name": "Korona Kielce",
-    "league_id": 22
-  },
-  {
-    "id": 401,
-    "name": "Lech Poznań",
-    "league_id": 22
-  },
-  {
-    "id": 402,
-    "name": "Lechia Gdańsk",
-    "league_id": 22
-  },
-  {
-    "id": 403,
-    "name": "Legia Warsaw",
-    "league_id": 22
-  },
-  {
-    "id": 404,
-    "name": "Motor Lublin",
-    "league_id": 22
-  },
-  {
-    "id": 405,
-    "name": "Piast Gliwice",
-    "league_id": 22
-  },
-  {
-    "id": 406,
-    "name": "Pogoń Szczecin",
-    "league_id": 22
-  },
-  {
-    "id": 407,
-    "name": "Radomiak Radom",
-    "league_id": 22
-  },
-  {
-    "id": 408,
-    "name": "Raków Częstochowa",
-    "league_id": 22
-  },
-  {
-    "id": 409,
-    "name": "Widzew Łódź",
-    "league_id": 22
-  },
-  {
-    "id": 410,
-    "name": "Wisła Płock",
-    "league_id": 22
-  },
-  {
-    "id": 411,
-    "name": "Zagłębie Lubin",
-    "league_id": 22
-  },
-  {
-    "id": 412,
-    "name": "DAC Dunajská Streda",
-    "league_id": 23
-  },
-  {
-    "id": 413,
-    "name": "Tatran Prešov",
-    "league_id": 23
-  },
-  {
-    "id": 414,
-    "name": "FC Košice",
-    "league_id": 23
-  },
-  {
-    "id": 415,
-    "name": "Železiarne Podbrezová",
-    "league_id": 23
-  },
-  {
-    "id": 416,
-    "name": "MFK Ružomberok",
-    "league_id": 23
-  },
-  {
-    "id": 417,
-    "name": "MFK Skalica",
-    "league_id": 23
-  },
-  {
-    "id": 418,
-    "name": "ŠK Slovan Bratislava",
-    "league_id": 23
-  },
-  {
-    "id": 419,
-    "name": "Spartak Trnava",
-    "league_id": 23
-  },
-  {
-    "id": 420,
-    "name": "AS Trenčín",
-    "league_id": 23
-  },
-  {
-    "id": 421,
-    "name": "Zemplín Michalovce",
-    "league_id": 23
-  },
-  {
-    "id": 422,
-    "name": "KFC Komárno",
-    "league_id": 23
-  },
-  {
-    "id": 423,
-    "name": "MŠK Žilina",
-    "league_id": 23
-  },
-  {
-    "id": 424,
-    "name": "Dynamo Kyiv",
-    "league_id": 24
-  },
-  {
-    "id": 425,
-    "name": "Shakhtar Donetsk",
-    "league_id": 24
-  },
-  {
-    "id": 426,
-    "name": "LNZ Cherkasy",
-    "league_id": 24
-  },
-  {
-    "id": 427,
-    "name": "Kolos Kovalivka",
-    "league_id": 24
-  },
-  {
-    "id": 428,
-    "name": "Obolon Kyiv",
-    "league_id": 24
-  },
-  {
-    "id": 429,
-    "name": "FC Kudrivka",
-    "league_id": 24
-  },
-  {
-    "id": 430,
-    "name": "Kryvbas Kryvyi Rih",
-    "league_id": 24
-  },
-  {
-    "id": 431,
-    "name": "Metalist 1925 Kharkiv",
-    "league_id": 24
-  },
-  {
-    "id": 432,
-    "name": "Zorya Luhansk",
-    "league_id": 24
-  },
-  {
-    "id": 433,
-    "name": "Rukh Lviv",
-    "league_id": 24
-  },
-  {
-    "id": 434,
-    "name": "Polissya Zhytomyr",
-    "league_id": 24
-  },
-  {
-    "id": 435,
-    "name": "SC Poltava",
-    "league_id": 24
-  },
-  {
-    "id": 436,
-    "name": "Karpaty Lviv",
-    "league_id": 24
-  },
-  {
-    "id": 437,
-    "name": "Veres Rivne",
-    "league_id": 24
-  },
-  {
-    "id": 438,
-    "name": "Epitsentr Kamianets‑Podilskyi",
-    "league_id": 24
-  },
-  {
-    "id": 439,
-    "name": "Oleksandriya",
-    "league_id": 24
-  },
-  {
-    "id": 440,
-    "name": "Akron Tolyatti",
-    "league_id": 25
-  },
-  {
-    "id": 441,
-    "name": "Akhmat Grozny",
-    "league_id": 25
-  },
-  {
-    "id": 442,
-    "name": "Baltika Kaliningrad",
-    "league_id": 25
-  },
-  {
-    "id": 443,
-    "name": "CSKA Moscow",
-    "league_id": 25
-  },
-  {
-    "id": 444,
-    "name": "Dynamo Makhachkala",
-    "league_id": 25
-  },
-  {
-    "id": 445,
-    "name": "Dynamo Moscow",
-    "league_id": 25
-  },
-  {
-    "id": 446,
-    "name": "Krasnodar",
-    "league_id": 25
-  },
-  {
-    "id": 447,
-    "name": "Krylia Sovetov Samara",
-    "league_id": 25
-  },
-  {
-    "id": 448,
-    "name": "Lokomotiv Moscow",
-    "league_id": 25
-  },
-  {
-    "id": 449,
-    "name": "FC Nizhny Novgorod",
-    "league_id": 25
-  },
-  {
-    "id": 450,
-    "name": "Rostov",
-    "league_id": 25
-  },
-  {
-    "id": 451,
-    "name": "Rubin Kazan",
-    "league_id": 25
-  },
-  {
-    "id": 452,
-    "name": "Sochi",
-    "league_id": 25
-  },
-  {
-    "id": 453,
-    "name": "Spartak Moscow",
-    "league_id": 25
-  },
-  {
-    "id": 454,
-    "name": "Torpedo Moscow",
-    "league_id": 25
-  },
-  {
-    "id": 455,
-    "name": "Zenit Saint Petersburg",
-    "league_id": 25
-  },
-  {
-    "id": 456,
-    "name": "Ufa",
-    "league_id": 26
-  },
-  {
-    "id": 457,
-    "name": "Ituano",
-    "league_id": 26
-  },
-  {
-    "id": 458,
-    "name": "AGF (Aarhus GF)",
-    "league_id": 27
-  },
-  {
-    "id": 459,
-    "name": "Brøndby IF",
-    "league_id": 27
-  },
-  {
-    "id": 460,
-    "name": "FC Copenhagen (København)",
-    "league_id": 27
-  },
-  {
-    "id": 461,
-    "name": "FC Fredericia",
-    "league_id": 27
-  },
-  {
-    "id": 462,
-    "name": "FC Midtjylland",
-    "league_id": 27
-  },
-  {
-    "id": 463,
-    "name": "FC Nordsjælland",
-    "league_id": 27
-  },
-  {
-    "id": 464,
-    "name": "OB (Odense Boldklub)",
-    "league_id": 27
-  },
-  {
-    "id": 465,
-    "name": "Randers FC",
-    "league_id": 27
-  },
-  {
-    "id": 466,
-    "name": "Silkeborg IF",
-    "league_id": 27
-  },
-  {
-    "id": 467,
-    "name": "Sønderjyske",
-    "league_id": 27
-  },
-  {
-    "id": 468,
-    "name": "Vejle BK",
-    "league_id": 27
-  },
-  {
-    "id": 469,
-    "name": "Viborg FF",
-    "league_id": 27
-  },
-  {
-    "id": 470,
-    "name": "Aberdeen",
-    "league_id": 28
-  },
-  {
-    "id": 471,
-    "name": "Celtic",
-    "league_id": 28
-  },
-  {
-    "id": 472,
-    "name": "Dundee",
-    "league_id": 28
-  },
-  {
-    "id": 473,
-    "name": "Dundee United",
-    "league_id": 28
-  },
-  {
-    "id": 474,
-    "name": "Falkirk",
-    "league_id": 28
-  },
-  {
-    "id": 475,
-    "name": "Heart of Midlothian (Hearts)",
-    "league_id": 28
-  },
-  {
-    "id": 476,
-    "name": "Hibernian (Hibs)",
-    "league_id": 28
-  },
-  {
-    "id": 477,
-    "name": "Kilmarnock",
-    "league_id": 28
-  },
-  {
-    "id": 478,
-    "name": "Livingston",
-    "league_id": 28
-  },
-  {
-    "id": 479,
-    "name": "Motherwell",
-    "league_id": 28
-  },
-  {
-    "id": 480,
-    "name": "Rangers",
-    "league_id": 28
-  },
-  {
-    "id": 481,
-    "name": "St Mirren",
-    "league_id": 28
-  },
-  {
-    "id": 482,
-    "name": "Alanyaspor",
-    "league_id": 29
-  },
-  {
-    "id": 483,
-    "name": "Antalyaspor",
-    "league_id": 29
-  },
-  {
-    "id": 484,
-    "name": "Başakşehir",
-    "league_id": 29
-  },
-  {
-    "id": 485,
-    "name": "Beşiktaş",
-    "league_id": 29
-  },
-  {
-    "id": 486,
-    "name": "Eyüpspor",
-    "league_id": 29
-  },
-  {
-    "id": 487,
-    "name": "Fatih Karagümrük",
-    "league_id": 29
-  },
-  {
-    "id": 488,
-    "name": "Fenerbahçe",
-    "league_id": 29
-  },
-  {
-    "id": 489,
-    "name": "Galatasaray",
-    "league_id": 29
-  },
-  {
-    "id": 490,
-    "name": "Gaziantep FK",
-    "league_id": 29
-  },
-  {
-    "id": 491,
-    "name": "Gençlerbirliği",
-    "league_id": 29
-  },
-  {
-    "id": 492,
-    "name": "Göztepe",
-    "league_id": 29
-  },
-  {
-    "id": 493,
-    "name": "Kasımpaşa",
-    "league_id": 29
-  },
-  {
-    "id": 494,
-    "name": "Kayserispor",
-    "league_id": 29
-  },
-  {
-    "id": 495,
-    "name": "Konyaspor",
-    "league_id": 29
-  },
-  {
-    "id": 496,
-    "name": "Kocaelispor",
-    "league_id": 29
-  },
-  {
-    "id": 497,
-    "name": "Samsunspor",
-    "league_id": 29
-  },
-  {
-    "id": 498,
-    "name": "Çaykur Rizespor",
-    "league_id": 29
-  },
-  {
-    "id": 499,
-    "name": "Trabzonspor",
-    "league_id": 29
-  },
-  {
-    "id": 500,
-    "name": "Bursaspor",
-    "league_id": 26
-  },
-  {
-    "id": 501,
-    "name": "Crvena zvezda",
-    "league_id": 30
-  },
-  {
-    "id": 502,
-    "name": "Partizan Belgrade",
-    "league_id": 30
-  },
-  {
-    "id": 503,
-    "name": "Vojvodina Novi Sad",
-    "league_id": 30
-  },
-  {
-    "id": 504,
-    "name": "Cukaricki",
-    "league_id": 30
-  },
-  {
-    "id": 505,
-    "name": "IMT Belgrad",
-    "league_id": 30
-  },
-  {
-    "id": 506,
-    "name": "OFK Belgrad",
-    "league_id": 30
-  },
-  {
-    "id": 507,
-    "name": "TSC Backa Topola",
-    "league_id": 30
-  },
-  {
-    "id": 508,
-    "name": "Zeleznicar Pancevo",
-    "league_id": 30
-  },
-  {
-    "id": 509,
-    "name": "Radnicki Nis",
-    "league_id": 30
-  },
-  {
-    "id": 510,
-    "name": "Radnicki 1923",
-    "league_id": 30
-  },
-  {
-    "id": 511,
-    "name": "Novi Pazar",
-    "league_id": 30
-  },
-  {
-    "id": 512,
-    "name": "Napredak Krusevac",
-    "league_id": 30
-  },
-  {
-    "id": 513,
-    "name": "Mladost Lucani",
-    "league_id": 30
-  },
-  {
-    "id": 514,
-    "name": "Spartak Subotica",
-    "league_id": 30
-  },
-  {
-    "id": 515,
-    "name": "Radnik Surdulica",
-    "league_id": 30
-  },
-  {
-    "id": 516,
-    "name": "Javor-Matis Ivanjica",
-    "league_id": 30
-  },
-  {
-    "id": 517,
-    "name": "Atlanta United",
-    "league_id": 31
-  },
-  {
-    "id": 518,
-    "name": "Austin FC",
-    "league_id": 31
-  },
-  {
-    "id": 519,
-    "name": "Charlotte FC",
-    "league_id": 31
-  },
-  {
-    "id": 520,
-    "name": "Chicago Fire FC",
-    "league_id": 31
-  },
-  {
-    "id": 521,
-    "name": "FC Cincinnati",
-    "league_id": 31
-  },
-  {
-    "id": 522,
-    "name": "CF Montréal",
-    "league_id": 31
-  },
-  {
-    "id": 523,
-    "name": "Colorado Rapids",
-    "league_id": 31
-  },
-  {
-    "id": 524,
-    "name": "Columbus Crew",
-    "league_id": 31
-  },
-  {
-    "id": 525,
-    "name": "D.C. United",
-    "league_id": 31
-  },
-  {
-    "id": 526,
-    "name": "FC Dallas",
-    "league_id": 31
-  },
-  {
-    "id": 527,
-    "name": "Houston Dynamo FC",
-    "league_id": 31
-  },
-  {
-    "id": 528,
-    "name": "Inter Miami CF",
-    "league_id": 31
-  },
-  {
-    "id": 529,
-    "name": "LA Galaxy",
-    "league_id": 31
-  },
-  {
-    "id": 530,
-    "name": "Los Angeles FC",
-    "league_id": 31
-  },
-  {
-    "id": 531,
-    "name": "Minnesota United FC",
-    "league_id": 31
-  },
-  {
-    "id": 532,
-    "name": "Montreal",
-    "league_id": 31
-  },
-  {
-    "id": 533,
-    "name": "Nashville SC",
-    "league_id": 31
-  },
-  {
-    "id": 534,
-    "name": "New England Revolution",
-    "league_id": 31
-  },
-  {
-    "id": 535,
-    "name": "New York City FC",
-    "league_id": 31
-  },
-  {
-    "id": 536,
-    "name": "New York Red Bulls",
-    "league_id": 31
-  },
-  {
-    "id": 537,
-    "name": "Orlando City SC",
-    "league_id": 31
-  },
-  {
-    "id": 538,
-    "name": "Philadelphia Union",
-    "league_id": 31
-  },
-  {
-    "id": 539,
-    "name": "Portland Timbers",
-    "league_id": 31
-  },
-  {
-    "id": 540,
-    "name": "Real Salt Lake",
-    "league_id": 31
-  },
-  {
-    "id": 541,
-    "name": "San Diego FC",
-    "league_id": 31
-  },
-  {
-    "id": 542,
-    "name": "San Jose Earthquakes",
-    "league_id": 31
-  },
-  {
-    "id": 543,
-    "name": "Seattle Sounders FC",
-    "league_id": 31
-  },
-  {
-    "id": 544,
-    "name": "St. Louis City SC",
-    "league_id": 31
-  },
-  {
-    "id": 545,
-    "name": "Toronto FC",
-    "league_id": 31
-  },
-  {
-    "id": 546,
-    "name": "Vancouver Whitecaps FC",
-    "league_id": 31
-  },
-  {
-    "id": 547,
-    "name": "Tombense",
-    "league_id": 26
-  },
-  {
-    "id": 548,
-    "name": "AIK",
-    "league_id": 32
-  },
-  {
-    "id": 549,
-    "name": "BK Häcken",
-    "league_id": 32
-  },
-  {
-    "id": 550,
-    "name": "Degerfors IF",
-    "league_id": 32
-  },
-  {
-    "id": 551,
-    "name": "Djurgårdens IF",
-    "league_id": 32
-  },
-  {
-    "id": 552,
-    "name": "GAIS",
-    "league_id": 32
-  },
-  {
-    "id": 553,
-    "name": "Halmstads BK",
-    "league_id": 32
-  },
-  {
-    "id": 554,
-    "name": "Hammarby IF",
-    "league_id": 32
-  },
-  {
-    "id": 555,
-    "name": "IF Brommapojkarna",
-    "league_id": 32
-  },
-  {
-    "id": 556,
-    "name": "IF Elfsborg",
-    "league_id": 32
-  },
-  {
-    "id": 557,
-    "name": "IFK Göteborg",
-    "league_id": 32
-  },
-  {
-    "id": 558,
-    "name": "IFK Norrköping",
-    "league_id": 32
-  },
-  {
-    "id": 559,
-    "name": "IFK Värnamo",
-    "league_id": 32
-  },
-  {
-    "id": 560,
-    "name": "IK Sirius",
-    "league_id": 32
-  },
-  {
-    "id": 561,
-    "name": "Malmö FF",
-    "league_id": 32
-  },
-  {
-    "id": 562,
-    "name": "Mjällby AIF",
-    "league_id": 32
-  },
-  {
-    "id": 563,
-    "name": "Östers IF",
-    "league_id": 32
-  },
-  {
-    "id": 564,
-    "name": "Forest Green Rovers",
-    "league_id": 26
-  },
-  {
-    "id": 565,
-    "name": "Al-Ahli",
-    "league_id": 33
-  },
-  {
-    "id": 566,
-    "name": "Al-Ettifaq",
-    "league_id": 33
-  },
-  {
-    "id": 567,
-    "name": "Al-Fateh",
-    "league_id": 33
-  },
-  {
-    "id": 568,
-    "name": "Al-Fayha",
-    "league_id": 33
-  },
-  {
-    "id": 569,
-    "name": "Al-Hazem",
-    "league_id": 33
-  },
-  {
-    "id": 570,
-    "name": "Al-Hilal",
-    "league_id": 33
-  },
-  {
-    "id": 571,
-    "name": "Al-Ittihad",
-    "league_id": 33
-  },
-  {
-    "id": 572,
-    "name": "Al-Khaleej",
-    "league_id": 33
-  },
-  {
-    "id": 573,
-    "name": "Al-Kholood",
-    "league_id": 33
-  },
-  {
-    "id": 574,
-    "name": "Al-Najma",
-    "league_id": 33
-  },
-  {
-    "id": 575,
-    "name": "Al-Nassr",
-    "league_id": 33
-  },
-  {
-    "id": 576,
-    "name": "Al-Okhdood",
-    "league_id": 33
-  },
-  {
-    "id": 577,
-    "name": "Al-Qadsiah",
-    "league_id": 33
-  },
-  {
-    "id": 578,
-    "name": "Al-Riyadh",
-    "league_id": 33
-  },
-  {
-    "id": 579,
-    "name": "Al-Shabab",
-    "league_id": 33
-  },
-  {
-    "id": 580,
-    "name": "Al-Taawoun",
-    "league_id": 33
-  },
-  {
-    "id": 581,
-    "name": "Damac",
-    "league_id": 33
-  },
-  {
-    "id": 582,
-    "name": "Neom",
-    "league_id": 33
-  },
-  {
-    "id": 583,
-    "name": "Sivasspor",
-    "league_id": 26
-  },
-  {
-    "id": 584,
-    "name": "Ludogorets",
-    "league_id": 26
-  },
-  {
-    "id": 585,
-    "name": "Lewes",
-    "league_id": 26
-  },
-  {
-    "id": 586,
-    "name": "Albirex Niigata",
-    "league_id": 34
-  },
-  {
-    "id": 587,
-    "name": "Avispa Fukuoka",
-    "league_id": 34
-  },
-  {
-    "id": 588,
-    "name": "Cerezo Osaka",
-    "league_id": 34
-  },
-  {
-    "id": 589,
-    "name": "Fagiano Okayama",
-    "league_id": 34
-  },
-  {
-    "id": 590,
-    "name": "FC Tokyo",
-    "league_id": 34
-  },
-  {
-    "id": 591,
-    "name": "Gamba Osaka",
-    "league_id": 34
-  },
-  {
-    "id": 592,
-    "name": "Kashima Antlers",
-    "league_id": 34
-  },
-  {
-    "id": 593,
-    "name": "Kashiwa Reysol",
-    "league_id": 34
-  },
-  {
-    "id": 594,
-    "name": "Kawasaki Frontale",
-    "league_id": 34
-  },
-  {
-    "id": 595,
-    "name": "Kyoto Sanga FC",
-    "league_id": 34
-  },
-  {
-    "id": 596,
-    "name": "Machida Zelvia",
-    "league_id": 34
-  },
-  {
-    "id": 597,
-    "name": "Nagoya Grampus",
-    "league_id": 34
-  },
-  {
-    "id": 598,
-    "name": "Sanfrecce Hiroshima",
-    "league_id": 34
-  },
-  {
-    "id": 599,
-    "name": "Shimizu S-Pulse",
-    "league_id": 34
-  },
-  {
-    "id": 600,
-    "name": "Shonan Bellmare",
-    "league_id": 34
-  },
-  {
-    "id": 601,
-    "name": "Tokyo Verdy",
-    "league_id": 34
-  },
-  {
-    "id": 602,
-    "name": "Urawa Red Diamonds",
-    "league_id": 34
-  },
-  {
-    "id": 603,
-    "name": "Vissel Kobe",
-    "league_id": 34
-  },
-  {
-    "id": 604,
-    "name": "Yokohama FC",
-    "league_id": 34
-  },
-  {
-    "id": 605,
-    "name": "Yokohama F. Marinos",
-    "league_id": 34
-  },
-  {
-    "id": 606,
-    "name": "Libertad",
-    "league_id": 26
-  },
-  {
-    "id": 607,
-    "name": "AEK Athens",
-    "league_id": 35
-  },
-  {
-    "id": 608,
-    "name": "A.E. Kifisia",
-    "league_id": 35
-  },
-  {
-    "id": 609,
-    "name": "AEL",
-    "league_id": 35
-  },
-  {
-    "id": 610,
-    "name": "Aris",
-    "league_id": 35
-  },
-  {
-    "id": 611,
-    "name": "Asteras Tripolis",
-    "league_id": 35
-  },
-  {
-    "id": 612,
-    "name": "Atromitos",
-    "league_id": 35
-  },
-  {
-    "id": 613,
-    "name": "Levadiakos",
-    "league_id": 35
-  },
-  {
-    "id": 614,
-    "name": "OFI",
-    "league_id": 35
-  },
-  {
-    "id": 615,
-    "name": "Olympiacos",
-    "league_id": 35
-  },
-  {
-    "id": 616,
-    "name": "Panathinaikos",
-    "league_id": 35
-  },
-  {
-    "id": 617,
-    "name": "Panetolikos",
-    "league_id": 35
-  },
-  {
-    "id": 618,
-    "name": "Panserraikos",
-    "league_id": 35
-  },
-  {
-    "id": 619,
-    "name": "PAOK",
-    "league_id": 35
-  },
-  {
-    "id": 620,
-    "name": "Volos",
-    "league_id": 35
-  },
-  {
-    "id": 621,
-    "name": "Esbjerg",
-    "league_id": 26
-  },
-  {
-    "id": 622,
-    "name": "Bohemians 1905",
-    "league_id": 36
-  },
-  {
-    "id": 623,
-    "name": "FK Dukla Prague",
-    "league_id": 36
-  },
-  {
-    "id": 624,
-    "name": "FC Hradec Králové",
-    "league_id": 36
-  },
-  {
-    "id": 625,
-    "name": "FK Jablonec",
-    "league_id": 36
-  },
-  {
-    "id": 626,
-    "name": "MFK Karviná",
-    "league_id": 36
-  },
-  {
-    "id": 627,
-    "name": "FC Slovan Liberec",
-    "league_id": 36
-  },
-  {
-    "id": 628,
-    "name": "FK Mladá Boleslav",
-    "league_id": 36
-  },
-  {
-    "id": 629,
-    "name": "SK Sigma Olomouc",
-    "league_id": 36
-  },
-  {
-    "id": 630,
-    "name": "FC Baník Ostrava",
-    "league_id": 36
-  },
-  {
-    "id": 631,
-    "name": "FK Pardubice",
-    "league_id": 36
-  },
-  {
-    "id": 632,
-    "name": "FC Viktoria Plzeň",
-    "league_id": 36
-  },
-  {
-    "id": 633,
-    "name": "SK Slavia Prague",
-    "league_id": 36
-  },
-  {
-    "id": 634,
-    "name": "FC Slovácko",
-    "league_id": 36
-  },
-  {
-    "id": 635,
-    "name": "AC Sparta Prague",
-    "league_id": 36
-  },
-  {
-    "id": 636,
-    "name": "FK Teplice",
-    "league_id": 36
-  },
-  {
-    "id": 637,
-    "name": "FC Zlín",
-    "league_id": 36
-  },
-  {
-    "id": 638,
-    "name": "Hartlepool United",
-    "league_id": 26
-  },
-  {
-    "id": 639,
-    "name": "Orlando Pirates",
-    "league_id": 26
-  },
-  {
-    "id": 640,
-    "name": "Salernitana",
-    "league_id": 26
-  },
-  {
-    "id": 641,
-    "name": "Willem II",
-    "league_id": 26
-  },
-  {
-    "id": 642,
-    "name": "Independiente del Valle",
-    "league_id": 26
-  },
-  {
-    "id": 643,
-    "name": "Chateauroux",
-    "league_id": 26
-  },
-  {
-    "id": 644,
-    "name": "Águilas Doradas",
-    "league_id": 26
-  },
-  {
-    "id": 645,
-    "name": "Atlético Nacional",
-    "league_id": 26
-  },
-  {
-    "id": 646,
-    "name": "Sochaux",
-    "league_id": 26
-  },
-  {
-    "id": 647,
-    "name": "Atlético Huila",
-    "league_id": 26
-  },
-  {
-    "id": 648,
-    "name": "Sagan Tosu",
-    "league_id": 26
-  },
-  {
-    "id": 649,
-    "name": "Airdrieonians",
-    "league_id": 26
-  },
-  {
-    "id": 650,
-    "name": "Bohemians",
-    "league_id": 37
-  },
-  {
-    "id": 651,
-    "name": "Cork City",
-    "league_id": 37
-  },
-  {
-    "id": 652,
-    "name": "Derry City",
-    "league_id": 37
-  },
-  {
-    "id": 653,
-    "name": "Drogheda United",
-    "league_id": 37
-  },
-  {
-    "id": 654,
-    "name": "Galway United",
-    "league_id": 37
-  },
-  {
-    "id": 655,
-    "name": "Shamrock Rovers",
-    "league_id": 37
-  },
-  {
-    "id": 656,
-    "name": "Shelbourne",
-    "league_id": 37
-  },
-  {
-    "id": 657,
-    "name": "Sligo Rovers",
-    "league_id": 37
-  },
-  {
-    "id": 658,
-    "name": "St Patrick’s Athletic",
-    "league_id": 37
-  },
-  {
-    "id": 659,
-    "name": "Waterford",
-    "league_id": 37
-  },
-  {
-    "id": 660,
-    "name": "Carlisle United",
-    "league_id": 26
-  },
-  {
-    "id": 661,
-    "name": "Alemannia Aachen",
-    "league_id": 38
-  },
-  {
-    "id": 662,
-    "name": "Erzgebirge Aue",
-    "league_id": 38
-  },
-  {
-    "id": 663,
-    "name": "Energie Cottbus",
-    "league_id": 38
-  },
-  {
-    "id": 664,
-    "name": "MSV Duisburg",
-    "league_id": 38
-  },
-  {
-    "id": 665,
-    "name": "Rot-Weiss Essen",
-    "league_id": 38
-  },
-  {
-    "id": 666,
-    "name": "TSV Havelse",
-    "league_id": 38
-  },
-  {
-    "id": 667,
-    "name": "TSG Hoffenheim II",
-    "league_id": 38
-  },
-  {
-    "id": 668,
-    "name": "FC Ingolstadt 04",
-    "league_id": 38
-  },
-  {
-    "id": 669,
-    "name": "Viktoria Köln",
-    "league_id": 38
-  },
-  {
-    "id": 670,
-    "name": "Waldhof Mannheim",
-    "league_id": 38
-  },
-  {
-    "id": 671,
-    "name": "TSV 1860 München",
-    "league_id": 38
-  },
-  {
-    "id": 672,
-    "name": "VfL Osnabrück",
-    "league_id": 38
-  },
-  {
-    "id": 673,
-    "name": "Jahn Regensburg",
-    "league_id": 38
-  },
-  {
-    "id": 674,
-    "name": "Hansa Rostock",
-    "league_id": 38
-  },
-  {
-    "id": 675,
-    "name": "FC Saarbrücken",
-    "league_id": 38
-  },
-  {
-    "id": 676,
-    "name": "FC Schweinfurt",
-    "league_id": 38
-  },
-  {
-    "id": 677,
-    "name": "VfB Stuttgart II",
-    "league_id": 38
-  },
-  {
-    "id": 678,
-    "name": "SSV Ulm",
-    "league_id": 38
-  },
-  {
-    "id": 679,
-    "name": "SC Verl",
-    "league_id": 38
-  },
-  {
-    "id": 680,
-    "name": "SV Wehen Wiesbaden",
-    "league_id": 38
-  },
-  {
-    "id": 681,
-    "name": "Uniao Tires",
-    "league_id": 26
-  },
-  {
-    "id": 682,
-    "name": "Olimpico Montijo",
-    "league_id": 26
-  },
-  {
-    "id": 683,
-    "name": "Portimonense",
-    "league_id": 26
-  },
-  {
-    "id": 684,
-    "name": "Beveren",
-    "league_id": 26
-  },
-  {
-    "id": 685,
-    "name": "Alcorcon",
-    "league_id": 26
-  },
-  {
-    "id": 686,
-    "name": "Bodø/Glimt",
-    "league_id": 39
-  },
-  {
-    "id": 687,
-    "name": "Brann",
-    "league_id": 39
-  },
-  {
-    "id": 688,
-    "name": "Bryne",
-    "league_id": 39
-  },
-  {
-    "id": 689,
-    "name": "Fredrikstad",
-    "league_id": 39
-  },
-  {
-    "id": 690,
-    "name": "HamKam",
-    "league_id": 39
-  },
-  {
-    "id": 691,
-    "name": "Haugesund",
-    "league_id": 39
-  },
-  {
-    "id": 692,
-    "name": "KFUM Oslo",
-    "league_id": 39
-  },
-  {
-    "id": 693,
-    "name": "Kristiansund",
-    "league_id": 39
-  },
-  {
-    "id": 694,
-    "name": "Molde",
-    "league_id": 39
-  },
-  {
-    "id": 695,
-    "name": "Rosenborg",
-    "league_id": 39
-  },
-  {
-    "id": 696,
-    "name": "Sandefjord",
-    "league_id": 39
-  },
-  {
-    "id": 697,
-    "name": "Sarpsborg 08",
-    "league_id": 39
-  },
-  {
-    "id": 698,
-    "name": "Strømsgodset",
-    "league_id": 39
-  },
-  {
-    "id": 699,
-    "name": "Tromsø",
-    "league_id": 39
-  },
-  {
-    "id": 700,
-    "name": "Viking",
-    "league_id": 39
-  },
-  {
-    "id": 701,
-    "name": "Vålerenga",
-    "league_id": 39
-  },
-  {
-    "id": 702,
-    "name": "Asker",
-    "league_id": 26
-  },
-  {
-    "id": 703,
-    "name": "América",
-    "league_id": 40
-  },
-  {
-    "id": 704,
-    "name": "Atlas",
-    "league_id": 40
-  },
-  {
-    "id": 705,
-    "name": "Atlético San Luis",
-    "league_id": 40
-  },
-  {
-    "id": 706,
-    "name": "Cruz Azul",
-    "league_id": 40
-  },
-  {
-    "id": 707,
-    "name": "Guadalajara",
-    "league_id": 40
-  },
-  {
-    "id": 708,
-    "name": "Juárez",
-    "league_id": 40
-  },
-  {
-    "id": 709,
-    "name": "León",
-    "league_id": 40
-  },
-  {
-    "id": 710,
-    "name": "Mazatlán",
-    "league_id": 40
-  },
-  {
-    "id": 711,
-    "name": "Monterrey",
-    "league_id": 40
-  },
-  {
-    "id": 712,
-    "name": "Necaxa",
-    "league_id": 40
-  },
-  {
-    "id": 713,
-    "name": "Pachuca",
-    "league_id": 40
-  },
-  {
-    "id": 714,
-    "name": "Puebla",
-    "league_id": 40
-  },
-  {
-    "id": 715,
-    "name": "Querétaro",
-    "league_id": 40
-  },
-  {
-    "id": 716,
-    "name": "Santos Laguna",
-    "league_id": 40
-  },
-  {
-    "id": 717,
-    "name": "Tijuana",
-    "league_id": 40
-  },
-  {
-    "id": 718,
-    "name": "Toluca",
-    "league_id": 40
-  },
-  {
-    "id": 719,
-    "name": "UANL (Tigres)",
-    "league_id": 40
-  },
-  {
-    "id": 720,
-    "name": "UNAM (Pumas)",
-    "league_id": 40
-  },
-  {
-    "id": 721,
-    "name": "Desportivo Brasil",
-    "league_id": 26
-  },
-  {
-    "id": 722,
-    "name": "Rudar Velenje",
-    "league_id": 26
-  },
-  {
-    "id": 723,
-    "name": "SSV Jeddeloh",
-    "league_id": 26
-  },
-  {
-    "id": 724,
-    "name": "Dinamo Tbilisi",
-    "league_id": 26
-  },
-  {
-    "id": 725,
-    "name": "Queen’s Park",
-    "league_id": 26
-  },
-  {
-    "id": 726,
-    "name": "Argentinos Juniors",
-    "league_id": 26
-  },
-  {
-    "id": 727,
-    "name": "Al-Mokawloon",
-    "league_id": 26
-  },
-  {
-    "id": 728,
-    "name": "Energetik-BGU Minsk",
-    "league_id": 26
-  },
-  {
-    "id": 729,
-    "name": "Ericeirense",
-    "league_id": 26
-  },
-  {
-    "id": 730,
-    "name": "Wadi Degla",
-    "league_id": 26
-  },
-  {
-    "id": 731,
-    "name": "Ankaragücü",
-    "league_id": 26
-  },
-  {
-    "id": 732,
-    "name": "Cerro Porteno",
-    "league_id": 26
-  },
-  {
-    "id": 733,
-    "name": "Novara",
-    "league_id": 26
-  },
-  {
-    "id": 734,
-    "name": "Fénix",
-    "league_id": 26
-  },
-  {
-    "id": 735,
-    "name": "Bury Town",
-    "league_id": 26
-  },
-  {
-    "id": 736,
-    "name": "FC Wil",
-    "league_id": 26
-  },
-  {
-    "id": 737,
-    "name": "Helsingborgs IF",
-    "league_id": 26
-  },
-  {
-    "id": 738,
-    "name": "Darlington",
-    "league_id": 26
-  },
-  {
-    "id": 739,
-    "name": "Brescia",
-    "league_id": 26
-  },
-  {
-    "id": 740,
-    "name": "Audax",
-    "league_id": 26
-  },
-  {
-    "id": 741,
-    "name": "Suwon Samsung Bluewings",
-    "league_id": 26
-  },
-  {
-    "id": 742,
-    "name": "Lierse",
-    "league_id": 26
-  },
-  {
-    "id": 743,
-    "name": "FSV Frankfurt",
-    "league_id": 26
-  },
-  {
-    "id": 744,
-    "name": "Mouscron",
-    "league_id": 26
-  },
-  {
-    "id": 745,
-    "name": "Hamilton Wanderers",
-    "league_id": 26
-  },
-  {
-    "id": 746,
-    "name": "Waikato",
-    "league_id": 26
-  },
-  {
-    "id": 747,
-    "name": "Coritiba",
-    "league_id": 26
-  },
-  {
-    "id": 748,
-    "name": "Shabab Al Ahli",
-    "league_id": 26
-  },
-  {
-    "id": 749,
-    "name": "Bordeaux",
-    "league_id": 26
-  },
-  {
-    "id": 750,
-    "name": "Fafe",
-    "league_id": 26
-  },
-  {
-    "id": 751,
-    "name": "Sporting Covilha",
-    "league_id": 26
-  },
-  {
-    "id": 752,
-    "name": "Belenenses SAD",
-    "league_id": 26
-  },
-  {
-    "id": 753,
-    "name": "Valenciennes",
-    "league_id": 26
-  },
-  {
-    "id": 754,
-    "name": "Linfield",
-    "league_id": 26
-  },
-  {
-    "id": 755,
-    "name": "Vitesse",
-    "league_id": 26
-  },
-  {
-    "id": 756,
-    "name": "Scunthorpe United",
-    "league_id": 26
-  },
-  {
-    "id": 757,
-    "name": "Yeovil Town",
-    "league_id": 26
-  },
-  {
-    "id": 758,
-    "name": "Maidenhead United",
-    "league_id": 26
-  },
-  {
-    "id": 759,
-    "name": "SPAL",
-    "league_id": 26
-  },
-  {
-    "id": 760,
-    "name": "PAS Giannina",
-    "league_id": 26
-  },
-  {
-    "id": 761,
-    "name": "Türkgücü München",
-    "league_id": 26
-  },
-  {
-    "id": 762,
-    "name": "Austria Klagenfurt",
-    "league_id": 26
-  },
-  {
-    "id": 763,
-    "name": "FC Dordrecht",
-    "league_id": 26
-  },
-  {
-    "id": 764,
-    "name": "ADO Den Haag",
-    "league_id": 26
-  },
-  {
-    "id": 765,
-    "name": "Hereford United",
-    "league_id": 26
-  },
-  {
-    "id": 766,
-    "name": "Marítimo",
-    "league_id": 26
-  },
-  {
-    "id": 767,
-    "name": "Bergen Nord",
-    "league_id": 26
-  },
-  {
-    "id": 768,
-    "name": "Monastir",
-    "league_id": 26
-  },
-  {
-    "id": 769,
-    "name": "Eupen",
-    "league_id": 26
-  },
-  {
-    "id": 770,
-    "name": "Zbrojovka Brno",
-    "league_id": 26
-  },
-  {
-    "id": 771,
-    "name": "Ubuntu Cape Town",
-    "league_id": 26
-  },
-  {
-    "id": 772,
-    "name": "Baroka",
-    "league_id": 26
-  },
-  {
-    "id": 773,
-    "name": "Patriotas",
-    "league_id": 26
-  },
-  {
-    "id": 774,
-    "name": "América de Cali",
-    "league_id": 26
-  },
-  {
-    "id": 775,
-    "name": "Santa Fe",
-    "league_id": 26
-  },
-  {
-    "id": 776,
-    "name": "Valmiera",
-    "league_id": 26
-  },
-  {
-    "id": 777,
-    "name": "Gran Pena",
-    "league_id": 26
-  },
-  {
-    "id": 778,
-    "name": "FK Borac Banja Luka",
-    "league_id": 26
-  },
-  {
-    "id": 779,
-    "name": "ASEC Mimosas",
-    "league_id": 26
-  },
-  {
-    "id": 780,
-    "name": "Hapoel Petah Tikva",
-    "league_id": 26
-  },
-  {
-    "id": 781,
-    "name": "Talleres",
-    "league_id": 26
-  },
-  {
-    "id": 782,
-    "name": "Avaí",
-    "league_id": 26
-  },
-  {
-    "id": 783,
-    "name": "Rochdale",
-    "league_id": 26
-  },
-  {
-    "id": 784,
-    "name": "Start",
-    "league_id": 26
-  },
-  {
-    "id": 785,
-    "name": "Stabæk",
-    "league_id": 26
-  },
-  {
-    "id": 786,
-    "name": "Seongnam FC",
-    "league_id": 26
-  },
-  {
-    "id": 787,
-    "name": "Simoiben",
-    "league_id": 26
-  },
-  {
-    "id": 788,
-    "name": "FC Dnipro",
-    "league_id": 26
-  },
-  {
-    "id": 789,
-    "name": "AS Dakar Sacré-Cœur",
-    "league_id": 26
-  },
-  {
-    "id": 790,
-    "name": "Guidars FC",
-    "league_id": 26
-  },
-  {
-    "id": 791,
-    "name": "Adelaide Blue Eagles",
-    "league_id": 26
-  },
-  {
-    "id": 792,
-    "name": "Merthyr Town",
-    "league_id": 26
-  },
-  {
-    "id": 793,
-    "name": "Beerschot",
-    "league_id": 26
-  },
-  {
-    "id": 794,
-    "name": "Southend United",
-    "league_id": 26
-  },
-  {
-    "id": 795,
-    "name": "Aldershot Town",
-    "league_id": 26
-  },
-  {
-    "id": 796,
-    "name": "Emmen",
-    "league_id": 26
-  },
-  {
-    "id": 797,
-    "name": "New York Cosmos",
-    "league_id": 26
-  },
-  {
-    "id": 798,
-    "name": "VVV-Venlo",
-    "league_id": 26
-  },
-  {
-    "id": 799,
-    "name": "Sandhausen",
-    "league_id": 26
-  },
-  {
-    "id": 800,
-    "name": "Ajaccio",
-    "league_id": 26
-  },
-  {
-    "id": 801,
-    "name": "St Johnstone",
-    "league_id": 26
-  },
-  {
-    "id": 802,
-    "name": "Sabadell",
-    "league_id": 26
-  },
-  {
-    "id": 803,
-    "name": "Maccabi Haifa",
-    "league_id": 26
-  },
-  {
-    "id": 804,
-    "name": "Alfreton Town",
-    "league_id": 26
-  },
-  {
-    "id": 805,
-    "name": "Weymouth",
-    "league_id": 26
-  },
-  {
-    "id": 806,
-    "name": "Welling United",
-    "league_id": 26
-  },
-  {
-    "id": 807,
-    "name": "Braintree Town",
-    "league_id": 26
-  },
-  {
-    "id": 808,
-    "name": "Maine Road",
-    "league_id": 26
-  },
-  {
-    "id": 809,
-    "name": "RWD Molenbeek",
-    "league_id": 26
-  },
-  {
-    "id": 810,
-    "name": "Lyngby",
-    "league_id": 26
-  },
-  {
-    "id": 811,
-    "name": "Brisbane Roar",
-    "league_id": 26
-  },
-  {
-    "id": 812,
-    "name": "SpVgg Unterhaching",
-    "league_id": 26
-  },
-  {
-    "id": 813,
-    "name": "Stalybridge Celtic",
-    "league_id": 26
-  },
-  {
-    "id": 814,
-    "name": "Juventus Next Gen",
-    "league_id": 26
-  },
-  {
-    "id": 815,
-    "name": "FC Rustavi",
-    "league_id": 26
-  },
-  {
-    "id": 816,
-    "name": "Locomotive Tbilisi",
-    "league_id": 26
-  },
-  {
-    "id": 817,
-    "name": "Boston River",
-    "league_id": 26
-  },
-  {
-    "id": 818,
-    "name": "Deportivo Maldonado",
-    "league_id": 26
-  }
-],
-
-"transfers":[
+  "transfers": [
   {
     "player_id": 1,
     "previous_team_id": "98,40,55",
@@ -12909,5 +12964,4 @@
     "recent_team_id": 18
   }
 ]
-
 }

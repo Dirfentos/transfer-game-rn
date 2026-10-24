@@ -15,7 +15,6 @@ ALL_PLAYERS.forEach((p) => {
   const d = String(p.difficulty ?? "(nincs)");
   diffCounts[d] = (diffCounts[d] || 0) + 1;
 });
-console.log("DIFFICULTY ÉRTÉKEK A JSON-BAN:", diffCounts);
 // Véletlen elem
 function randomItem(arr) {
   return arr[Math.floor(Math.random() * arr.length)];
@@ -23,7 +22,6 @@ function randomItem(arr) {
 
 // ---- 1) Játékos választása (csak difficulty-ra szűrünk, leagueId-t most hanyagoljuk) ----
 function getRandomPlayer(leagueId, difficulty) {
-  console.log("KAPOTT DIFFICULTY:", difficulty);
   console.log("ALL_PLAYERS length:", ALL_PLAYERS.length);
 
   let pool = ALL_PLAYERS;

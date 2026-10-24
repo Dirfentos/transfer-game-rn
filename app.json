@@ -2,29 +2,32 @@
   "expo": {
     "name": "Career Path",
     "slug": "Career_Path",
-    "version": "1.0.0",
+    //Ezt a verziószámot növeld minden új buildnél, különben nem fogja fel az új verziót az App Store és a Play Store
+    "version": "1.1.0",
     "orientation": "portrait",
     "icon": "./assets/images/logo.png",
     "scheme": "transfergamern",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    // "newArchEnabled": true,
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.dirfentos.transfergamern",
       "infoPlist": {
         "ITSAppUsesNonExemptEncryption": false
       },
-      "buildNumber": "3"
+      //Ezt a verziószámot növeld minden új buildnél, különben nem fogja fel az új verziót az App Store
+      "buildNumber": "4"
     },
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#064420",
         "foregroundImage": "./assets/images/logo.png"
       },
-      "edgeToEdgeEnabled": true,
+      // "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
       "package": "com.dirfentos.transfergamern",
-      "versionCode": 7
+      //Ezt a verziószámot növeld minden új buildnél, különben nem fogja fel az új verziót a Play Store
+      "versionCode": 8
     },
     "web": {
       "output": "static",

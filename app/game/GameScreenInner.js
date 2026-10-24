@@ -625,6 +625,8 @@ export default function GameScreenInner({ leagueId, difficulty }) {
               style={[styles.input, isGuessDisabled && styles.inputDisabled]}
               autoCapitalize="none"
               autoCorrect={false}
+                 returnKeyType="go"
+   onSubmitEditing={handleSubmitGuess}
             />
 
             {openSug && (
@@ -993,11 +995,6 @@ const styles = StyleSheet.create({
     borderColor: "#111827",
     backgroundColor: "#020817",
     overflow: "hidden",
-    position: "absolute",
-    top: 44,
-    left: 0,
-    right: 0,
-    zIndex: 20,
   },
   suggestionItem: {
     paddingVertical: 8,
