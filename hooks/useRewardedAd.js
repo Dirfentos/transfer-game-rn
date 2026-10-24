@@ -13,8 +13,8 @@ import {
 
 // TODO: ide jönnek az AdMobban létrehozott "extra_round_rewarded" hirdetési egységek ID-i
 const PROD_AD_UNIT_IDS = {
-  android: "ca-app-pub-1885114800617789/ANDROID_AD_UNIT_ID",
-  ios: "ca-app-pub-1885114800617789/IOS_AD_UNIT_ID",
+  android: "ca-app-pub-1885114800617789/7388563016",
+  ios: "ca-app-pub-1885114800617789/1718056052",
 };
 
 const AD_UNIT_ID = __DEV__
@@ -52,7 +52,7 @@ export function useRewardedAd() {
       return;
     }
     adRef.current = ad;
-    
+
     unsubscribersRef.current = [
       ad.addAdEventListener(RewardedAdEventType.LOADED, () => {
         console.log("Rewarded ad LOADED");
