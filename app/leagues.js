@@ -1,7 +1,8 @@
 // app/leagues.js
 import AsyncStorage from "@react-native-async-storage/async-storage";
+import { useFocusEffect } from "@react-navigation/native";
 import { useRouter } from "expo-router";
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import {
   Image,
   ImageBackground,
@@ -15,8 +16,6 @@ import {
 import bg from "../assets/background.png";
 import logo from "../assets/logo.png";
 import { useLanguage } from "../langContext";
-import { useFocusEffect } from "@react-navigation/native";
-import { useCallback } from "react";
 
 
 const LEAGUES = [
@@ -34,38 +33,38 @@ export default function LeagueSelectScreen() {
   const [leagueBest, setLeagueBest] = useState({}); // { [leagueId]: { score, difficulty } }
 
   const loadHighs = async () => {
-  try {
-    const raw = await AsyncStorage.getItem("leagueHighScores");
-    if (!raw) {
-      setLeagueBest({});
-      return;
-    }
-    const obj = JSON.parse(raw);
-    const bestPerLeague = {};
-    Object.entries(obj).forEach(([key, value]) => {
-      const [leagueIdStr, diff] = key.split("_");
-      const leagueId = Number(leagueIdStr);
-      const current = bestPerLeague[leagueId];
-      if (!current || value > current.score) {
-        bestPerLeague[leagueId] = { score: value, difficulty: diff };
+    try {
+      const raw = await AsyncStorage.getItem("leagueHighScores");
+      if (!raw) {
+        setLeagueBest({});
+        return;
       }
-    });
-    setLeagueBest(bestPerLeague);
-  } catch (e) {
-    console.log("Failed to load highs", e);
-    setLeagueBest({});
-  }
-};
+      const obj = JSON.parse(raw);
+      const bestPerLeague = {};
+      Object.entries(obj).forEach(([key, value]) => {
+        const [leagueIdStr, diff] = key.split("_");
+        const leagueId = Number(leagueIdStr);
+        const current = bestPerLeague[leagueId];
+        if (!current || value > current.score) {
+          bestPerLeague[leagueId] = { score: value, difficulty: diff };
+        }
+      });
+      setLeagueBest(bestPerLeague);
+    } catch (e) {
+      console.log("Failed to load highs", e);
+      setLeagueBest({});
+    }
+  };
 
-useEffect(() => {
-  loadHighs();          // első betöltéskor
-}, []);
+  useEffect(() => {
+    loadHighs();          // első betöltéskor
+  }, []);
 
-useFocusEffect(
-  useCallback(() => {
-    loadHighs();        // minden visszalépéskor
-  }, [])
-);
+  useFocusEffect(
+    useCallback(() => {
+      loadHighs();        // minden visszalépéskor
+    }, [])
+  );
 
 
   const handleDifficulty = (diff) => {
@@ -86,10 +85,10 @@ useFocusEffect(
   const baseBtn = styles.leagueButtonBase;
 
   const diffLabel = {
-  easy: t("easy"),
-  medium: t("medium"),
-  hard: t("hard"),
-};
+    easy: t("easy"),
+    medium: t("medium"),
+    hard: t("hard"),
+  };
 
 
   return (
@@ -108,18 +107,18 @@ useFocusEffect(
             <Text style={styles.backButtonText}>{t("back")}</Text>
           </Pressable>
 
-          
+
 
           <Image source={logo} style={styles.logo} resizeMode="contain" />
         </View>
 
         {/* LISTA A HEADER ALATT */}
         <ScrollView
-        style={{ flex: 1 }}
+                  style={{ flex: 1, width: "100%", maxWidth: 420 }}
           contentContainerStyle={styles.listContainer}
           showsVerticalScrollIndicator={false}
         >
-        <Text style={styles.title}>{t("choose_league")}</Text>
+          <Text style={styles.title}>{t("choose_league")}</Text>
 
           {LEAGUES.map((l) => {
             const disabled = !l.enabled;
@@ -142,8 +141,8 @@ useFocusEffect(
                       backgroundColor: disabled
                         ? "rgba(15,23,42,0.55)"
                         : isSelected
-                        ? "rgba(42, 83, 149, 0.95)"
-                        : "rgba(42, 83, 149, 0.85)",
+                          ? "rgba(42, 83, 149, 0.95)"
+                          : "rgba(42, 83, 149, 0.85)",
                       opacity: disabled ? 0.85 : 1,
                       transform: [
                         {
@@ -161,15 +160,15 @@ useFocusEffect(
                       {disabled
                         ? t("league_coming_soon")
                         : isSelected
-                        ? t("league_selected_choose_difficulty")
-                        : t("league_start_game")}
+                          ? t("league_selected_choose_difficulty")
+                          : t("league_start_game")}
                     </Text>
 
                     <Text style={styles.leagueRecord}>
                       {t("record")}:{" "}
                       <Text style={styles.bold}>
                         {best && best.score > 0
-                          ? `${best.score} pont (${difficultyText})`
+                          ? `${best.score} ${t("points")} (${difficultyText})`
                           : "–"}
                       </Text>
                     </Text>
@@ -190,19 +189,40 @@ useFocusEffect(
                       onPress={() => handleDifficulty("easy")}
                       style={[styles.diffButton, styles.diffEasy]}
                     >
-                      <Text style={styles.diffText}>{t("easy")}</Text>
+                      <Text
+                        style={styles.diffText}
+                        numberOfLines={1}
+                        adjustsFontSizeToFit
+                        minimumFontScale={0.8}
+                      >
+                        {t("easy")}
+                      </Text>
                     </Pressable>
                     <Pressable
                       onPress={() => handleDifficulty("medium")}
                       style={[styles.diffButton, styles.diffMedium]}
                     >
-                      <Text style={styles.diffText}>{t("medium")}</Text>
+                      <Text
+                        style={styles.diffText}
+                        numberOfLines={1}
+                        adjustsFontSizeToFit
+                        minimumFontScale={0.8}
+                      >
+                        {t("medium")}
+                      </Text>
                     </Pressable>
                     <Pressable
                       onPress={() => handleDifficulty("hard")}
                       style={[styles.diffButton, styles.diffHard]}
                     >
-                      <Text style={styles.diffText}>{t("hard")}</Text>
+                      <Text
+                        style={styles.diffText}
+                        numberOfLines={1}
+                        adjustsFontSizeToFit
+                        minimumFontScale={0.8}
+                      >
+                        {t("hard")}
+                      </Text>
                     </Pressable>
                   </View>
                 )}
@@ -345,9 +365,11 @@ const styles = StyleSheet.create({
   diffButton: {
     flex: 1,
     marginHorizontal: 4,
-    paddingVertical: 8,
+    paddingVertical: 12,
+    paddingHorizontal: 8,
     borderRadius: 999,
     alignItems: "center",
+    justifyContent: "center",
     borderWidth: 1,
     borderColor: "rgba(255,255,255,0.15)",
   },

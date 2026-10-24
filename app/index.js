@@ -13,6 +13,7 @@ import {
   Text,
   View,
 } from "react-native";
+import { AdsConsent } from "react-native-google-mobile-ads";
 import { SafeAreaView } from "react-native-safe-area-context";
 import bg from "../assets/background.png";
 import logo from "../assets/logo.png";
@@ -62,6 +63,30 @@ export default function StartScreen() {
   const [langMenuOpen, setLangMenuOpen] = useState(false);
   const [showScoring, setShowScoring] = useState(false);
   const { lang, setLang, t } = useLanguage();
+    const [privacyOptionsRequired, setPrivacyOptionsRequired] = useState(false);
+
+  // Megnézzük, kell-e "Adatvédelmi beállítások" gomb (EU-ban igen)
+  useEffect(() => {
+    if (!showScoring) return;
+    AdsConsent.getConsentInfo()
+      .then((info) =>
+        setPrivacyOptionsRequired(info.privacyOptionsRequirementStatus === "REQUIRED"),
+      )
+      .catch(() => setPrivacyOptionsRequired(false));
+  }, [showScoring]);
+
+  const openPrivacyOptions = () => {
+    setShowScoring(false);
+    // Megvárjuk, amíg a saját ablakunk bezárul, különben iOS-en
+    // a Google adatvédelmi ablaka mögé kerülhet
+    setTimeout(async () => {
+      try {
+        await AdsConsent.showPrivacyOptionsForm();
+      } catch (e) {
+        console.log("privacy options error", e);
+      }
+    }, 400);
+  };
 
   useEffect(() => {
     // az aktuális nyelv alapján adjuk át a szöveget
@@ -167,6 +192,12 @@ export default function StartScreen() {
             <Text style={styles.modalText}>{t("scoring_line2")}</Text>
             <Text style={styles.modalText}>{t("scoring_line3")}</Text>
             <Text style={styles.modalText}>{t("scoring_line4")}</Text>
+
+            {privacyOptionsRequired && (
+              <Pressable onPress={openPrivacyOptions} style={styles.privacyButton}>
+                <Text style={styles.privacyButtonText}>{t("privacy_settings")}</Text>
+              </Pressable>
+            )}
 
             <Pressable
               onPress={() => setShowScoring(false)}
@@ -300,6 +331,17 @@ const styles = StyleSheet.create({
   modalButtonText: {
     color: "white",
     fontWeight: "600",
+  },
+
+  privacyButton: {
+    marginTop: 10,
+    alignSelf: "center",
+    paddingVertical: 4,
+  },
+  privacyButtonText: {
+    color: "#9ca3af",
+    fontSize: 13,
+    textDecorationLine: "underline",
   },
 
   helpWrapper: {

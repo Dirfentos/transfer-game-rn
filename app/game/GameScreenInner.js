@@ -17,6 +17,7 @@ import {
 } from "react-native";
 import { fetchRound, fetchSuggestions, submitGuess } from "../../api";
 import transferIcon from "../../assets/transfer_icon.png";
+import { useRewardedAd } from "../../hooks/useRewardedAd";
 import { useLanguage } from "../../langContext";
 
 const ROUND_TIME = 15000; // 15 mp
@@ -85,6 +86,9 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   const [answeredToday, setAnsweredToday] = useState(0);
   const [hasScheduledNotifToday, setHasScheduledNotifToday] = useState(false);
   const [showLimitModal, setShowLimitModal] = useState(false);
+  // jutalmazott reklám (+15 kérdés)
+  const { loaded: adLoaded, show: showRewardedAd } = useRewardedAd();
+  const [extraRoundTrigger, setExtraRoundTrigger] = useState(0);
 
   // hint boxok (4 darab)
   const [visibleHints, setVisibleHints] = useState([
@@ -312,6 +316,25 @@ export default function GameScreenInner({ leagueId, difficulty }) {
     await saveDailyState(newAnsweredToday, scheduled);
   };
 
+  // ----- Reklám végignézése után: +15 kérdés -----
+
+  // ----- Reklám végignézése után: +15 kérdés -----
+  const grantExtraRound = async () => {
+    const newAnsweredToday = Math.max(0, answeredToday - DAILY_LIMIT);
+    setAnsweredToday(newAnsweredToday);
+    await saveDailyState(newAnsweredToday, hasScheduledNotifToday);
+    setShowLimitModal(false);
+    setExtraRoundTrigger((n) => n + 1);
+  };
+
+  // Az új kört csak a state frissülése után töltjük be
+  useEffect(() => {
+    if (extraRoundTrigger > 0) {
+      loadRound();
+    }
+  }, [extraRoundTrigger]);
+
+
   // ----- Tipp beküldése -----
   const handleSubmitGuess = async () => {
     if (!round) return;
@@ -537,7 +560,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
 
       {/* Sötét box */}
       <View style={styles.box}>
-        <Text style={styles.boxTitle}>{t("game_ask")}?</Text>
+        <Text style={styles.boxTitle}>{t("game_ask")}</Text>
 
         <View style={styles.transferRow}>
           {round.teams.map((t, idx) => (
@@ -564,7 +587,14 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             }}
             style={[styles.hintBox, visibleHints[0] && styles.hintBoxActive]}
           >
-            <Text style={styles.hintBoxLabel}>{t("position")}</Text>
+            <Text
+              style={styles.hintBoxLabel}
+              numberOfLines={1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.75}
+            >
+              {t("position")}
+            </Text>
             {visibleHints[0] && (
               <Text style={styles.hintBoxText}>{round.position}</Text>
             )}
@@ -578,7 +608,14 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             }}
             style={[styles.hintBox, visibleHints[1] && styles.hintBoxActive]}
           >
-            <Text style={styles.hintBoxLabel}>{t("nation")}</Text>
+            <Text
+              style={styles.hintBoxLabel}
+              numberOfLines={1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.75}
+            >
+              {t("nation")}
+            </Text>
             {visibleHints[1] && (
               <Text style={styles.hintBoxText}>{round.nation}</Text>
             )}
@@ -592,7 +629,14 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             }}
             style={[styles.hintBox, visibleHints[2] && styles.hintBoxActive]}
           >
-            <Text style={styles.hintBoxLabel}>{t("age")}</Text>
+            <Text
+              style={styles.hintBoxLabel}
+              numberOfLines={1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.75}
+            >
+              {t("age")}
+            </Text>
             {visibleHints[2] && (
               <Text style={styles.hintBoxText}>{round.age}</Text>
             )}
@@ -606,7 +650,14 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             }}
             style={[styles.hintBox, visibleHints[3] && styles.hintBoxActive]}
           >
-            <Text style={styles.hintBoxLabel}>{t("number")}</Text>
+            <Text
+              style={styles.hintBoxLabel}
+              numberOfLines={1}
+              adjustsFontSizeToFit
+              minimumFontScale={0.75}
+            >
+              {t("number")}
+            </Text>
             {visibleHints[3] && (
               <Text style={styles.hintBoxText}>{round.shirt}</Text>
             )}
@@ -625,8 +676,8 @@ export default function GameScreenInner({ leagueId, difficulty }) {
               style={[styles.input, isGuessDisabled && styles.inputDisabled]}
               autoCapitalize="none"
               autoCorrect={false}
-                 returnKeyType="go"
-   onSubmitEditing={handleSubmitGuess}
+              returnKeyType="go"
+              onSubmitEditing={handleSubmitGuess}
             />
 
             {openSug && (
@@ -811,7 +862,23 @@ export default function GameScreenInner({ leagueId, difficulty }) {
           <View style={[styles.modalContent, styles.modalConfirm]}>
             <Text style={styles.modalTitle}>{t("enough_question")}</Text>
             <Text style={styles.modalText}>{t("come_back")}</Text>
-
+            {adLoaded && (
+              <Pressable
+                onPress={() => {
+                  setShowLimitModal(false);
+                  // megvárjuk, amíg az ablak bezárul, különben a reklám mögé kerülhet
+                  setTimeout(() => showRewardedAd(grantExtraRound), 400);
+                }}
+                style={({ pressed }) => [
+                  styles.adButton,
+                  pressed && styles.adButtonPressed,
+                ]}
+              >
+                <Text style={styles.adButtonText}>
+                  ▶ {t("watch_ad_extra_round")}
+                </Text>
+              </Pressable>
+            )}
             <View style={styles.modalButtonsRow}>
               <Pressable
                 onPress={() => {
@@ -1125,6 +1192,25 @@ const styles = StyleSheet.create({
   modalDangerButton: {
     backgroundColor: "#ef4444",
   },
+  adButton: {
+    width: "100%",
+    marginTop: 10,
+    paddingVertical: 10,
+    paddingHorizontal: 18,
+    borderRadius: 999,
+    backgroundColor: "#FFD700",
+    alignItems: "center",
+  },
+  adButtonPressed: {
+    opacity: 0.8,
+    transform: [{ translateY: 1 }],
+  },
+  adButtonText: {
+    color: "black",
+    fontWeight: "700",
+    fontSize: 14,
+    textAlign: "center",
+  },
   modalPrimaryButtonText: {
     color: "white",
     fontWeight: "600",
@@ -1153,12 +1239,15 @@ const styles = StyleSheet.create({
   hintBox: {
     flex: 1,
     minWidth: 0,
+    minHeight: 56,
     paddingVertical: 8,
-    paddingHorizontal: 10,
-    borderRadius: 999,
+    paddingHorizontal: 4,
+    borderRadius: 14,
     borderWidth: 1,
     borderColor: "#6b7280",
     backgroundColor: "rgba(15,23,42,0.9)",
+    alignItems: "center",
+    justifyContent: "center",
   },
   hintBoxActive: {
     borderColor: "#38bdf8",

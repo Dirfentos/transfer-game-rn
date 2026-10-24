@@ -45,6 +45,9 @@ const translations = {
     nation: "Nemzet",
     age: "Kor",
     number: "Mezszám",
+    watch_ad_extra_round: "Nézz meg egy reklámot 15 újabb kérdésért",
+    privacy_settings: "Adatvédelmi beállítások",
+    points: "Pont",
   },
   en: {
     back: "Back",
@@ -90,6 +93,9 @@ const translations = {
     nation: "Nation",
     age: "Age",
     number: "Number",
+    watch_ad_extra_round: "Watch an ad for 15 more questions",
+    privacy_settings: "Privacy Settings",
+    points: "Points",
   },
   
   de: {
@@ -136,6 +142,9 @@ const translations = {
     nation: "Nationalität",
     age: "Alter",
     number: "Rückennummer",
+    watch_ad_extra_round: "Sieh dir eine Werbung an für 15 weitere Fragen",
+    privacy_settings: "Datenschutzeinstellungen",
+    points: "Punkte",
   }
 };
 
