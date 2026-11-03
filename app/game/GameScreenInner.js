@@ -308,7 +308,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
 
     let scheduled = hasScheduledNotifToday;
     if (newAnsweredToday >= DAILY_LIMIT && !hasScheduledNotifToday) {
-      await scheduleNextDayQuizNotification();
+      
       scheduled = true;
       setShowLimitModal(true);
     }
@@ -317,9 +317,30 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   };
 
   // ----- Reklám végignézése után: +15 kérdés -----
+const restorePendingScore = async () => {
+  try {
+    const raw = await AsyncStorage.getItem("pendingRunScore");
+    if (!raw) return;
+    const saved = JSON.parse(raw);
+    if (
+      String(saved.leagueId) === String(leagueId) &&
+      saved.difficulty === difficulty
+    ) {
+      setScore(saved.score || 0);
+    }
+    await AsyncStorage.removeItem("pendingRunScore");
+  } catch (e) {
+    console.log("restorePendingScore error", e);
+  }
+};
 
+// ha a reklám alatt újratöltődött a képernyő, itt állítjuk vissza
+useEffect(() => {
+  restorePendingScore();
+}, [leagueId, difficulty]);
   // ----- Reklám végignézése után: +15 kérdés -----
   const grantExtraRound = async () => {
+    
     const newAnsweredToday = Math.max(0, answeredToday - DAILY_LIMIT);
     setAnsweredToday(newAnsweredToday);
     await saveDailyState(newAnsweredToday, hasScheduledNotifToday);
@@ -564,7 +585,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
 
         <View style={styles.transferRow}>
           {round.teams.map((t, idx) => (
-            <View key={t.id ?? t.name + idx} style={styles.transferItem}>
+            <View key={`${t.id}-${idx}`} style={styles.transferItem}>
               {idx > 0 && (
                 <Image
                   source={transferIcon}
@@ -864,9 +885,12 @@ export default function GameScreenInner({ leagueId, difficulty }) {
             <Text style={styles.modalText}>{t("come_back")}</Text>
             {adLoaded && (
               <Pressable
-                onPress={() => {
+                onPress={async () => {
                   setShowLimitModal(false);
-                  // megvárjuk, amíg az ablak bezárul, különben a reklám mögé kerülhet
+                  await AsyncStorage.setItem(
+                    "pendingRunScore",
+                    JSON.stringify({ leagueId, difficulty, score }),
+                  );
                   setTimeout(() => showRewardedAd(grantExtraRound), 400);
                 }}
                 style={({ pressed }) => [

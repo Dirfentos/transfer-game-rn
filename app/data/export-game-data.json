@@ -441,7 +441,7 @@
   {
     "id": 48,
     "name": "RCD Mallorca",
-    "league_id": 3
+    "league_id": 9
   },
   {
     "id": 49,
@@ -481,12 +481,12 @@
   {
     "id": 56,
     "name": "Real Oviedo",
-    "league_id": 3
+    "league_id": 9
   },
   {
     "id": 57,
     "name": "Girona FC",
-    "league_id": 3
+    "league_id": 9
   },
   {
     "id": 58,
@@ -1046,7 +1046,7 @@
   {
     "id": 169,
     "name": "Racing Santander",
-    "league_id": 9
+    "league_id": 3
   },
   {
     "id": 170,
@@ -1121,7 +1121,7 @@
   {
     "id": 184,
     "name": "Deportivo de La Coruña",
-    "league_id": 9
+    "league_id": 3
   },
   {
     "id": 185,
@@ -1146,7 +1146,7 @@
   {
     "id": 189,
     "name": "Málaga",
-    "league_id": 9
+    "league_id": 3
   },
   {
     "id": 190,
@@ -4347,10 +4347,495 @@
     "id": 829,
     "name": "Maccabi Netanya",
     "league_id": 26
+  },
+  {
+    "id": 830,
+    "name": "UE Cornellà ",
+    "league_id": 26
+  },
+  {
+    "id": 831,
+    "name": "NK Zagreb ",
+    "league_id": 26
+  },
+  {
+    "id": 832,
+    "name": "Al Ahly SC ",
+    "league_id": 26
+  },
+  {
+    "id": 833,
+    "name": "Olimpija Ljubljana",
+    "league_id": 26
+  },
+  {
+    "id": 834,
+    "name": "Admira Wacker",
+    "league_id": 26
+  },
+  {
+    "id": 835,
+    "name": "Peralada",
+    "league_id": 26
+  },
+  {
+    "id": 836,
+    "name": "Śląsk Wrocław",
+    "league_id": 26
+  },
+  {
+    "id": 837,
+    "name": "Peñarol",
+    "league_id": 26
+  },
+  {
+    "id": 838,
+    "name": "Red Bull Bragantino",
+    "league_id": 26
+  },
+  {
+    "id": 839,
+    "name": "Deportivo Pereira",
+    "league_id": 26
+  },
+  {
+    "id": 840,
+    "name": "Defensor Sporting",
+    "league_id": 26
+  },
+  {
+    "id": 841,
+    "name": "Deportivo La Guaira",
+    "league_id": 26
+  },
+  {
+    "id": 842,
+    "name": "Atlético Venezuela",
+    "league_id": 26
+  },
+  {
+    "id": 843,
+    "name": "KR Reykjavík",
+    "league_id": 26
+  },
+  {
+    "id": 844,
+    "name": "Colo-Colo",
+    "league_id": 26
+  },
+  {
+    "id": 845,
+    "name": "Chaves",
+    "league_id": 26
+  },
+  {
+    "id": 846,
+    "name": "Defensor Sporting ",
+    "league_id": 26
+  },
+  {
+    "id": 847,
+    "name": "Liverpool Montevideo",
+    "league_id": 26
+  },
+  {
+    "id": 848,
+    "name": "Danubio",
+    "league_id": 26
+  },
+  {
+    "id": 849,
+    "name": "De Graafschap",
+    "league_id": 26
+  },
+  {
+    "id": 850,
+    "name": "UP Langreo",
+    "league_id": 26
+  },
+  {
+    "id": 851,
+    "name": "UD Melilla",
+    "league_id": 26
+  },
+  {
+    "id": 852,
+    "name": "RC Villalbés ",
+    "league_id": 26
+  },
+  {
+    "id": 853,
+    "name": "Pontevedra CF",
+    "league_id": 26
+  },
+  {
+    "id": 854,
+    "name": "Racing Ferrol",
+    "league_id": 26
+  },
+  {
+    "id": 855,
+    "name": "CD Lugo",
+    "league_id": 26
+  },
+  {
+    "id": 856,
+    "name": "Crotone",
+    "league_id": 26
+  },
+  {
+    "id": 857,
+    "name": "Dijon",
+    "league_id": 26
+  },
+  {
+    "id": 858,
+    "name": "Central Coast Mariners",
+    "league_id": 26
+  },
+  {
+    "id": 859,
+    "name": "UE Figueres",
+    "league_id": 26
+  },
+  {
+    "id": 860,
+    "name": "Gimnàstic de Tarragona ",
+    "league_id": 26
+  },
+  {
+    "id": 861,
+    "name": "Torre Levante",
+    "league_id": 26
+  },
+  {
+    "id": 862,
+    "name": " CD Eldense",
+    "league_id": 26
+  },
+  {
+    "id": 863,
+    "name": "CD Tenerife",
+    "league_id": 26
+  },
+  {
+    "id": 864,
+    "name": "Racing Montevideo",
+    "league_id": 26
+  },
+  {
+    "id": 865,
+    "name": "FK Partizani",
+    "league_id": 26
+  },
+  {
+    "id": 866,
+    "name": "SD Amorebieta ",
+    "league_id": 26
+  },
+  {
+    "id": 867,
+    "name": "Saburtalo",
+    "league_id": 26
+  },
+  {
+    "id": 868,
+    "name": "FK Sarajevo ",
+    "league_id": 26
+  },
+  {
+    "id": 869,
+    "name": "Dalkurd FF",
+    "league_id": 26
+  },
+  {
+    "id": 870,
+    "name": "FC Stockholm",
+    "league_id": 26
+  },
+  {
+    "id": 871,
+    "name": "Santiago Wanderers",
+    "league_id": 26
+  },
+  {
+    "id": 872,
+    "name": "Bigand",
+    "league_id": 26
+  },
+  {
+    "id": 873,
+    "name": "CNI",
+    "league_id": 26
+  },
+  {
+    "id": 874,
+    "name": " Douglas Haig",
+    "league_id": 26
+  },
+  {
+    "id": 875,
+    "name": "Guillermo Brown",
+    "league_id": 26
+  },
+  {
+    "id": 876,
+    "name": "Rubio Ñu",
+    "league_id": 26
+  },
+  {
+    "id": 877,
+    "name": "Aurora",
+    "league_id": 26
+  },
+  {
+    "id": 878,
+    "name": "Wilstermann",
+    "league_id": 26
+  },
+  {
+    "id": 879,
+    "name": "Antofagasta",
+    "league_id": 26
+  },
+  {
+    "id": 880,
+    "name": "Bolívar",
+    "league_id": 26
+  },
+  {
+    "id": 881,
+    "name": "Maccabi Tel Aviv",
+    "league_id": 26
+  },
+  {
+    "id": 882,
+    "name": "Atlético Baleares ",
+    "league_id": 26
+  },
+  {
+    "id": 883,
+    "name": "Gimnàstic",
+    "league_id": 26
+  },
+  {
+    "id": 884,
+    "name": "CD Lugo",
+    "league_id": 26
+  },
+  {
+    "id": 885,
+    "name": "SM Caen",
+    "league_id": 26
+  },
+  {
+    "id": 886,
+    "name": " UD Horadada",
+    "league_id": 26
+  },
+  {
+    "id": 887,
+    "name": "Villajoyosa",
+    "league_id": 26
+  },
+  {
+    "id": 888,
+    "name": "Crevillente",
+    "league_id": 26
+  },
+  {
+    "id": 889,
+    "name": " La Hoya Lorca",
+    "league_id": 26
+  },
+  {
+    "id": 890,
+    "name": "UCAM Murcia",
+    "league_id": 26
+  },
+  {
+    "id": 891,
+    "name": "SD Amorebieta ",
+    "league_id": 26
+  },
+  {
+    "id": 892,
+    "name": "CD Numancia",
+    "league_id": 26
+  },
+  {
+    "id": 893,
+    "name": "Recreativo Huelva",
+    "league_id": 26
+  },
+  {
+    "id": 894,
+    "name": "Étoile Filante",
+    "league_id": 26
+  },
+  {
+    "id": 895,
+    "name": "Tonnerre",
+    "league_id": 26
+  },
+  {
+    "id": 896,
+    "name": "Coton Sport",
+    "league_id": 26
+  },
+  {
+    "id": 897,
+    "name": "Deportivo Cali",
+    "league_id": 26
+  },
+  {
+    "id": 898,
+    "name": "Tianjin Teda",
+    "league_id": 26
+  },
+  {
+    "id": 899,
+    "name": "Guangzhou Evergrande",
+    "league_id": 26
+  },
+  {
+    "id": 900,
+    "name": "Hércules",
+    "league_id": 26
+  },
+  {
+    "id": 901,
+    "name": "CF Fuenlabrada",
+    "league_id": 26
+  },
+  {
+    "id": 902,
+    "name": "Rayo Majadahonda",
+    "league_id": 26
+  },
+  {
+    "id": 903,
+    "name": "SD Ponferradina",
+    "league_id": 26
+  },
+  {
+    "id": 904,
+    "name": "RCO Agde",
+    "league_id": 26
+  },
+  {
+    "id": 905,
+    "name": "FC Istres",
+    "league_id": 26
+  },
+  {
+    "id": 906,
+    "name": "Metropolitano",
+    "league_id": 26
+  },
+  {
+    "id": 907,
+    "name": "Defensor Sporting",
+    "league_id": ""
+  },
+  {
+    "id": 908,
+    "name": "CF Parets",
+    "league_id": ""
+  },
+  {
+    "id": 909,
+    "name": "UE Sants",
+    "league_id": ""
+  },
+  {
+    "id": 910,
+    "name": "UE Costa Brava",
+    "league_id": ""
+  },
+  {
+    "id": 911,
+    "name": "Rende",
+    "league_id": ""
+  },
+  {
+    "id": 912,
+    "name": "NK Bravo",
+    "league_id": ""
+  },
+  {
+    "id": 913,
+    "name": "Lleida Esportiu",
+    "league_id": ""
+  },
+  {
+    "id": 914,
+    "name": "UD Logroñés",
+    "league_id": ""
+  },
+  {
+    "id": 915,
+    "name": "Gimnàstic",
+    "league_id": ""
+  },
+  {
+    "id": 916,
+    "name": "Marbella FC",
+    "league_id": ""
+  },
+  {
+    "id": 917,
+    "name": "Berio",
+    "league_id": ""
+  },
+  {
+    "id": 918,
+    "name": "UD Sanse",
+    "league_id": ""
+  },
+  {
+    "id": 919,
+    "name": "",
+    "league_id": ""
+  },
+  {
+    "id": 920,
+    "name": "",
+    "league_id": ""
+  },
+  {
+    "id": 921,
+    "name": "",
+    "league_id": ""
+  },
+  {
+    "id": 922,
+    "name": "",
+    "league_id": ""
+  },
+  {
+    "id": 923,
+    "name": "",
+    "league_id": ""
+  },
+  {
+    "id": 924,
+    "name": "",
+    "league_id": ""
+  },
+  {
+    "id": 925,
+    "name": "",
+    "league_id": ""
+  },
+  {
+    "id": 926,
+    "name": "",
+    "league_id": ""
   }
 ],
   "players": 
-  [
+[
   {
     "id": 1,
     "player": "David Raya",
@@ -6128,7 +6613,7 @@
     "position": "DF",
     "nation": "ENG",
     "age": 19,
-    "shirt": "",
+    "shirt": 12,
     "birth_date": 2007
   },
   {
@@ -6318,7 +6803,7 @@
     "position": "FW",
     "nation": "FRA",
     "age": 25,
-    "shirt": "",
+    "shirt": 34,
     "birth_date": 2001
   },
   {
@@ -7328,7 +7813,7 @@
     "position": "MF",
     "nation": "ENG",
     "age": 23,
-    "shirt": "",
+    "shirt": 42,
     "birth_date": 2003
   },
   {
@@ -7458,7 +7943,7 @@
     "position": "FW",
     "nation": "GER",
     "age": 22,
-    "shirt": "",
+    "shirt": 28,
     "birth_date": 2004
   },
   {
@@ -9718,7 +10203,7 @@
     "position": "FW",
     "nation": "ECU",
     "age": 18,
-    "shirt": "",
+    "shirt": 50,
     "birth_date": 2008
   },
   {
@@ -10090,6 +10575,6152 @@
     "age": 22,
     "shirt": 28,
     "birth_date": 2004
+  },
+  
+  {
+    "id": 10001,
+    "player": "Joan García",
+    "nation": "ESP",
+    "age": 25,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": 42,
+    "recent_team_id": 41,
+    "birth_date": 2001,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10002,
+    "player": "João Cancelo",
+    "nation": "POR",
+    "age": 32,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": "267, 49, 68, 13, 570",
+    "recent_team_id": 41,
+    "birth_date": 1994,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10003,
+    "player": "Alejandro Balde",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": "",
+    "recent_team_id": 41,
+    "birth_date": 2003,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10004,
+    "player": "Brian Fariñas Perez",
+    "nation": "ESP",
+    "age": 20,
+    "position": "MF",
+    "shirt": 4,
+    "previous_team_id": "",
+    "recent_team_id": 41,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10005,
+    "player": "Pau Cubarsí",
+    "nation": "ESP",
+    "age": 19,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "",
+    "recent_team_id": 41,
+    "birth_date": 2007,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10006,
+    "player": "Gavi",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": "",
+    "recent_team_id": 41,
+    "birth_date": 2004,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10007,
+    "player": "Fermín López",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 7,
+    "previous_team_id": "",
+    "recent_team_id": 41,
+    "birth_date": 2003,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10008,
+    "player": "Pedri",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": 174,
+    "recent_team_id": 41,
+    "birth_date": 2003,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10009,
+    "player": "Gabriel Jesus",
+    "nation": "BRA",
+    "age": 29,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "375, 13, 1",
+    "recent_team_id": 41,
+    "birth_date": 1997,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10010,
+    "player": "Lamine Yamal",
+    "nation": "ESP",
+    "age": 19,
+    "position": "FW,MF",
+    "shirt": 10,
+    "previous_team_id": "",
+    "recent_team_id": 41,
+    "birth_date": 2007,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10011,
+    "player": "Raphinha",
+    "nation": "BRA",
+    "age": 29,
+    "position": "FW",
+    "shirt": 11,
+    "previous_team_id": "782, 281, 279, 94, 11 ",
+    "recent_team_id": 41,
+    "birth_date": 1997,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10012,
+    "player": "Xavi Espart",
+    "nation": "ESP",
+    "age": 19,
+    "position": "DF",
+    "shirt": 12,
+    "previous_team_id": "",
+    "recent_team_id": 41,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10013,
+    "player": "Wojciech Szczęsny",
+    "nation": "POL",
+    "age": 36,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "1, 68",
+    "recent_team_id": 41,
+    "birth_date": 1990,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10014,
+    "player": "Karim Adeyemi",
+    "nation": "GER",
+    "age": 24,
+    "position": "MF,FW",
+    "shirt": 14,
+    "previous_team_id": " 812, 304, 24",
+    "recent_team_id": 41,
+    "birth_date": 2002,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10015,
+    "player": "Andreas Christensen",
+    "nation": "DEN",
+    "age": 30,
+    "position": "DF",
+    "shirt": 15,
+    "previous_team_id": 7,
+    "recent_team_id": 41,
+    "birth_date": 1996,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10016,
+    "player": "Rodri",
+    "nation": "ESP",
+    "age": 30,
+    "position": "MF",
+    "shirt": 16,
+    "previous_team_id": "53, 44, 13",
+    "recent_team_id": 41,
+    "birth_date": 1996,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10017,
+    "player": "Anthony Gordon",
+    "nation": "ENG",
+    "age": 25,
+    "position": "FW,MF",
+    "shirt": 17,
+    "previous_team_id": "9, 15",
+    "recent_team_id": 41,
+    "birth_date": 2001,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10018,
+    "player": "Gerard Martín",
+    "nation": "ESP",
+    "age": 24,
+    "position": "DF",
+    "shirt": 18,
+    "previous_team_id": 830,
+    "recent_team_id": 41,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10019,
+    "player": "Dani Olmo",
+    "nation": "ESP",
+    "age": 28,
+    "position": "MF",
+    "shirt": 20,
+    "previous_team_id": "322, 27",
+    "recent_team_id": 41,
+    "birth_date": 1998,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10020,
+    "player": "Frenkie de Jong",
+    "nation": "NED",
+    "age": 29,
+    "position": "DF,MF",
+    "shirt": 21,
+    "previous_team_id": "641, 246",
+    "recent_team_id": 41,
+    "birth_date": 1997,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10021,
+    "player": "Marc Bernal",
+    "nation": "ESP",
+    "age": 19,
+    "position": "MF",
+    "shirt": 22,
+    "previous_team_id": "–",
+    "recent_team_id": 41,
+    "birth_date": 2007,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10022,
+    "player": "Jules Koundé",
+    "nation": "FRA",
+    "age": 27,
+    "position": "DF",
+    "shirt": 23,
+    "previous_team_id": "749, 39",
+    "recent_team_id": 41,
+    "birth_date": 1999,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10023,
+    "player": "Eric García",
+    "nation": "ESP",
+    "age": 25,
+    "position": "DF",
+    "shirt": 24,
+    "previous_team_id": 13,
+    "recent_team_id": 41,
+    "birth_date": 2001,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10024,
+    "player": "Dominik Livaković",
+    "nation": "CRO",
+    "age": 31,
+    "position": "GK",
+    "shirt": 25,
+    "previous_team_id": "831,322,488",
+    "recent_team_id": 41,
+    "birth_date": 1995,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10025,
+    "player": "Hamza Abdelkarim",
+    "nation": "EGY",
+    "age": 18,
+    "position": "FW",
+    "shirt": 29,
+    "previous_team_id": 832,
+    "recent_team_id": 41,
+    "birth_date": 2008,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10026,
+    "player": "Jan Oblak",
+    "nation": "SVN",
+    "age": 33,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "833, 267",
+    "recent_team_id": 44,
+    "birth_date": 1993,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10027,
+    "player": "Ademola Lookman",
+    "nation": "NGA",
+    "age": 29,
+    "position": "FW,MF",
+    "shirt": 11,
+    "previous_team_id": "100, 9, 27, 59",
+    "recent_team_id": 44,
+    "birth_date": 1997,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10028,
+    "player": "Álex Grimaldo",
+    "nation": "ESP",
+    "age": 31,
+    "position": "DF,MF",
+    "shirt": 22,
+    "previous_team_id": "267, 22",
+    "recent_team_id": 44,
+    "birth_date": 1995,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10029,
+    "player": "Dávid Hancko",
+    "nation": "SVK",
+    "age": 28,
+    "position": "DF",
+    "shirt": 17,
+    "previous_team_id": "423, 64, 635, 249",
+    "recent_team_id": 44,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10030,
+    "player": "Lee Kang-in",
+    "nation": "KOR",
+    "age": 25,
+    "position": "FW,MF",
+    "shirt": 7,
+    "previous_team_id": "49, 48, 92",
+    "recent_team_id": 44,
+    "birth_date": 2001,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10031,
+    "player": "Giuliano Simeone",
+    "nation": "ARG",
+    "age": 23,
+    "position": "MF",
+    "shirt": 20,
+    "previous_team_id": "",
+    "recent_team_id": 44,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10032,
+    "player": "Marcos Llorente",
+    "nation": "ESP",
+    "age": 31,
+    "position": "DF,MF",
+    "shirt": 14,
+    "previous_team_id": 43,
+    "recent_team_id": 44,
+    "birth_date": 1995,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10033,
+    "player": "Marc Pubill",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 18,
+    "previous_team_id": "47, 181",
+    "recent_team_id": 44,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10034,
+    "player": "Álex Baena",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF,FW",
+    "shirt": 10,
+    "previous_team_id": 53,
+    "recent_team_id": 44,
+    "birth_date": 2001,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10035,
+    "player": "Morten Hjulmand",
+    "nation": "DEN",
+    "age": 27,
+    "position": "MF",
+    "shirt": 23,
+    "previous_team_id": "834, 70, 279",
+    "recent_team_id": 44,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10036,
+    "player": "Pablo Barrios",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": "",
+    "recent_team_id": 44,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10037,
+    "player": "Cristian Romero",
+    "nation": "ARG",
+    "age": 28,
+    "position": "DF",
+    "shirt": 21,
+    "previous_team_id": "368, 65, 68, 59, 18",
+    "recent_team_id": 44,
+    "birth_date": 1998,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10038,
+    "player": "Koke",
+    "nation": "ESP",
+    "age": 34,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": "",
+    "recent_team_id": 44,
+    "birth_date": 1992,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10039,
+    "player": "Robin Le Normand",
+    "nation": "ESP",
+    "age": 29,
+    "position": "DF",
+    "shirt": 24,
+    "previous_team_id": 46,
+    "recent_team_id": 44,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10040,
+    "player": "Jonathan David",
+    "nation": "CAN",
+    "age": 26,
+    "position": "FW",
+    "shirt": 15,
+    "previous_team_id": "289, 87, 68",
+    "recent_team_id": 44,
+    "birth_date": 2000,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10041,
+    "player": "Johnny Cardoso",
+    "nation": "USA",
+    "age": 25,
+    "position": "MF",
+    "shirt": 5,
+    "previous_team_id": "377, 45",
+    "recent_team_id": 44,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10042,
+    "player": "Rodrigo Mendoza",
+    "nation": "ESP",
+    "age": 21,
+    "position": "MF",
+    "shirt": 4,
+    "previous_team_id": 52,
+    "recent_team_id": 44,
+    "birth_date": 2005,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10043,
+    "player": "Daniel Martínez",
+    "nation": "ESP",
+    "age": 22,
+    "position": "DF",
+    "shirt": 30,
+    "previous_team_id": "",
+    "recent_team_id": 44,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10044,
+    "player": "Julián Álvarez",
+    "nation": "ARG",
+    "age": 26,
+    "position": "FW",
+    "shirt": 19,
+    "previous_team_id": "349, 13",
+    "recent_team_id": 44,
+    "birth_date": 2000,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10045,
+    "player": "Arnau Ortiz",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF",
+    "shirt": 16,
+    "previous_team_id": "835,57, 836",
+    "recent_team_id": 44,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10046,
+    "player": "Alexander Sørloth",
+    "nation": "NOR",
+    "age": 30,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "695, 252, 462, 8, 27, 46, 53",
+    "recent_team_id": 44,
+    "birth_date": 1996,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10047,
+    "player": "Miguel Cubo",
+    "nation": "ESP",
+    "age": 18,
+    "position": "FW",
+    "shirt": 61,
+    "previous_team_id": "",
+    "recent_team_id": 44,
+    "birth_date": 2008,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10048,
+    "player": "Salvi Esquivel",
+    "nation": "ESP",
+    "age": 21,
+    "position": "GK",
+    "shirt": 25,
+    "previous_team_id": "",
+    "recent_team_id": 44,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10049,
+    "player": "Juan Musso",
+    "nation": "ARG",
+    "age": 32,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "350, 78, 59",
+    "recent_team_id": 44,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10050,
+    "player": "Obed Vargas",
+    "nation": "MEX",
+    "age": 21,
+    "position": "MF",
+    "shirt": 3,
+    "previous_team_id": 543,
+    "recent_team_id": 44,
+    "birth_date": 2005,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10051,
+    "player": "Thibaut Courtois",
+    "nation": "BEL",
+    "age": 34,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "288, 7",
+    "recent_team_id": 43,
+    "birth_date": 1992,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10052,
+    "player": "Kylian Mbappé",
+    "nation": "FRA",
+    "age": 27,
+    "position": "FW",
+    "shirt": 10,
+    "previous_team_id": "81, 92",
+    "recent_team_id": 43,
+    "birth_date": 1999,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10053,
+    "player": "Federico Valverde",
+    "nation": "URU",
+    "age": 28,
+    "position": "MF,DF",
+    "shirt": 8,
+    "previous_team_id": 837,
+    "recent_team_id": 43,
+    "birth_date": 1998,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10054,
+    "player": "Ibrahima Konaté",
+    "nation": "FRA",
+    "age": 27,
+    "position": "DF",
+    "shirt": 16,
+    "previous_team_id": "646, 27, 12",
+    "recent_team_id": 43,
+    "birth_date": 1999,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10055,
+    "player": "Jude Bellingham",
+    "nation": "ENG",
+    "age": 23,
+    "position": "MF",
+    "shirt": 5,
+    "previous_team_id": "97, 24",
+    "recent_team_id": 43,
+    "birth_date": 2003,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10056,
+    "player": "Dean Huijsen",
+    "nation": "ESP",
+    "age": 21,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": "68, 3",
+    "recent_team_id": 43,
+    "birth_date": 2005,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10057,
+    "player": "Vinicius Júnior",
+    "nation": "BRA",
+    "age": 26,
+    "position": "FW",
+    "shirt": 7,
+    "previous_team_id": 374,
+    "recent_team_id": 43,
+    "birth_date": 2000,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10058,
+    "player": "Arda Güler",
+    "nation": "TUR",
+    "age": 21,
+    "position": "MF",
+    "shirt": 15,
+    "previous_team_id": 488,
+    "recent_team_id": 43,
+    "birth_date": 2005,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10059,
+    "player": "Marc Cucurella",
+    "nation": "ESP",
+    "age": 28,
+    "position": "DF",
+    "shirt": 17,
+    "previous_team_id": "41, 185, 58, 5, 7",
+    "recent_team_id": 43,
+    "birth_date": 1998,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10060,
+    "player": "Denzel Dumfries",
+    "nation": "NED",
+    "age": 30,
+    "position": "DF",
+    "shirt": 24,
+    "previous_team_id": "259, 253, 258, 67",
+    "recent_team_id": 43,
+    "birth_date": 1996,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10061,
+    "player": "Yan Diomandé",
+    "nation": "CIV",
+    "age": 19,
+    "position": "MF",
+    "shirt": 25,
+    "previous_team_id": "188, 27",
+    "recent_team_id": 43,
+    "birth_date": 2007,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10062,
+    "player": "Aurélien Tchouaméni",
+    "nation": "FRA",
+    "age": 26,
+    "position": "MF",
+    "shirt": 14,
+    "previous_team_id": "749, 81",
+    "recent_team_id": 43,
+    "birth_date": 2000,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10063,
+    "player": "Álvaro Carreras",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 22,
+    "previous_team_id": 267,
+    "recent_team_id": 43,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10064,
+    "player": "Antonio Rüdiger",
+    "nation": "GER",
+    "age": 33,
+    "position": "DF",
+    "shirt": 23,
+    "previous_team_id": "29, 75, 7",
+    "recent_team_id": 43,
+    "birth_date": 1993,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10065,
+    "player": "Bernardo Silva",
+    "nation": "POR",
+    "age": 32,
+    "position": "MF",
+    "shirt": 20,
+    "previous_team_id": "267, 81, 13",
+    "recent_team_id": 43,
+    "birth_date": 1994,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10066,
+    "player": "Trent Alexander-Arnold",
+    "nation": "ENG",
+    "age": 28,
+    "position": "DF",
+    "shirt": 12,
+    "previous_team_id": 12,
+    "recent_team_id": 43,
+    "birth_date": 1998,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10067,
+    "player": "Eduardo Camavinga",
+    "nation": "FRA",
+    "age": 23,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": 94,
+    "recent_team_id": 43,
+    "birth_date": 2003,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10068,
+    "player": "Brahim Díaz",
+    "nation": "MAR",
+    "age": 27,
+    "position": "MF",
+    "shirt": 21,
+    "previous_team_id": 13,
+    "recent_team_id": 43,
+    "birth_date": 1999,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10069,
+    "player": "Endrick",
+    "nation": "BRA",
+    "age": 20,
+    "position": "MF",
+    "shirt": 9,
+    "previous_team_id": 375,
+    "recent_team_id": 43,
+    "birth_date": 2006,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10070,
+    "player": "Carlos Espí",
+    "nation": "ESP",
+    "age": 21,
+    "position": "FW",
+    "shirt": 19,
+    "previous_team_id": 47,
+    "recent_team_id": 43,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10071,
+    "player": "Éder Militão",
+    "nation": "BRA",
+    "age": 28,
+    "position": "DF,MF",
+    "shirt": 3,
+    "previous_team_id": "380, 275",
+    "recent_team_id": 43,
+    "birth_date": 1998,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10072,
+    "player": "Raúl Asencio",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": "",
+    "recent_team_id": 43,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10073,
+    "player": "Andriy Lunin",
+    "nation": "UKR",
+    "age": 27,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": 432,
+    "recent_team_id": 43,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10074,
+    "player": "Álvaro Vallés",
+    "nation": "ESP",
+    "age": 29,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": 174,
+    "recent_team_id": 45,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10075,
+    "player": "Héctor Bellerín",
+    "nation": "ESP",
+    "age": 31,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": "1, 41, 279",
+    "recent_team_id": 45,
+    "birth_date": 1995,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10076,
+    "player": "Fran García",
+    "nation": "ESP",
+    "age": 27,
+    "position": "DF",
+    "shirt": 11,
+    "previous_team_id": "55, 43",
+    "recent_team_id": 45,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10077,
+    "player": "Natan",
+    "nation": "BRA",
+    "age": 25,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": "374, 838, 72",
+    "recent_team_id": 45,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10078,
+    "player": "Pablo Fornals",
+    "nation": "ESP",
+    "age": 30,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": "189, 53, 19",
+    "recent_team_id": 45,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10079,
+    "player": "Cucho",
+    "nation": "COL",
+    "age": 27,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "839, 118, 524",
+    "recent_team_id": 45,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10080,
+    "player": "Antony",
+    "nation": "BRA",
+    "age": 26,
+    "position": "MF,FW",
+    "shirt": 7,
+    "previous_team_id": "380, 246, 14",
+    "recent_team_id": 45,
+    "birth_date": 2000,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10081,
+    "player": "Marc Roca",
+    "nation": "ESP",
+    "age": 29,
+    "position": "MF",
+    "shirt": 21,
+    "previous_team_id": "42, 21, 11",
+    "recent_team_id": 45,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10082,
+    "player": "Facundo Bernal",
+    "nation": "URU",
+    "age": 23,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": "840, 382",
+    "recent_team_id": 45,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10083,
+    "player": "Abde Ezzalzouli",
+    "nation": "MAR",
+    "age": 24,
+    "position": "MF,FW",
+    "shirt": 10,
+    "previous_team_id": 41,
+    "recent_team_id": 45,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10084,
+    "player": "Rodrigo Riquelme",
+    "nation": "ESP",
+    "age": 26,
+    "position": "MF",
+    "shirt": 17,
+    "previous_team_id": 44,
+    "recent_team_id": 45,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10085,
+    "player": "Isco",
+    "nation": "ESP",
+    "age": 34,
+    "position": "MF",
+    "shirt": 22,
+    "previous_team_id": "49, 189, 43, 39",
+    "recent_team_id": 45,
+    "birth_date": 1992,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10086,
+    "player": "Marc Bartra",
+    "nation": "ESP",
+    "age": 35,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "41, 24, 45, 499",
+    "recent_team_id": 45,
+    "birth_date": 1991,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10087,
+    "player": "Diego Llorente",
+    "nation": "ESP",
+    "age": 33,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": "43, 46, 11",
+    "recent_team_id": 45,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10088,
+    "player": "Nelson Deossa",
+    "nation": "COL",
+    "age": 26,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "645, 712",
+    "recent_team_id": 45,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10089,
+    "player": "Valentín Gómez",
+    "nation": "ARG",
+    "age": 23,
+    "position": "DF",
+    "shirt": 16,
+    "previous_team_id": 354,
+    "recent_team_id": 45,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10090,
+    "player": "Troy Parrott",
+    "nation": "IRL",
+    "age": 24,
+    "position": "FW",
+    "shirt": 19,
+    "previous_team_id": "18, 247",
+    "recent_team_id": 45,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10091,
+    "player": "Junior Firpo",
+    "nation": "DOM",
+    "age": 30,
+    "position": "DF",
+    "shirt": 23,
+    "previous_team_id": "45, 41, 11",
+    "recent_team_id": 45,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10092,
+    "player": "Ángel Ortiz",
+    "nation": "ESP",
+    "age": 22,
+    "position": "DF",
+    "shirt": 12,
+    "previous_team_id": "",
+    "recent_team_id": 45,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10093,
+    "player": "Dani Ceballos",
+    "nation": "ESP",
+    "age": 30,
+    "position": "MF",
+    "shirt": 25,
+    "previous_team_id": "45, 43",
+    "recent_team_id": 45,
+    "birth_date": 1996,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10094,
+    "player": "Giovani Lo Celso",
+    "nation": "ARG",
+    "age": 30,
+    "position": "MF",
+    "shirt": 20,
+    "previous_team_id": "357, 92, 45, 18",
+    "recent_team_id": 45,
+    "birth_date": 1996,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10095,
+    "player": "Álvaro Fidalgo",
+    "nation": "MEX",
+    "age": 29,
+    "position": "MF",
+    "shirt": 15,
+    "previous_team_id": 703,
+    "recent_team_id": 45,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10096,
+    "player": "Diego Conde",
+    "nation": "ESP",
+    "age": 27,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "188, 53",
+    "recent_team_id": 45,
+    "birth_date": 1999,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10097,
+    "player": "Iker Losada",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF",
+    "shirt": 14,
+    "previous_team_id": 54,
+    "recent_team_id": 45,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10098,
+    "player": "Álex Remiro",
+    "nation": "ESP",
+    "age": 31,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": 40,
+    "recent_team_id": 46,
+    "birth_date": 1995,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10099,
+    "player": "Sergio Gómez",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF",
+    "shirt": 17,
+    "previous_team_id": "24, 282, 13",
+    "recent_team_id": 46,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10100,
+    "player": "Luka Sučić",
+    "nation": "CRO",
+    "age": 24,
+    "position": "MF,FW",
+    "shirt": 24,
+    "previous_team_id": 304,
+    "recent_team_id": 46,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10101,
+    "player": "Jon Martín",
+    "nation": "ESP",
+    "age": 20,
+    "position": "DF",
+    "shirt": 6,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 2006,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10102,
+    "player": "Carlos Soler",
+    "nation": "ESP",
+    "age": 29,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "49, 92",
+    "recent_team_id": 46,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10103,
+    "player": "Mikel Oyarzabal",
+    "nation": "ESP",
+    "age": 29,
+    "position": "FW,MF",
+    "shirt": 10,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 1997,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10104,
+    "player": "Jon Aramburu",
+    "nation": "VEN",
+    "age": 24,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": 841,
+    "recent_team_id": 46,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10105,
+    "player": "Yangel Herrera",
+    "nation": "VEN",
+    "age": 28,
+    "position": "MF",
+    "shirt": 21,
+    "previous_team_id": "842, 13, 57",
+    "recent_team_id": 46,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10106,
+    "player": "Ander Barrenetxea",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF",
+    "shirt": 7,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10107,
+    "player": "Igor Zubeldia",
+    "nation": "ESP",
+    "age": 29,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10108,
+    "player": "Orri Steinn Óskarsson",
+    "nation": "ISL",
+    "age": 22,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "843, 460",
+    "recent_team_id": 46,
+    "birth_date": 2004,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10109,
+    "player": "Gonçalo Guedes",
+    "nation": "POR",
+    "age": 29,
+    "position": "MF",
+    "shirt": 11,
+    "previous_team_id": "267, 92, 49, 20",
+    "recent_team_id": 46,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10110,
+    "player": "Mamadou Sarr",
+    "nation": "SEN",
+    "age": 21,
+    "position": "DF",
+    "shirt": 19,
+    "previous_team_id": "89, 95, 7",
+    "recent_team_id": 46,
+    "birth_date": 2005,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10111,
+    "player": "Takefusa Kubo",
+    "nation": "JPN",
+    "age": 25,
+    "position": "MF",
+    "shirt": 14,
+    "previous_team_id": "590, 43",
+    "recent_team_id": 46,
+    "birth_date": 2001,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10112,
+    "player": "Job Ochieng’",
+    "nation": "KEN",
+    "age": 23,
+    "position": "MF",
+    "shirt": 12,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10113,
+    "player": "Beñat Turrientes",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10114,
+    "player": "Jon Gorrotxategi",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF",
+    "shirt": 4,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10115,
+    "player": "Aihen Muñoz",
+    "nation": "ESP",
+    "age": 29,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10116,
+    "player": "Unai Marrero",
+    "nation": "ESP",
+    "age": 25,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10117,
+    "player": "Héctor Fort",
+    "nation": "ESP",
+    "age": 20,
+    "position": "DF",
+    "shirt": 22,
+    "previous_team_id": 41,
+    "recent_team_id": 46,
+    "birth_date": 2006,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10118,
+    "player": "Arsen Zakharyan",
+    "nation": "RUS",
+    "age": 23,
+    "position": "FW",
+    "shirt": 23,
+    "previous_team_id": 445,
+    "recent_team_id": 46,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10119,
+    "player": "Pablo Marín",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 15,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10120,
+    "player": "Alex Marchal",
+    "nation": "ESP",
+    "age": 19,
+    "position": "MF",
+    "shirt": 29,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10121,
+    "player": "Jon Pacheco",
+    "nation": "ESP",
+    "age": 25,
+    "position": "DF",
+    "shirt": 16,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10122,
+    "player": "Ibai Aguirre",
+    "nation": "ESP",
+    "age": 19,
+    "position": "MF",
+    "shirt": 26,
+    "previous_team_id": "",
+    "recent_team_id": 46,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10123,
+    "player": "Álvaro Odriozola",
+    "nation": "ESP",
+    "age": 30,
+    "position": "DF",
+    "shirt": 20,
+    "previous_team_id": "46, 43",
+    "recent_team_id": 46,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10124,
+    "player": "Lucien Agoume",
+    "nation": "FRA",
+    "age": 24,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": "646, 67",
+    "recent_team_id": 39,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10125,
+    "player": "Gabriel Suazo",
+    "nation": "CHI",
+    "age": 29,
+    "position": "DF",
+    "shirt": 17,
+    "previous_team_id": "844, 96",
+    "recent_team_id": 39,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10126,
+    "player": "Odysseas Vlachodimos",
+    "nation": "GRE",
+    "age": 32,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "616, 267, 16, 15",
+    "recent_team_id": 39,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10127,
+    "player": "Iglesias",
+    "nation": "ESP",
+    "age": 28,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": 58,
+    "recent_team_id": 39,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10128,
+    "player": "Miguel Ángel Sierra",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF,FW",
+    "shirt": 30,
+    "previous_team_id": "",
+    "recent_team_id": 39,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10129,
+    "player": "Castrin",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "",
+    "recent_team_id": 39,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10130,
+    "player": "Kike Salas",
+    "nation": "ESP",
+    "age": 24,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": "",
+    "recent_team_id": 39,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10131,
+    "player": "Robbie Ure",
+    "nation": "SCO",
+    "age": 22,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "476, 560",
+    "recent_team_id": 39,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10132,
+    "player": "Youssouf Fofana",
+    "nation": "FRA",
+    "age": 27,
+    "position": "MF",
+    "shirt": 24,
+    "previous_team_id": "95, 81, 71",
+    "recent_team_id": 39,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10133,
+    "player": "Félix Correia",
+    "nation": "POR",
+    "age": 25,
+    "position": "MF",
+    "shirt": 20,
+    "previous_team_id": "272, 87",
+    "recent_team_id": 39,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10134,
+    "player": "Jon Guridi",
+    "nation": "ESP",
+    "age": 31,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "46, 51",
+    "recent_team_id": 39,
+    "birth_date": 1995,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10135,
+    "player": "Arouna Sangante",
+    "nation": "SEN",
+    "age": 24,
+    "position": "DF",
+    "shirt": 12,
+    "previous_team_id": 86,
+    "recent_team_id": 39,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10136,
+    "player": "Giorgi Kochorashvili",
+    "nation": "GEO",
+    "age": 27,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": "724, 47, 279",
+    "recent_team_id": 39,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10137,
+    "player": "Peque",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF",
+    "shirt": 10,
+    "previous_team_id": 169,
+    "recent_team_id": 39,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10138,
+    "player": "Isaac Romero",
+    "nation": "ESP",
+    "age": 26,
+    "position": "MF,FW",
+    "shirt": 16,
+    "previous_team_id": "",
+    "recent_team_id": 39,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10139,
+    "player": "Lucas Stassin",
+    "nation": "BEL",
+    "age": 21,
+    "position": "FW",
+    "shirt": 19,
+    "previous_team_id": "296, 244",
+    "recent_team_id": 39,
+    "birth_date": 2005,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10140,
+    "player": "Chidera Ejuke",
+    "nation": "NGA",
+    "age": 28,
+    "position": "FW",
+    "shirt": 21,
+    "previous_team_id": "701, 253, 443",
+    "recent_team_id": 39,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10141,
+    "player": "Julio Díaz",
+    "nation": "ESP",
+    "age": 21,
+    "position": "MF",
+    "shirt": 3,
+    "previous_team_id": 44,
+    "recent_team_id": 39,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10142,
+    "player": "Nicolás Guillén Peguero",
+    "nation": "ESP",
+    "age": 18,
+    "position": "MF",
+    "shirt": 27,
+    "previous_team_id": "",
+    "recent_team_id": 39,
+    "birth_date": 2008,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10143,
+    "player": "Ruben Vargas",
+    "nation": "SUI",
+    "age": 28,
+    "position": "MF",
+    "shirt": 11,
+    "previous_team_id": "336, 32",
+    "recent_team_id": 39,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10144,
+    "player": "Carmona",
+    "nation": "ESP",
+    "age": 24,
+    "position": "DF,MF",
+    "shirt": 22,
+    "previous_team_id": "",
+    "recent_team_id": 39,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10145,
+    "player": "Alfon",
+    "nation": "ESP",
+    "age": 27,
+    "position": "FW",
+    "shirt": 7,
+    "previous_team_id": "54, 53",
+    "recent_team_id": 39,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10146,
+    "player": "Manu Bueno",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF",
+    "shirt": 14,
+    "previous_team_id": "",
+    "recent_team_id": 39,
+    "birth_date": 2004,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10147,
+    "player": "Fran",
+    "nation": "ESP",
+    "age": 21,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": 43,
+    "recent_team_id": 39,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10148,
+    "player": "Marcão",
+    "nation": "BRA",
+    "age": 30,
+    "position": "DF",
+    "shirt": 23,
+    "previous_team_id": "782, 845, 489",
+    "recent_team_id": 39,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10149,
+    "player": "Rafa",
+    "nation": "ESP",
+    "age": 23,
+    "position": "GK",
+    "shirt": 33,
+    "previous_team_id": "",
+    "recent_team_id": 39,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10150,
+    "player": "Antonio Sivera",
+    "nation": "ESP",
+    "age": 30,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": 49,
+    "recent_team_id": 51,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10151,
+    "player": "Nahuel Tenaglia",
+    "nation": "ARG",
+    "age": 30,
+    "position": "DF",
+    "shirt": 14,
+    "previous_team_id": 781,
+    "recent_team_id": 51,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10152,
+    "player": "Pablo Ibáñez",
+    "nation": "ESP",
+    "age": 28,
+    "position": "MF",
+    "shirt": 19,
+    "previous_team_id": 50,
+    "recent_team_id": 51,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10153,
+    "player": "Abde Rebbach",
+    "nation": "ALG",
+    "age": 28,
+    "position": "MF,DF",
+    "shirt": 21,
+    "previous_team_id": "",
+    "recent_team_id": 51,
+    "birth_date": 1998,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10154,
+    "player": "Ville Koski",
+    "nation": "FIN",
+    "age": 24,
+    "position": "DF",
+    "shirt": 16,
+    "previous_team_id": 325,
+    "recent_team_id": 51,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10155,
+    "player": "Antonio Blanco",
+    "nation": "ESP",
+    "age": 26,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": 43,
+    "recent_team_id": 51,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10156,
+    "player": "Lucas Boyé",
+    "nation": "ARG",
+    "age": 30,
+    "position": "FW",
+    "shirt": 15,
+    "previous_team_id": "349, 77, 52, 186",
+    "recent_team_id": 51,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10157,
+    "player": "Jonny Castro",
+    "nation": "ESP",
+    "age": 32,
+    "position": "DF",
+    "shirt": 17,
+    "previous_team_id": "54, 44, 20, 619 ",
+    "recent_team_id": 51,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10158,
+    "player": "Ángel Pérez",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF,DF",
+    "shirt": 7,
+    "previous_team_id": "",
+    "recent_team_id": 51,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10159,
+    "player": "Toni Martínez",
+    "nation": "ESP",
+    "age": 29,
+    "position": "FW",
+    "shirt": 11,
+    "previous_team_id": "19, 271, 275",
+    "recent_team_id": 51,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10160,
+    "player": "Nicolás Valentini",
+    "nation": "ARG",
+    "age": 25,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": "348, 64",
+    "recent_team_id": 51,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10161,
+    "player": "Mariano",
+    "nation": "DOM",
+    "age": 33,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "43, 89, 39, 181 ",
+    "recent_team_id": 51,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10162,
+    "player": "Denis Suárez",
+    "nation": "ESP",
+    "age": 32,
+    "position": "MF",
+    "shirt": 4,
+    "previous_team_id": "13, 41, 53, 54",
+    "recent_team_id": 51,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10163,
+    "player": "Carles Aleñá",
+    "nation": "ESP",
+    "age": 28,
+    "position": "MF",
+    "shirt": 10,
+    "previous_team_id": "41, 58",
+    "recent_team_id": 51,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10164,
+    "player": "Mikel Rodríguez",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "",
+    "recent_team_id": 51,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10165,
+    "player": "Carlos Protesoni",
+    "nation": "URU",
+    "age": 28,
+    "position": "MF",
+    "shirt": 23,
+    "previous_team_id": 846,
+    "recent_team_id": 51,
+    "birth_date": 1998,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10166,
+    "player": "Ander Guevara",
+    "nation": "ESP",
+    "age": 29,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": 46,
+    "recent_team_id": 51,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10167,
+    "player": "Aitor Mañas",
+    "nation": "ESP",
+    "age": 23,
+    "position": "FW",
+    "shirt": 20,
+    "previous_team_id": "",
+    "recent_team_id": 51,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10168,
+    "player": "Youssef Lekhedim",
+    "nation": "ESP",
+    "age": 21,
+    "position": "MF",
+    "shirt": 3,
+    "previous_team_id": "",
+    "recent_team_id": 51,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10169,
+    "player": "Hugo Novoa",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF,MF",
+    "shirt": 12,
+    "previous_team_id": 27,
+    "recent_team_id": 51,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10170,
+    "player": "Miguel Rodríguez",
+    "nation": "ESP",
+    "age": 23,
+    "position": "FW",
+    "shirt": 22,
+    "previous_team_id": "54 , 262",
+    "recent_team_id": 51,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10171,
+    "player": "Moussa Diarra",
+    "nation": "MLI",
+    "age": 25,
+    "position": "DF",
+    "shirt": 24,
+    "previous_team_id": 96,
+    "recent_team_id": 51,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10172,
+    "player": "Adrian Rodríguez",
+    "nation": "ESP",
+    "age": 25,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "",
+    "recent_team_id": 51,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10173,
+    "player": "Jesús Owono",
+    "nation": "EQG",
+    "age": 25,
+    "position": "GK",
+    "shirt": 25,
+    "previous_team_id": "",
+    "recent_team_id": 51,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10174,
+    "player": "Facundo Garcés",
+    "nation": "ARG",
+    "age": 27,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": 361,
+    "recent_team_id": 51,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10175,
+    "player": "Ionuț Radu",
+    "nation": "ROU",
+    "age": 29,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "67, 210",
+    "recent_team_id": 54,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10176,
+    "player": "Yoel Lago",
+    "nation": "ESP",
+    "age": 22,
+    "position": "DF",
+    "shirt": 18,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10177,
+    "player": "Ilaix Moriba",
+    "nation": "GUI",
+    "age": 23,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": "41, 27",
+    "recent_team_id": 54,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10178,
+    "player": "Ferran Jutglà",
+    "nation": "ESP",
+    "age": 27,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "41, 284",
+    "recent_team_id": 54,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10179,
+    "player": "Miguel Román",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10180,
+    "player": "Marcos Alonso",
+    "nation": "ESP",
+    "age": 35,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": "43, 124, 64, 7, 41",
+    "recent_team_id": 54,
+    "birth_date": 1991,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10181,
+    "player": "Sergio Carreira",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10182,
+    "player": "Javi Rueda",
+    "nation": "ESP",
+    "age": 24,
+    "position": "DF",
+    "shirt": 17,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10183,
+    "player": "Hugo Álvarez",
+    "nation": "ESP",
+    "age": 23,
+    "position": "FW,MF",
+    "shirt": 23,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10184,
+    "player": "Williot Swedberg",
+    "nation": "SWE",
+    "age": 22,
+    "position": "FW",
+    "shirt": 19,
+    "previous_team_id": 554,
+    "recent_team_id": 54,
+    "birth_date": 2004,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10185,
+    "player": "Álvaro Núñez",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF,MF",
+    "shirt": 15,
+    "previous_team_id": 52,
+    "recent_team_id": 54,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10186,
+    "player": "Javi Rodríguez",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 20,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10187,
+    "player": "Javi Galán",
+    "nation": "ESP",
+    "age": 31,
+    "position": "DF",
+    "shirt": 22,
+    "previous_team_id": "175, 187, 54, 44, 50",
+    "recent_team_id": 54,
+    "birth_date": 1995,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10188,
+    "player": "Hugo González",
+    "nation": "ESP",
+    "age": 23,
+    "position": "FW",
+    "shirt": 16,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10189,
+    "player": "Pablo Durán",
+    "nation": "ESP",
+    "age": 25,
+    "position": "FW",
+    "shirt": 11,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10190,
+    "player": "Aleix Febas",
+    "nation": "ESP",
+    "age": 30,
+    "position": "MF",
+    "shirt": 14,
+    "previous_team_id": "48, 189, 52",
+    "recent_team_id": 54,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10191,
+    "player": "Sebastián Cáceres",
+    "nation": "URU",
+    "age": 27,
+    "position": "DF",
+    "shirt": 21,
+    "previous_team_id": "847, 703",
+    "recent_team_id": 54,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10192,
+    "player": "Iago Aspas",
+    "nation": "ESP",
+    "age": 39,
+    "position": "FW",
+    "shirt": 10,
+    "previous_team_id": "54, 12, 39",
+    "recent_team_id": 54,
+    "birth_date": 1987,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10193,
+    "player": "Carl Starfelt",
+    "nation": "SWE",
+    "age": 31,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": "555, 557, 451, 471",
+    "recent_team_id": 54,
+    "birth_date": 1995,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10194,
+    "player": "Jones El-Abdellaoui",
+    "nation": "MAR",
+    "age": 20,
+    "position": "MF,FW",
+    "shirt": 39,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10195,
+    "player": "Couhaib Driouech",
+    "nation": "MAR",
+    "age": 24,
+    "position": "FW",
+    "shirt": 24,
+    "previous_team_id": "253, 248, 258",
+    "recent_team_id": 54,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  
+  {
+    "id": 10197,
+    "player": "Andrés Antañón",
+    "nation": "ESP",
+    "age": 19,
+    "position": "FW",
+    "shirt": 28,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10198,
+    "player": "Abdoulaye Faye",
+    "nation": "SEN",
+    "age": 22,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": 22,
+    "recent_team_id": 54,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10199,
+    "player": "Borja Iglesias",
+    "nation": "ESP",
+    "age": 33,
+    "position": "FW",
+    "shirt": 7,
+    "previous_team_id": "42, 45",
+    "recent_team_id": 54,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10200,
+    "player": "Iván Villar",
+    "nation": "ESP",
+    "age": 29,
+    "position": "GK",
+    "shirt": 25,
+    "previous_team_id": "",
+    "recent_team_id": 54,
+    "birth_date": 1997,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10201,
+    "player": "Altay Bayındır",
+    "nation": "TUR",
+    "age": 28,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "731, 488, 14",
+    "recent_team_id": 54,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10202,
+    "player": "Leo Román",
+    "nation": "ESP",
+    "age": 26,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": 48,
+    "recent_team_id": 184,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10203,
+    "player": "Giacomo Quagliata",
+    "nation": "ITA",
+    "age": 26,
+    "position": "DF",
+    "shirt": 12,
+    "previous_team_id": "254, 63 ",
+    "recent_team_id": 184,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10204,
+    "player": "Mario Soriano",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF",
+    "shirt": 21,
+    "previous_team_id": "",
+    "recent_team_id": 184,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10205,
+    "player": "Bil Nsongo",
+    "nation": "CMR",
+    "age": 22,
+    "position": "FW,MF",
+    "shirt": 32,
+    "previous_team_id": "",
+    "recent_team_id": 184,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10206,
+    "player": "Ximo Navarro",
+    "nation": "ESP",
+    "age": 36,
+    "position": "DF",
+    "shirt": 23,
+    "previous_team_id": "174, 51",
+    "recent_team_id": 184,
+    "birth_date": 1990,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10207,
+    "player": "Lorenzo Amatucci",
+    "nation": "ITA",
+    "age": 22,
+    "position": "MF",
+    "shirt": 16,
+    "previous_team_id": 64,
+    "recent_team_id": 184,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10208,
+    "player": "José María Giménez",
+    "nation": "URU",
+    "age": 31,
+    "position": "DF",
+    "shirt": 20,
+    "previous_team_id": "848 , 44",
+    "recent_team_id": 184,
+    "birth_date": 1995,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10209,
+    "player": "Luismi",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF",
+    "shirt": 19,
+    "previous_team_id": "",
+    "recent_team_id": 184,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10210,
+    "player": "Pierre-Emerick Aubameyang",
+    "nation": "GAB",
+    "age": 37,
+    "position": "FW",
+    "shirt": 7,
+    "previous_team_id": "244, 24, 1, 41, 7, 90, 577",
+    "recent_team_id": 184,
+    "birth_date": 1989,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10211,
+    "player": "Bright Ede",
+    "nation": "POL",
+    "age": 19,
+    "position": "DF",
+    "shirt": 22,
+    "previous_team_id": 404,
+    "recent_team_id": 184,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10212,
+    "player": "Lucas Noubi",
+    "nation": "BEL",
+    "age": 21,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": 294,
+    "recent_team_id": 184,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10213,
+    "player": "Riki Rodríguez",
+    "nation": "ESP",
+    "age": 29,
+    "position": "MF",
+    "shirt": 14,
+    "previous_team_id": "850, 180 ",
+    "recent_team_id": 184,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10214,
+    "player": "Yeremay Hernández",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF,FW",
+    "shirt": 10,
+    "previous_team_id": "",
+    "recent_team_id": 184,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10215,
+    "player": "Adrià Altimira",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF,DF",
+    "shirt": 2,
+    "previous_team_id": "326, 851, 179, 53 ",
+    "recent_team_id": 184,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10216,
+    "player": "Diego Villares",
+    "nation": "ESP",
+    "age": 30,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": 852,
+    "recent_team_id": 184,
+    "birth_date": 1996,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10217,
+    "player": "Miguel Loureiro",
+    "nation": "ESP",
+    "age": 29,
+    "position": "DF",
+    "shirt": 15,
+    "previous_team_id": "853, 175, 179, 854, 855, 187 ",
+    "recent_team_id": 184,
+    "birth_date": 1997,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10218,
+    "player": "Jonathan Asp Jensen",
+    "nation": "DEN",
+    "age": 20,
+    "position": "MF,FW",
+    "shirt": 18,
+    "previous_team_id": "",
+    "recent_team_id": 184,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10219,
+    "player": "David Mella",
+    "nation": "ESP",
+    "age": 21,
+    "position": "MF,DF",
+    "shirt": 11,
+    "previous_team_id": "",
+    "recent_team_id": 184,
+    "birth_date": 2005,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10220,
+    "player": "Marc Casado",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": 41,
+    "recent_team_id": 184,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10221,
+    "player": "Angeliño",
+    "nation": "ESP",
+    "age": 29,
+    "position": "DF",
+    "shirt": 17,
+    "previous_team_id": "13, 258, 27, 75",
+    "recent_team_id": 184,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10222,
+    "player": "Adama Traoré",
+    "nation": "ESP",
+    "age": 30,
+    "position": "FW,MF",
+    "shirt": 24,
+    "previous_team_id": "41, 2, 106, 20, 10, 19",
+    "recent_team_id": 184,
+    "birth_date": 1996,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10223,
+    "player": "Zakaria Eddahchouri",
+    "nation": "NED",
+    "age": 26,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": 260,
+    "recent_team_id": 184,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10224,
+    "player": "Teun Gijselhart",
+    "nation": "NED",
+    "age": 21,
+    "position": "MF",
+    "shirt": 34,
+    "previous_team_id": 849,
+    "recent_team_id": 184,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10225,
+    "player": "Germán Parreño",
+    "nation": "ESP",
+    "age": 33,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": 42,
+    "recent_team_id": 184,
+    "birth_date": 1993,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10226,
+    "player": "Daniel Barcia",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "",
+    "recent_team_id": 184,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10227,
+    "player": "Álvaro Fernández",
+    "nation": "ESP",
+    "age": 28,
+    "position": "GK",
+    "shirt": 25,
+    "previous_team_id": "187, 4 ",
+    "recent_team_id": 184,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10228,
+    "player": "Arnau Comas",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": 332,
+    "recent_team_id": 184,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10229,
+    "player": "Catena",
+    "nation": "ESP",
+    "age": 31,
+    "position": "DF",
+    "shirt": 24,
+    "previous_team_id": 55,
+    "recent_team_id": 50,
+    "birth_date": 1995,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10230,
+    "player": "Jon Moncayola",
+    "nation": "ESP",
+    "age": 28,
+    "position": "MF",
+    "shirt": 7,
+    "previous_team_id": "",
+    "recent_team_id": 50,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10231,
+    "player": "Iñigo Arguibide",
+    "nation": "ESP",
+    "age": 21,
+    "position": "DF",
+    "shirt": 27,
+    "previous_team_id": "",
+    "recent_team_id": 50,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10232,
+    "player": "Abel Bretones",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF",
+    "shirt": 23,
+    "previous_team_id": "",
+    "recent_team_id": 50,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10233,
+    "player": "Ante Budimir",
+    "nation": "CRO",
+    "age": 35,
+    "position": "FW",
+    "shirt": 17,
+    "previous_team_id": "326, 34, 216, 856, 48",
+    "recent_team_id": 50,
+    "birth_date": 1991,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10234,
+    "player": "Rubén García",
+    "nation": "ESP",
+    "age": 33,
+    "position": "MF,FW",
+    "shirt": 14,
+    "previous_team_id": 47,
+    "recent_team_id": 50,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10235,
+    "player": "Iker Muñoz",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": "",
+    "recent_team_id": 50,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10236,
+    "player": "Sergio Herrera",
+    "nation": "ESP",
+    "age": 33,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": 187,
+    "recent_team_id": 50,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10237,
+    "player": "Raúl",
+    "nation": "ESP",
+    "age": 25,
+    "position": "FW,MF",
+    "shirt": 9,
+    "previous_team_id": 45,
+    "recent_team_id": 50,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10238,
+    "player": "Moi Gómez",
+    "nation": "ESP",
+    "age": 32,
+    "position": "MF",
+    "shirt": 16,
+    "previous_team_id": 53,
+    "recent_team_id": 50,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10239,
+    "player": "Aitor Fernández",
+    "nation": "ESP",
+    "age": 35,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": 47,
+    "recent_team_id": 50,
+    "birth_date": 1991,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10240,
+    "player": "Asier Osambela",
+    "nation": "ESP",
+    "age": 22,
+    "position": "DF,MF",
+    "shirt": 29,
+    "previous_team_id": "",
+    "recent_team_id": 50,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10241,
+    "player": "Jonathan Dubasin",
+    "nation": "BEL",
+    "age": 26,
+    "position": "MF,FW",
+    "shirt": 21,
+    "previous_team_id": "180, 171",
+    "recent_team_id": 50,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10242,
+    "player": "Lucas Torró",
+    "nation": "ESP",
+    "age": 32,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": "43, 23",
+    "recent_team_id": 50,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10243,
+    "player": "Enzo Boyomo",
+    "nation": "CMR",
+    "age": 25,
+    "position": "DF",
+    "shirt": 22,
+    "previous_team_id": 172,
+    "recent_team_id": 50,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10244,
+    "player": "Kike Barja",
+    "nation": "ESP",
+    "age": 29,
+    "position": "MF",
+    "shirt": 11,
+    "previous_team_id": "",
+    "recent_team_id": 50,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10245,
+    "player": "Jorge Herrando",
+    "nation": "ESP",
+    "age": 25,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "",
+    "recent_team_id": 50,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10246,
+    "player": "Rockson Yeboah",
+    "nation": "GHA",
+    "age": 22,
+    "position": "DF",
+    "shirt": 48,
+    "previous_team_id": 557,
+    "recent_team_id": 50,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10247,
+    "player": "Aimar Oroz",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF,FW",
+    "shirt": 10,
+    "previous_team_id": "",
+    "recent_team_id": 50,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10248,
+    "player": "Diego Rico",
+    "nation": "ESP",
+    "age": 33,
+    "position": "DF",
+    "shirt": 15,
+    "previous_team_id": "173, 188, 3, 46, 58",
+    "recent_team_id": 50,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10249,
+    "player": "Raúl Moro",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "69, 172",
+    "recent_team_id": 50,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10250,
+    "player": "Valentin Rosier",
+    "nation": "FRA",
+    "age": 30,
+    "position": "DF",
+    "shirt": 19,
+    "previous_team_id": "646, 857, 279, 88, 188",
+    "recent_team_id": 50,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10251,
+    "player": "Romain Del Castillo",
+    "nation": "FRA",
+    "age": 30,
+    "position": "FW,MF",
+    "shirt": 20,
+    "previous_team_id": "89, 94, 82",
+    "recent_team_id": 50,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10252,
+    "player": "Mauro Echegoyen",
+    "nation": "ESP",
+    "age": 21,
+    "position": "MF",
+    "shirt": 26,
+    "previous_team_id": "",
+    "recent_team_id": 50,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10253,
+    "player": "Mathew Ryan",
+    "nation": "AUS",
+    "age": 34,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "858, 284, 49, 5, 46, 460, 247, 93, 75",
+    "recent_team_id": 47,
+    "birth_date": 1992,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10254,
+    "player": "Manu Sánchez",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF",
+    "shirt": 23,
+    "previous_team_id": "44, 54 ",
+    "recent_team_id": 47,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10255,
+    "player": "Olasagasti",
+    "nation": "ESP",
+    "age": 26,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": 46,
+    "recent_team_id": 47,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10256,
+    "player": "Adrián de la Fuente",
+    "nation": "ESP",
+    "age": 27,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": "",
+    "recent_team_id": 47,
+    "birth_date": 1999,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10257,
+    "player": "Brugui",
+    "nation": "ESP",
+    "age": 29,
+    "position": "MF,FW",
+    "shirt": 7,
+    "previous_team_id": "859, 860",
+    "recent_team_id": 47,
+    "birth_date": 1997,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10258,
+    "player": "Iván Romero",
+    "nation": "ESP",
+    "age": 25,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": 39,
+    "recent_team_id": 47,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10259,
+    "player": "Oriol Rey",
+    "nation": "ESP",
+    "age": 28,
+    "position": "MF",
+    "shirt": 20,
+    "previous_team_id": 190,
+    "recent_team_id": 47,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10260,
+    "player": "Aïssa Mandi",
+    "nation": "ALG",
+    "age": 35,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": "241, 45, 53, 87",
+    "recent_team_id": 47,
+    "birth_date": 1991,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10261,
+    "player": "Thiago Fernández",
+    "nation": "ARG",
+    "age": 22,
+    "position": "MF,FW",
+    "shirt": 24,
+    "previous_team_id": "354, 53",
+    "recent_team_id": 47,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10262,
+    "player": "Enzo Bardeli",
+    "nation": "FRA",
+    "age": 25,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": 233,
+    "recent_team_id": 47,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10263,
+    "player": "Nacho Pérez",
+    "nation": "ESP",
+    "age": 18,
+    "position": "DF",
+    "shirt": 29,
+    "previous_team_id": "",
+    "recent_team_id": 47,
+    "birth_date": 2008,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10264,
+    "player": "Jeremy Toljan",
+    "nation": "GER",
+    "age": 32,
+    "position": "DF",
+    "shirt": 22,
+    "previous_team_id": "35, 24, 76",
+    "recent_team_id": 47,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10265,
+    "player": "Ifeanyi Ndukwe",
+    "nation": "AUT",
+    "age": 18,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": 12,
+    "recent_team_id": 47,
+    "birth_date": 2008,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10266,
+    "player": "Daniel Requena",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF,FW",
+    "shirt": 6,
+    "previous_team_id": "",
+    "recent_team_id": 47,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10267,
+    "player": "Víctor García",
+    "nation": "ESP",
+    "age": 29,
+    "position": "MF",
+    "shirt": 17,
+    "previous_team_id": "861, 172,685,862",
+    "recent_team_id": 47,
+    "birth_date": 1997,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10268,
+    "player": "Petar Ratkov",
+    "nation": "SRB",
+    "age": 23,
+    "position": "FW",
+    "shirt": 10,
+    "previous_team_id": "507, 304, 69",
+    "recent_team_id": 47,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10269,
+    "player": "Yanis Musuayi",
+    "nation": "BEL",
+    "age": 19,
+    "position": "FW",
+    "shirt": 11,
+    "previous_team_id": 284,
+    "recent_team_id": 47,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10270,
+    "player": "Hugo Sotelo",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF",
+    "shirt": 5,
+    "previous_team_id": 54,
+    "recent_team_id": 47,
+    "birth_date": 2004,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10271,
+    "player": "Paco Cortés",
+    "nation": "ESP",
+    "age": 19,
+    "position": "MF",
+    "shirt": 27,
+    "previous_team_id": "",
+    "recent_team_id": 47,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10272,
+    "player": "Karl Etta Eyong",
+    "nation": "CMR",
+    "age": 23,
+    "position": "FW",
+    "shirt": 21,
+    "previous_team_id": "177, 53 ",
+    "recent_team_id": 47,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10273,
+    "player": "Marc Santos",
+    "nation": "ESP",
+    "age": 15,
+    "position": "DF",
+    "shirt": 33,
+    "previous_team_id": "",
+    "recent_team_id": 47,
+    "birth_date": 2011,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10274,
+    "player": "Jorge Cabello",
+    "nation": "ESP",
+    "age": 22,
+    "position": "DF",
+    "shirt": 14,
+    "previous_team_id": "",
+    "recent_team_id": 47,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10275,
+    "player": "Pablo Cuñat",
+    "nation": "ESP",
+    "age": 24,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "",
+    "recent_team_id": 47,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10276,
+    "player": "Ihor Galdin",
+    "nation": "UKR",
+    "age": 16,
+    "position": "GK",
+    "shirt": 36,
+    "previous_team_id": "",
+    "recent_team_id": 47,
+    "birth_date": 2010,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10277,
+    "player": "Alejandro Primo",
+    "nation": "ESP",
+    "age": 22,
+    "position": "GK",
+    "shirt": 32,
+    "previous_team_id": "",
+    "recent_team_id": 47,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10278,
+    "player": "Axel Tapé",
+    "nation": "FRA",
+    "age": 19,
+    "position": "MF",
+    "shirt": 16,
+    "previous_team_id": "",
+    "recent_team_id": 47,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10279,
+    "player": "Renato Veiga",
+    "nation": "POR",
+    "age": 23,
+    "position": "DF",
+    "shirt": 12,
+    "previous_team_id": "279, 332, 7",
+    "recent_team_id": 53,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10280,
+    "player": "Pape Gueye",
+    "nation": "SEN",
+    "age": 27,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "86, 118, 90",
+    "recent_team_id": 53,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10281,
+    "player": "Ayoze Pérez",
+    "nation": "ESP",
+    "age": 33,
+    "position": "FW",
+    "shirt": 22,
+    "previous_team_id": "863, 15, 105, 45",
+    "recent_team_id": 53,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10282,
+    "player": "Alberto Moleiro",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF,FW",
+    "shirt": 10,
+    "previous_team_id": 174,
+    "recent_team_id": 53,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10283,
+    "player": "Santi Comesaña",
+    "nation": "ESP",
+    "age": 30,
+    "position": "MF",
+    "shirt": 14,
+    "previous_team_id": 55,
+    "recent_team_id": 53,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10284,
+    "player": "Alex Freeman",
+    "nation": "USA",
+    "age": 22,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": 537,
+    "recent_team_id": 53,
+    "birth_date": 2004,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10285,
+    "player": "Péter Gulácsi",
+    "nation": "HUN",
+    "age": 36,
+    "position": "GK",
+    "shirt": 25,
+    "previous_team_id": "12, 304, 27",
+    "recent_team_id": 53,
+    "birth_date": 1990,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10286,
+    "player": "Juan Foyth",
+    "nation": "ARG",
+    "age": 28,
+    "position": "DF,MF",
+    "shirt": 8,
+    "previous_team_id": "353, 18",
+    "recent_team_id": 53,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10287,
+    "player": "Tajon Buchanan",
+    "nation": "CAN",
+    "age": 27,
+    "position": "MF",
+    "shirt": 17,
+    "previous_team_id": "524, 284, 67",
+    "recent_team_id": 53,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10288,
+    "player": "Sergi Cardona",
+    "nation": "ESP",
+    "age": 27,
+    "position": "DF",
+    "shirt": 23,
+    "previous_team_id": 174,
+    "recent_team_id": 53,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10289,
+    "player": "Santiago Mouriño",
+    "nation": "URU",
+    "age": 24,
+    "position": "DF",
+    "shirt": 15,
+    "previous_team_id": "864, 44",
+    "recent_team_id": 53,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10290,
+    "player": "Nicolas Pépé",
+    "nation": "CIV",
+    "age": 31,
+    "position": "MF",
+    "shirt": 19,
+    "previous_team_id": "80, 87, 1, 499",
+    "recent_team_id": 53,
+    "birth_date": 1995,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10291,
+    "player": "Ilias Akhomach",
+    "nation": "MAR",
+    "age": 22,
+    "position": "MF,FW",
+    "shirt": 11,
+    "previous_team_id": 41,
+    "recent_team_id": 53,
+    "birth_date": 2004,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10292,
+    "player": "Georges Mikautadze",
+    "nation": "GEO",
+    "age": 25,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "84, 246, 89",
+    "recent_team_id": 53,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10293,
+    "player": "Carlos Romero",
+    "nation": "ESP",
+    "age": 24,
+    "position": "DF",
+    "shirt": 20,
+    "previous_team_id": "",
+    "recent_team_id": 53,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10294,
+    "player": "Gerard Moreno",
+    "nation": "ESP",
+    "age": 34,
+    "position": "FW",
+    "shirt": 7,
+    "previous_team_id": "53, 42",
+    "recent_team_id": 53,
+    "birth_date": 1992,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10295,
+    "player": "Luiz Lúcio Reis Júnior",
+    "nation": "BRA",
+    "age": 25,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": 271,
+    "recent_team_id": 53,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10296,
+    "player": "Pau Navarro",
+    "nation": "ESP",
+    "age": 21,
+    "position": "DF",
+    "shirt": 6,
+    "previous_team_id": "",
+    "recent_team_id": 53,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10297,
+    "player": "Nathan Saliba",
+    "nation": "CAN",
+    "age": 22,
+    "position": "MF",
+    "shirt": 24,
+    "previous_team_id": "522, 282",
+    "recent_team_id": 53,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10298,
+    "player": "Carlos Macià",
+    "nation": "ESP",
+    "age": 18,
+    "position": "MF",
+    "shirt": 16,
+    "previous_team_id": "",
+    "recent_team_id": 53,
+    "birth_date": 2008,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10299,
+    "player": "Logan Costa",
+    "nation": "CPV",
+    "age": 25,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": 96,
+    "recent_team_id": 53,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10300,
+    "player": "Tani Oluwaseyi",
+    "nation": "CAN",
+    "age": 26,
+    "position": "FW",
+    "shirt": 21,
+    "previous_team_id": 531,
+    "recent_team_id": 53,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10301,
+    "player": "Alassane Diatta",
+    "nation": "SEN",
+    "age": 21,
+    "position": "MF",
+    "shirt": 5,
+    "previous_team_id": "",
+    "recent_team_id": 53,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10302,
+    "player": "Rubén Gómez",
+    "nation": "ESP",
+    "age": 24,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "",
+    "recent_team_id": 53,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10303,
+    "player": "Cheikh Thiam",
+    "nation": "SEN",
+    "age": 20,
+    "position": "MF",
+    "shirt": 30,
+    "previous_team_id": "",
+    "recent_team_id": 53,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10304,
+    "player": "Julen Agirrezabala",
+    "nation": "ESP",
+    "age": 25,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": 40,
+    "recent_team_id": 169,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10305,
+    "player": "Iñigo Vicente",
+    "nation": "ESP",
+    "age": 28,
+    "position": "MF",
+    "shirt": 10,
+    "previous_team_id": 40,
+    "recent_team_id": 169,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10306,
+    "player": "Jorge Salinas",
+    "nation": "ESP",
+    "age": 19,
+    "position": "DF",
+    "shirt": 17,
+    "previous_team_id": "",
+    "recent_team_id": 169,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10307,
+    "player": "Mantilla",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": "",
+    "recent_team_id": 169,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10308,
+    "player": "Sergio Canales",
+    "nation": "ESP",
+    "age": 35,
+    "position": "MF",
+    "shirt": 20,
+    "previous_team_id": "169, 43, 49, 46, 45, 712",
+    "recent_team_id": 169,
+    "birth_date": 1991,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10309,
+    "player": "Iván Martín",
+    "nation": "ESP",
+    "age": 27,
+    "position": "MF",
+    "shirt": 23,
+    "previous_team_id": "53, 57 ",
+    "recent_team_id": 169,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10310,
+    "player": "Yassir Zabiri",
+    "nation": "MAR",
+    "age": 21,
+    "position": "FW",
+    "shirt": 21,
+    "previous_team_id": "",
+    "recent_team_id": 169,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10311,
+    "player": "Pablo Ramón",
+    "nation": "ESP",
+    "age": 25,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": 42,
+    "recent_team_id": 169,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10312,
+    "player": "Matteo Prati",
+    "nation": "ITA",
+    "age": 22,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "759, 61",
+    "recent_team_id": 169,
+    "birth_date": 2004,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10313,
+    "player": "Jeanuël Belocian",
+    "nation": "FRA",
+    "age": 21,
+    "position": "DF",
+    "shirt": 24,
+    "previous_team_id": "94, 22",
+    "recent_team_id": 169,
+    "birth_date": 2005,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10314,
+    "player": "Manu Hernando",
+    "nation": "ESP",
+    "age": 28,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": "280, 866",
+    "recent_team_id": 169,
+    "birth_date": 1998,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10315,
+    "player": "Andrés Martín",
+    "nation": "ESP",
+    "age": 27,
+    "position": "MF",
+    "shirt": 11,
+    "previous_team_id": 55,
+    "recent_team_id": 169,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10316,
+    "player": "Pablo García",
+    "nation": "ESP",
+    "age": 20,
+    "position": "MF",
+    "shirt": 15,
+    "previous_team_id": 45,
+    "recent_team_id": 169,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10317,
+    "player": "Asier Villalibre",
+    "nation": "ESP",
+    "age": 29,
+    "position": "FW",
+    "shirt": 12,
+    "previous_team_id": "40, 51",
+    "recent_team_id": 169,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10318,
+    "player": "Facundo González",
+    "nation": "URU",
+    "age": 23,
+    "position": "DF",
+    "shirt": 16,
+    "previous_team_id": "49, 68 ",
+    "recent_team_id": 169,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10319,
+    "player": "André Almeida",
+    "nation": "POR",
+    "age": 26,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": "281, 49",
+    "recent_team_id": 169,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10320,
+    "player": "Pedro Felipe",
+    "nation": "BRA",
+    "age": 22,
+    "position": "DF",
+    "shirt": 22,
+    "previous_team_id": 814,
+    "recent_team_id": 169,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10321,
+    "player": "Iker Luque",
+    "nation": "ESP",
+    "age": 21,
+    "position": "MF",
+    "shirt": 19,
+    "previous_team_id": 44,
+    "recent_team_id": 169,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10322,
+    "player": "Maguette Gueye",
+    "nation": "SEN",
+    "age": 23,
+    "position": "MF",
+    "shirt": 14,
+    "previous_team_id": 865,
+    "recent_team_id": 169,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10323,
+    "player": "Aarón Martín",
+    "nation": "ESP",
+    "age": 29,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": "42, 26, 54, 65",
+    "recent_team_id": 169,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10324,
+    "player": "Íñigo Sainz-Maza",
+    "nation": "ESP",
+    "age": 28,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": "",
+    "recent_team_id": 169,
+    "birth_date": 1998,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10325,
+    "player": "Arana",
+    "nation": "ESP",
+    "age": 26,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": 185,
+    "recent_team_id": 169,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10326,
+    "player": "Giorgi Guliashvili",
+    "nation": "GEO",
+    "age": 25,
+    "position": "FW",
+    "shirt": 7,
+    "previous_team_id": "867, 868",
+    "recent_team_id": 169,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10327,
+    "player": "Simon Eriksson",
+    "nation": "SWE",
+    "age": 20,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "869, 870, 556 ",
+    "recent_team_id": 169,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10328,
+    "player": "Víctor Chust",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF",
+    "shirt": 23,
+    "previous_team_id": "43, 177",
+    "recent_team_id": 52,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10329,
+    "player": "Matías Dituro",
+    "nation": "ARG",
+    "age": 39,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "872, 873, 51,874, 875, 876, 877, 878, 879, 880, 826, 487 ",
+    "recent_team_id": 52,
+    "birth_date": 1987,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10330,
+    "player": "Germán Valera",
+    "nation": "ESP",
+    "age": 24,
+    "position": "DF,MF",
+    "shirt": 11,
+    "previous_team_id": "44, 49",
+    "recent_team_id": 52,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10331,
+    "player": "Gonzalo Villar",
+    "nation": "ESP",
+    "age": 28,
+    "position": "MF",
+    "shirt": 12,
+    "previous_team_id": "52, 75, 186 ",
+    "recent_team_id": 52,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10332,
+    "player": "Buba Sangaré",
+    "nation": "ESP",
+    "age": 19,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": 75,
+    "recent_team_id": 52,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10333,
+    "player": "Fernando Niño",
+    "nation": "ESP",
+    "age": 26,
+    "position": "FW",
+    "shirt": 14,
+    "previous_team_id": "53, 182 ",
+    "recent_team_id": 52,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10334,
+    "player": "Javi Morcillo",
+    "nation": "ESP",
+    "age": 20,
+    "position": "MF,DF",
+    "shirt": 47,
+    "previous_team_id": 802,
+    "recent_team_id": 52,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10335,
+    "player": "Roy Revivo",
+    "nation": "ISR",
+    "age": 23,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": 881,
+    "recent_team_id": 52,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10336,
+    "player": "Federico Redondo",
+    "nation": "ARG",
+    "age": 23,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "726, 528",
+    "recent_team_id": 52,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10337,
+    "player": "Marc Aguado",
+    "nation": "ESP",
+    "age": 26,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": 173,
+    "recent_team_id": 52,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10338,
+    "player": "Tete Morente",
+    "nation": "ESP",
+    "age": 29,
+    "position": "MF,FW",
+    "shirt": 20,
+    "previous_team_id": "882,883, 884, 189, 52, 70 ",
+    "recent_team_id": 52,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10339,
+    "player": "Thomas Lemar",
+    "nation": "FRA",
+    "age": 30,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "885, 81, 44",
+    "recent_team_id": 52,
+    "birth_date": 1996,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10340,
+    "player": "Lucas Cepeda",
+    "nation": "CHI",
+    "age": 23,
+    "position": "FW,MF",
+    "shirt": 21,
+    "previous_team_id": "871,844",
+    "recent_team_id": 52,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10341,
+    "player": "Facundo Buonanotte",
+    "nation": "ARG",
+    "age": 21,
+    "position": "MF",
+    "shirt": 10,
+    "previous_team_id": "357, 5",
+    "recent_team_id": 52,
+    "birth_date": 2005,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10342,
+    "player": "Ali Houary",
+    "nation": "MAR",
+    "age": 21,
+    "position": "MF",
+    "shirt": 29,
+    "previous_team_id": "",
+    "recent_team_id": 52,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10343,
+    "player": "Abiel Osorio",
+    "nation": "ARG",
+    "age": 24,
+    "position": "FW",
+    "shirt": 24,
+    "previous_team_id": 354,
+    "recent_team_id": 52,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10344,
+    "player": "Martim Neto",
+    "nation": "POR",
+    "age": 23,
+    "position": "MF",
+    "shirt": 16,
+    "previous_team_id": 267,
+    "recent_team_id": 52,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10345,
+    "player": "Pedro Bigas",
+    "nation": "ESP",
+    "age": 36,
+    "position": "DF",
+    "shirt": 6,
+    "previous_team_id": "48, 174, 185",
+    "recent_team_id": 52,
+    "birth_date": 1990,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10346,
+    "player": "Rubén",
+    "nation": "ESP",
+    "age": 25,
+    "position": "DF",
+    "shirt": 22,
+    "previous_team_id": 42,
+    "recent_team_id": 52,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10347,
+    "player": "Ezequiel Ponce",
+    "nation": "ARG",
+    "age": 29,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "358, 75, 453, 527 ",
+    "recent_team_id": 52,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10348,
+    "player": "Josan",
+    "nation": "ESP",
+    "age": 36,
+    "position": "DF,MF",
+    "shirt": 17,
+    "previous_team_id": "886, 887, 888,889, 186, 685, 890, 180",
+    "recent_team_id": 52,
+    "birth_date": 1990,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10349,
+    "player": "Matia Barzic",
+    "nation": "CRO",
+    "age": 22,
+    "position": "DF",
+    "shirt": 26,
+    "previous_team_id": "",
+    "recent_team_id": 52,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10350,
+    "player": "Grady Diangana",
+    "nation": "COD",
+    "age": 28,
+    "position": "FW,MF",
+    "shirt": 19,
+    "previous_team_id": "19, 119",
+    "recent_team_id": 52,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10351,
+    "player": "Alejandro Iturbe",
+    "nation": "ESP",
+    "age": 23,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "",
+    "recent_team_id": 52,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10352,
+    "player": "Kevin Lomónaco",
+    "nation": "ARG",
+    "age": 24,
+    "position": "DF",
+    "shirt": 15,
+    "previous_team_id": "",
+    "recent_team_id": 52,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10353,
+    "player": "Unai Simón",
+    "nation": "ESP",
+    "age": 29,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 1997,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10354,
+    "player": "Aymeric Laporte",
+    "nation": "ESP",
+    "age": 32,
+    "position": "DF",
+    "shirt": 14,
+    "previous_team_id": "40, 13, 575",
+    "recent_team_id": 40,
+    "birth_date": 1994,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10355,
+    "player": "Iñaki Williams",
+    "nation": "GHA",
+    "age": 32,
+    "position": "FW,MF",
+    "shirt": 9,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 1994,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10356,
+    "player": "Oihan Sancet",
+    "nation": "ESP",
+    "age": 26,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2000,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10357,
+    "player": "Roberto Navarro",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF",
+    "shirt": 23,
+    "previous_team_id": "46,177,48",
+    "recent_team_id": 40,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10358,
+    "player": "Yuri Berchiche",
+    "nation": "ESP",
+    "age": 36,
+    "position": "DF",
+    "shirt": 17,
+    "previous_team_id": "185, 46, 92",
+    "recent_team_id": 40,
+    "birth_date": 1990,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10359,
+    "player": "Iñigo Ruiz de Galarreta",
+    "nation": "ESP",
+    "age": 33,
+    "position": "MF",
+    "shirt": 16,
+    "previous_team_id": "40, 892, 174, 48 ",
+    "recent_team_id": 40,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10360,
+    "player": "Beñat Gerenabarrena",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 24,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10361,
+    "player": "Yeray Álvarez",
+    "nation": "ESP",
+    "age": 31,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 1995,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10362,
+    "player": "Álex Berenguer",
+    "nation": "ESP",
+    "age": 31,
+    "position": "MF",
+    "shirt": 7,
+    "previous_team_id": "50, 77",
+    "recent_team_id": 40,
+    "birth_date": 1995,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10363,
+    "player": "Aitor Paredes",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10364,
+    "player": "Nico Williams",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF",
+    "shirt": 10,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2002,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10365,
+    "player": "Jesús Areso",
+    "nation": "ESP",
+    "age": 27,
+    "position": "DF",
+    "shirt": 12,
+    "previous_team_id": 50,
+    "recent_team_id": 40,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10366,
+    "player": "Johaneko Louisjean",
+    "nation": "FRA",
+    "age": 22,
+    "position": "DF,MF",
+    "shirt": 31,
+    "previous_team_id": 749,
+    "recent_team_id": 40,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10367,
+    "player": "Peio Canales",
+    "nation": "ESP",
+    "age": 21,
+    "position": "MF",
+    "shirt": 28,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10368,
+    "player": "Mikel Jauregizar",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2004,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10369,
+    "player": "Hugo Rincón",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 15,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10370,
+    "player": "Gorka Guruzeta",
+    "nation": "ESP",
+    "age": 30,
+    "position": "FW",
+    "shirt": 11,
+    "previous_team_id": "802,891",
+    "recent_team_id": 40,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10371,
+    "player": "Maroan Sannadi",
+    "nation": "MAR",
+    "age": 25,
+    "position": "FW",
+    "shirt": 21,
+    "previous_team_id": 51,
+    "recent_team_id": 40,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10372,
+    "player": "Alejandro Rego",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 20,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10373,
+    "player": "Álvaro Djaló",
+    "nation": "GNB",
+    "age": 27,
+    "position": "MF",
+    "shirt": 25,
+    "previous_team_id": 278,
+    "recent_team_id": 40,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10374,
+    "player": "Nicolás Serrano",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 22,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10375,
+    "player": "Iker Monreal",
+    "nation": "ESP",
+    "age": 21,
+    "position": "DF",
+    "shirt": 30,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10376,
+    "player": "Alex Padilla",
+    "nation": "MEX",
+    "age": 23,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10377,
+    "player": "Beñat Prados",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10378,
+    "player": "Selton Sánchez",
+    "nation": "ESP",
+    "age": 19,
+    "position": "MF",
+    "shirt": 44,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10379,
+    "player": "Daniel Vivian",
+    "nation": "ESP",
+    "age": 27,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": "",
+    "recent_team_id": 40,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10380,
+    "player": "David Soria",
+    "nation": "ESP",
+    "age": 33,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": 39,
+    "recent_team_id": 58,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10381,
+    "player": "Djené",
+    "nation": "TOG",
+    "age": 34,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": "894, 895, 896, 685, 293 ",
+    "recent_team_id": 58,
+    "birth_date": 1992,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10382,
+    "player": "Martín Satriano",
+    "nation": "URU",
+    "age": 25,
+    "position": "MF,FW",
+    "shirt": 10,
+    "previous_team_id": "67, 89",
+    "recent_team_id": 58,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10383,
+    "player": "Ramón Terrats",
+    "nation": "ESP",
+    "age": 26,
+    "position": "MF",
+    "shirt": 11,
+    "previous_team_id": "57, 53",
+    "recent_team_id": 58,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10384,
+    "player": "Johan Mojica",
+    "nation": "COL",
+    "age": 34,
+    "position": "DF,MF",
+    "shirt": 22,
+    "previous_team_id": "897, 55, 57, 52, 53, 48",
+    "recent_team_id": 58,
+    "birth_date": 1992,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10385,
+    "player": "Zaid Romero",
+    "nation": "ARG",
+    "age": 26,
+    "position": "DF",
+    "shirt": 24,
+    "previous_team_id": "353, 284",
+    "recent_team_id": 58,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10386,
+    "player": "Enes Ünal",
+    "nation": "TUR",
+    "age": 29,
+    "position": "FW",
+    "shirt": 19,
+    "previous_team_id": "500, 13, 53, 58, 3",
+    "recent_team_id": 58,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10387,
+    "player": "Andrés García",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF,DF",
+    "shirt": 21,
+    "previous_team_id": "47, 2",
+    "recent_team_id": 58,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10388,
+    "player": "Nemanja Gudelj",
+    "nation": "SRB",
+    "age": 34,
+    "position": "MF,DF",
+    "shirt": 8,
+    "previous_team_id": "255, 247, 246, 898, 899, 39",
+    "recent_team_id": 58,
+    "birth_date": 1992,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10389,
+    "player": "Orel Mangala",
+    "nation": "BEL",
+    "age": 28,
+    "position": "MF",
+    "shirt": 23,
+    "previous_team_id": "282, 29, 16, 89",
+    "recent_team_id": 58,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10390,
+    "player": "Mario Martín",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": 43,
+    "recent_team_id": 58,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10391,
+    "player": "Francho Serrano",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF",
+    "shirt": 16,
+    "previous_team_id": 173,
+    "recent_team_id": 58,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10392,
+    "player": "Kiko Femenía",
+    "nation": "ESP",
+    "age": 35,
+    "position": "DF,MF",
+    "shirt": 17,
+    "previous_team_id": "900, 685, 51, 118, 53",
+    "recent_team_id": 58,
+    "birth_date": 1991,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10393,
+    "player": "Ivan Azón",
+    "nation": "ESP",
+    "age": 23,
+    "position": "FW,MF",
+    "shirt": 20,
+    "previous_team_id": "173, 62",
+    "recent_team_id": 58,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10394,
+    "player": "Davinchi",
+    "nation": "ESP",
+    "age": 19,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": 893,
+    "recent_team_id": 58,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10395,
+    "player": "Abdel Abqar",
+    "nation": "MAR",
+    "age": 27,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "189, 51 ",
+    "recent_team_id": 58,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10396,
+    "player": "Sebastián Boselli",
+    "nation": "URU",
+    "age": 22,
+    "position": "DF",
+    "shirt": 15,
+    "previous_team_id": "840, 349",
+    "recent_team_id": 58,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10397,
+    "player": "Saba Sazonov",
+    "nation": "GEO",
+    "age": 24,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": "724, 77",
+    "recent_team_id": 58,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10398,
+    "player": "Jean Valou",
+    "nation": "CIV",
+    "age": 19,
+    "position": "MF",
+    "shirt": 26,
+    "previous_team_id": 53,
+    "recent_team_id": 58,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10399,
+    "player": "Dani Carvajal",
+    "nation": "ESP",
+    "age": 34,
+    "position": "DF",
+    "shirt": 14,
+    "previous_team_id": "43, 22",
+    "recent_team_id": 58,
+    "birth_date": 1992,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10400,
+    "player": "Alberto Risco",
+    "nation": "ESP",
+    "age": 21,
+    "position": "MF",
+    "shirt": 28,
+    "previous_team_id": "",
+    "recent_team_id": 58,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10401,
+    "player": "Oscar Lopez",
+    "nation": "BOL",
+    "age": 20,
+    "position": "MF",
+    "shirt": 30,
+    "previous_team_id": "",
+    "recent_team_id": 58,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10402,
+    "player": "Borja Mayoral",
+    "nation": "ESP",
+    "age": 29,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": 43,
+    "recent_team_id": 58,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10403,
+    "player": "Joselu Pérez",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF",
+    "shirt": 32,
+    "previous_team_id": "",
+    "recent_team_id": 58,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10404,
+    "player": "Moha Achraf",
+    "nation": "MAR",
+    "age": 20,
+    "position": "FW",
+    "shirt": 33,
+    "previous_team_id": "",
+    "recent_team_id": 58,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10405,
+    "player": "Curro Burgos",
+    "nation": "ESP",
+    "age": 22,
+    "position": "DF",
+    "shirt": 29,
+    "previous_team_id": "",
+    "recent_team_id": 58,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10406,
+    "player": "Ebrahima Drammeh",
+    "nation": "GAM",
+    "age": 19,
+    "position": "FW",
+    "shirt": 27,
+    "previous_team_id": "",
+    "recent_team_id": 58,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10407,
+    "player": "Diego Ferrer",
+    "nation": "ESP",
+    "age": 19,
+    "position": "GK",
+    "shirt": 35,
+    "previous_team_id": "",
+    "recent_team_id": 58,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10408,
+    "player": "Mohamed Hamdoune",
+    "nation": "MAR",
+    "age": 22,
+    "position": "DF",
+    "shirt": 31,
+    "previous_team_id": "",
+    "recent_team_id": 58,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10409,
+    "player": "Jiří Letáček",
+    "nation": "CZE",
+    "age": 27,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": " 631, 630",
+    "recent_team_id": 58,
+    "birth_date": 1999,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10410,
+    "player": "Jesús Martínez",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF",
+    "shirt": 34,
+    "previous_team_id": "",
+    "recent_team_id": 58,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10411,
+    "player": "Pathé Ciss",
+    "nation": "SEN",
+    "age": 32,
+    "position": "MF,DF",
+    "shirt": 6,
+    "previous_team_id": 901,
+    "recent_team_id": 55,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10412,
+    "player": "Florian Lejeune",
+    "nation": "FRA",
+    "age": 35,
+    "position": "DF",
+    "shirt": 24,
+    "previous_team_id": "904, 905, 53, 57, 13, 185, 15, 51",
+    "recent_team_id": 55,
+    "birth_date": 1991,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10413,
+    "player": "Unai López",
+    "nation": "ESP",
+    "age": 30,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": 40,
+    "recent_team_id": 55,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10414,
+    "player": "Álvaro García",
+    "nation": "ESP",
+    "age": 33,
+    "position": "MF,FW",
+    "shirt": 18,
+    "previous_team_id": 177,
+    "recent_team_id": 55,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10415,
+    "player": "Sergio Camello",
+    "nation": "ESP",
+    "age": 25,
+    "position": "FW,MF",
+    "shirt": 10,
+    "previous_team_id": 44,
+    "recent_team_id": 55,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10416,
+    "player": "Jorge de Frutos",
+    "nation": "ESP",
+    "age": 29,
+    "position": "MF,FW",
+    "shirt": 19,
+    "previous_team_id": "43, 47",
+    "recent_team_id": 55,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10417,
+    "player": "Adrià Pedrosa",
+    "nation": "ESP",
+    "age": 28,
+    "position": "DF",
+    "shirt": 17,
+    "previous_team_id": "42, 39",
+    "recent_team_id": 55,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10418,
+    "player": "Andrei Ratiu",
+    "nation": "ROU",
+    "age": 28,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": "53, 187",
+    "recent_team_id": 55,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10419,
+    "player": "Emil Audero",
+    "nation": "IDN",
+    "age": 29,
+    "position": "GK",
+    "shirt": 25,
+    "previous_team_id": "68, 216, 62 ",
+    "recent_team_id": 55,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10420,
+    "player": "Pedro Díaz",
+    "nation": "ESP",
+    "age": 28,
+    "position": "MF",
+    "shirt": 4,
+    "previous_team_id": "171,749",
+    "recent_team_id": 55,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10421,
+    "player": "Óscar Valentín",
+    "nation": "ESP",
+    "age": 32,
+    "position": "MF",
+    "shirt": 23,
+    "previous_team_id": 902,
+    "recent_team_id": 55,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10422,
+    "player": "Iván Balliu",
+    "nation": "ALB",
+    "age": 34,
+    "position": "DF",
+    "shirt": 20,
+    "previous_team_id": "84, 181 ",
+    "recent_team_id": 55,
+    "birth_date": 1992,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10423,
+    "player": "Mujaid Sadick",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF",
+    "shirt": 15,
+    "previous_team_id": "184, 288",
+    "recent_team_id": 55,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10424,
+    "player": "Isaac Palazón Camacho",
+    "nation": "ESP",
+    "age": 31,
+    "position": "MF",
+    "shirt": 7,
+    "previous_team_id": 903,
+    "recent_team_id": 55,
+    "birth_date": 1995,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10425,
+    "player": "Heorhii Tsitaishvili",
+    "nation": "GEO",
+    "age": 25,
+    "position": "MF",
+    "shirt": 14,
+    "previous_team_id": 424,
+    "recent_team_id": 55,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10426,
+    "player": "Dani Cárdenas",
+    "nation": "ESP",
+    "age": 29,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": 47,
+    "recent_team_id": 55,
+    "birth_date": 1997,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10427,
+    "player": "Gnangoro",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF",
+    "shirt": 36,
+    "previous_team_id": 45,
+    "recent_team_id": 55,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10428,
+    "player": "Jozhua Vertrouwd",
+    "nation": "NED",
+    "age": 22,
+    "position": "DF",
+    "shirt": 33,
+    "previous_team_id": 178,
+    "recent_team_id": 55,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10429,
+    "player": "Augusto Batalla",
+    "nation": "ARG",
+    "age": 30,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": 349,
+    "recent_team_id": 55,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10430,
+    "player": "Francisco Perez",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF",
+    "shirt": 21,
+    "previous_team_id": 49,
+    "recent_team_id": 55,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10431,
+    "player": "Randy Nteka",
+    "nation": "ANG",
+    "age": 28,
+    "position": "FW",
+    "shirt": 11,
+    "previous_team_id": 901,
+    "recent_team_id": 55,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10432,
+    "player": "Pelayo Fernandez",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 22,
+    "previous_team_id": 41,
+    "recent_team_id": 55,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10433,
+    "player": "Alexandre Alemão",
+    "nation": "BRA",
+    "age": 28,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "906, 782, 377, 713",
+    "recent_team_id": 55,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10434,
+    "player": "Rayane Belaid",
+    "nation": "ESP",
+    "age": 21,
+    "position": "DF",
+    "shirt": 37,
+    "previous_team_id": 44,
+    "recent_team_id": 55,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10435,
+    "player": "Marash Kumbulla",
+    "nation": "ALB",
+    "age": 26,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": "66, 75",
+    "recent_team_id": 55,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10436,
+    "player": "Roberto Fernández",
+    "nation": "ESP",
+    "age": 24,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "189, 278 ⚠️",
+    "recent_team_id": 42,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10437,
+    "player": "Javier Hernández",
+    "nation": "ESP",
+    "age": 22,
+    "position": "MF,FW",
+    "shirt": 28,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10438,
+    "player": "Edu Expósito",
+    "nation": "ESP",
+    "age": 30,
+    "position": "MF",
+    "shirt": 8,
+    "previous_team_id": "184, 185",
+    "recent_team_id": 42,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10439,
+    "player": "Omar El Hilali",
+    "nation": "MAR",
+    "age": 23,
+    "position": "DF",
+    "shirt": 23,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10440,
+    "player": "Roger Hinojo",
+    "nation": "ESP",
+    "age": 21,
+    "position": "DF",
+    "shirt": 29,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10441,
+    "player": "Leandro Cabrera",
+    "nation": "URU",
+    "age": 35,
+    "position": "DF",
+    "shirt": 6,
+    "previous_team_id": "907, 44, 856, 58",
+    "recent_team_id": 42,
+    "birth_date": 1991,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10442,
+    "player": "Marko Dmitrović",
+    "nation": "SRB",
+    "age": 34,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "501, 312, 100, 685, 185, 39, 188 ",
+    "recent_team_id": 42,
+    "birth_date": 1992,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10443,
+    "player": "Clemens Riedel",
+    "nation": "GER",
+    "age": 23,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": 194,
+    "recent_team_id": 42,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10444,
+    "player": "Tyrhys Dolan",
+    "nation": "ENG",
+    "age": 24,
+    "position": "MF",
+    "shirt": 24,
+    "previous_team_id": 98,
+    "recent_team_id": 42,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10445,
+    "player": "Álex Calatrava",
+    "nation": "ESP",
+    "age": 26,
+    "position": "MF",
+    "shirt": 22,
+    "previous_team_id": "908,909, 910, 178",
+    "recent_team_id": 42,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10446,
+    "player": "Urko González",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF",
+    "shirt": 4,
+    "previous_team_id": 46,
+    "recent_team_id": 42,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10447,
+    "player": "Unai Núñez",
+    "nation": "ESP",
+    "age": 29,
+    "position": "DF",
+    "shirt": 14,
+    "previous_team_id": "40, 54",
+    "recent_team_id": 42,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10448,
+    "player": "Bryan Zaragoza",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF",
+    "shirt": 15,
+    "previous_team_id": "186, 21 ",
+    "recent_team_id": 42,
+    "birth_date": 2001,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10449,
+    "player": "Quilindschy Hartman",
+    "nation": "NED",
+    "age": 24,
+    "position": "DF,MF",
+    "shirt": 3,
+    "previous_team_id": 249,
+    "recent_team_id": 42,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10450,
+    "player": "Pol Lozano",
+    "nation": "ESP",
+    "age": 27,
+    "position": "MF",
+    "shirt": 10,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10451,
+    "player": "Fortuño",
+    "nation": "ESP",
+    "age": 25,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10452,
+    "player": "Vanja Drkušič",
+    "nation": "SVN",
+    "age": 26,
+    "position": "DF",
+    "shirt": 16,
+    "previous_team_id": "253, 911, 912, 452, 455",
+    "recent_team_id": 42,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10453,
+    "player": "Gabriel Moscardo",
+    "nation": "BRA",
+    "age": 21,
+    "position": "MF",
+    "shirt": 20,
+    "previous_team_id": "376, 92",
+    "recent_team_id": 42,
+    "birth_date": 2005,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10454,
+    "player": "Marcos Fernández",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10455,
+    "player": "Rafael Bauza",
+    "nation": "ESP",
+    "age": 21,
+    "position": "MF",
+    "shirt": 26,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10456,
+    "player": "José López",
+    "nation": "ESP",
+    "age": 20,
+    "position": "DF",
+    "shirt": 32,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10457,
+    "player": "Pere Milla",
+    "nation": "ESP",
+    "age": 34,
+    "position": "FW,MF",
+    "shirt": 11,
+    "previous_team_id": "913, 914, 185, 52",
+    "recent_team_id": 42,
+    "birth_date": 1992,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10458,
+    "player": "Javi Puado",
+    "nation": "ESP",
+    "age": 28,
+    "position": "FW,MF",
+    "shirt": 7,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10459,
+    "player": "Jofre",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF",
+    "shirt": 17,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10460,
+    "player": "Andoni Gorosabel",
+    "nation": "ESP",
+    "age": 30,
+    "position": "DF",
+    "shirt": 2,
+    "previous_team_id": "46, 51,40 ",
+    "recent_team_id": 42,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10461,
+    "player": "Llorenç Serred",
+    "nation": "ESP",
+    "age": 21,
+    "position": "GK",
+    "shirt": 31,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10462,
+    "player": "Adama Timera",
+    "nation": "FRA",
+    "age": 21,
+    "position": "DF",
+    "shirt": 27,
+    "previous_team_id": "",
+    "recent_team_id": 42,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10463,
+    "player": "Stole Dimitrievski",
+    "nation": "MKD",
+    "age": 32,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "915, 55",
+    "recent_team_id": 49,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10464,
+    "player": "José Luis García Vayá (Pepelu)",
+    "nation": "ESP",
+    "age": 28,
+    "position": "DF,MF",
+    "shirt": 18,
+    "previous_team_id": "47, 20",
+    "recent_team_id": 49,
+    "birth_date": 1998,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10465,
+    "player": "Javier Guerra",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF,FW",
+    "shirt": 8,
+    "previous_team_id": "",
+    "recent_team_id": 49,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10466,
+    "player": "Arnaut Danjuma",
+    "nation": "NED",
+    "age": 29,
+    "position": "MF,FW",
+    "shirt": 7,
+    "previous_team_id": "256, 284, 3, 53",
+    "recent_team_id": 49,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10467,
+    "player": "José Luis Gayà",
+    "nation": "ESP",
+    "age": 31,
+    "position": "DF",
+    "shirt": 14,
+    "previous_team_id": "",
+    "recent_team_id": 49,
+    "birth_date": 1995,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10468,
+    "player": "Filip Ugrinic",
+    "nation": "SUI",
+    "age": 27,
+    "position": "MF",
+    "shirt": 23,
+    "previous_team_id": "336, 341",
+    "recent_team_id": 49,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10469,
+    "player": "Pablo Maffeo",
+    "nation": "ESP",
+    "age": 29,
+    "position": "DF",
+    "shirt": 24,
+    "previous_team_id": "13, 29, 48, 615",
+    "recent_team_id": 49,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10470,
+    "player": "Guido Rodríguez",
+    "nation": "ARG",
+    "age": 32,
+    "position": "MF",
+    "shirt": 2,
+    "previous_team_id": "349, 717, 703, 45, 19",
+    "recent_team_id": 49,
+    "birth_date": 1994,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10471,
+    "player": "César Tárrega",
+    "nation": "ESP",
+    "age": 24,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": "",
+    "recent_team_id": 49,
+    "birth_date": 2002,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10472,
+    "player": "Justin de Haas",
+    "nation": "NED",
+    "age": 26,
+    "position": "DF",
+    "shirt": 12,
+    "previous_team_id": 271,
+    "recent_team_id": 49,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10473,
+    "player": "Hugo Duro",
+    "nation": "ESP",
+    "age": 26,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "58, 43",
+    "recent_team_id": 49,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10474,
+    "player": "Jesus Vazquez",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 21,
+    "previous_team_id": "",
+    "recent_team_id": 49,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10475,
+    "player": "Mouctar Diakhaby",
+    "nation": "GUI",
+    "age": 29,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": 89,
+    "recent_team_id": 49,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10476,
+    "player": "Ryūnosuke Satō",
+    "nation": "JPN",
+    "age": 20,
+    "position": "MF",
+    "shirt": 39,
+    "previous_team_id": 590,
+    "recent_team_id": 49,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10477,
+    "player": "David Otorbi",
+    "nation": "ESP",
+    "age": 19,
+    "position": "MF",
+    "shirt": 27,
+    "previous_team_id": "",
+    "recent_team_id": 49,
+    "birth_date": 2007,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10478,
+    "player": "Arnau Martinez",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 22,
+    "previous_team_id": 57,
+    "recent_team_id": 49,
+    "birth_date": 2003,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10479,
+    "player": "Luis Rioja",
+    "nation": "ESP",
+    "age": 33,
+    "position": "MF,DF",
+    "shirt": 11,
+    "previous_team_id": "181, 51",
+    "recent_team_id": 49,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10480,
+    "player": "Aliou Dieng",
+    "nation": "MLI",
+    "age": 29,
+    "position": "MF",
+    "shirt": 15,
+    "previous_team_id": 565,
+    "recent_team_id": 49,
+    "birth_date": 1997,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10481,
+    "player": "Dani Raba",
+    "nation": "ESP",
+    "age": 30,
+    "position": "MF",
+    "shirt": 19,
+    "previous_team_id": "53, 187, 188 ",
+    "recent_team_id": 49,
+    "birth_date": 1996,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10482,
+    "player": "Umar Sadiq",
+    "nation": "NGA",
+    "age": 29,
+    "position": "FW",
+    "shirt": 6,
+    "previous_team_id": "75, 502, 181, 46",
+    "recent_team_id": 49,
+    "birth_date": 1997,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10483,
+    "player": "Harvey Elliott",
+    "nation": "ENG",
+    "age": 23,
+    "position": "FW,MF",
+    "shirt": 10,
+    "previous_team_id": "10, 12",
+    "recent_team_id": 49,
+    "birth_date": 2003,
+    "difficulty": "easy"
+  },
+  {
+    "id": 10484,
+    "player": "Iker Córdoba",
+    "nation": "ESP",
+    "age": 20,
+    "position": "DF",
+    "shirt": 36,
+    "previous_team_id": "",
+    "recent_team_id": 49,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10485,
+    "player": "Cristian",
+    "nation": "ESP",
+    "age": 28,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "",
+    "recent_team_id": 49,
+    "birth_date": 1998,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10486,
+    "player": "Dimitri Foulquier",
+    "nation": "FRA",
+    "age": 33,
+    "position": "DF,MF",
+    "shirt": 20,
+    "previous_team_id": "94, 186, 118",
+    "recent_team_id": 49,
+    "birth_date": 1993,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10487,
+    "player": "Kayne van Oevelen",
+    "nation": "NED",
+    "age": 23,
+    "position": "GK",
+    "shirt": 25,
+    "previous_team_id": 104,
+    "recent_team_id": 49,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10488,
+    "player": "Alfonso Herrero",
+    "nation": "ESP",
+    "age": 32,
+    "position": "GK",
+    "shirt": 1,
+    "previous_team_id": "56, 916, 182, 190",
+    "recent_team_id": 189,
+    "birth_date": 1994,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10489,
+    "player": "Ángel Recio",
+    "nation": "ESP",
+    "age": 23,
+    "position": "DF",
+    "shirt": 15,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10490,
+    "player": "Rafael Garrido",
+    "nation": "ESP",
+    "age": 21,
+    "position": "DF",
+    "shirt": 31,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10491,
+    "player": "David Larrubia",
+    "nation": "ESP",
+    "age": 24,
+    "position": "MF,FW",
+    "shirt": 10,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10492,
+    "player": "Chupete",
+    "nation": "ESP",
+    "age": 22,
+    "position": "FW",
+    "shirt": 9,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10493,
+    "player": "Carlos Dotor",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF,FW",
+    "shirt": 8,
+    "previous_team_id": 54,
+    "recent_team_id": 189,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10494,
+    "player": "Dani Lorenzo",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 22,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10495,
+    "player": "Einar Galilea",
+    "nation": "ESP",
+    "age": 32,
+    "position": "DF",
+    "shirt": 4,
+    "previous_team_id": "51, 325",
+    "recent_team_id": 189,
+    "birth_date": 1994,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10496,
+    "player": "Puga",
+    "nation": "ESP",
+    "age": 25,
+    "position": "DF",
+    "shirt": 3,
+    "previous_team_id": "175,44",
+    "recent_team_id": 189,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10497,
+    "player": "Izan Merino",
+    "nation": "ESP",
+    "age": 20,
+    "position": "MF",
+    "shirt": 23,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2006,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10498,
+    "player": "Joaquín Muñoz",
+    "nation": "ESP",
+    "age": 27,
+    "position": "MF",
+    "shirt": 11,
+    "previous_team_id": 187,
+    "recent_team_id": 189,
+    "birth_date": 1999,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10499,
+    "player": "Pablo Martínez",
+    "nation": "ESP",
+    "age": 28,
+    "position": "MF",
+    "shirt": 18,
+    "previous_team_id": "685, 47",
+    "recent_team_id": 189,
+    "birth_date": 1998,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10500,
+    "player": "José Salinas",
+    "nation": "ESP",
+    "age": 26,
+    "position": "DF",
+    "shirt": 12,
+    "previous_team_id": 42,
+    "recent_team_id": 189,
+    "birth_date": 2000,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10501,
+    "player": "Juan Cruz",
+    "nation": "ESP",
+    "age": 26,
+    "position": "MF,FW",
+    "shirt": 19,
+    "previous_team_id": "52 , 188",
+    "recent_team_id": 189,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10502,
+    "player": "Rafa Rodríguez",
+    "nation": "ESP",
+    "age": 23,
+    "position": "MF",
+    "shirt": 14,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2003,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10503,
+    "player": "Adrian Niño",
+    "nation": "ESP",
+    "age": 22,
+    "position": "FW",
+    "shirt": 21,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2004,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10504,
+    "player": "Fernando Calero",
+    "nation": "ESP",
+    "age": 31,
+    "position": "DF",
+    "shirt": 20,
+    "previous_team_id": "172, 42",
+    "recent_team_id": 189,
+    "birth_date": 1995,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10505,
+    "player": "Ramón Enríquez",
+    "nation": "ESP",
+    "age": 25,
+    "position": "MF",
+    "shirt": 6,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2001,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10506,
+    "player": "Adam Aznou",
+    "nation": "MAR",
+    "age": 20,
+    "position": "DF",
+    "shirt": 39,
+    "previous_team_id": "21, 9",
+    "recent_team_id": 189,
+    "birth_date": 2006,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10507,
+    "player": "Juan Berrocal",
+    "nation": "ESP",
+    "age": 27,
+    "position": "DF",
+    "shirt": 25,
+    "previous_team_id": "39, 185, 58",
+    "recent_team_id": 189,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10508,
+    "player": "Eneko Jauregi",
+    "nation": "ESP",
+    "age": 30,
+    "position": "FW",
+    "shirt": 17,
+    "previous_team_id": "917, 177, 611, 890, 918 , 866, 854",
+    "recent_team_id": 189,
+    "birth_date": 1996,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10509,
+    "player": "Haitam Abaida",
+    "nation": "MAR",
+    "age": 24,
+    "position": "FW",
+    "shirt": 7,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2002,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10510,
+    "player": "Jens Cajuste",
+    "nation": "SWE",
+    "age": 27,
+    "position": "MF",
+    "shirt": 2,
+    "previous_team_id": "462, 241, 72",
+    "recent_team_id": 189,
+    "birth_date": 1999,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10511,
+    "player": "Julen Lobete",
+    "nation": "ESP",
+    "age": 26,
+    "position": "FW,MF",
+    "shirt": 24,
+    "previous_team_id": 46,
+    "recent_team_id": 189,
+    "birth_date": 2000,
+    "difficulty": "medium"
+  },
+  {
+    "id": 10512,
+    "player": "Carlos López",
+    "nation": "ESP",
+    "age": 21,
+    "position": "GK",
+    "shirt": 13,
+    "previous_team_id": "",
+    "recent_team_id": 189,
+    "birth_date": 2005,
+    "difficulty": "hard"
+  },
+  {
+    "id": 10513,
+    "player": "Alex Pastor",
+    "nation": "ESP",
+    "age": 27,
+    "position": "DF",
+    "shirt": 5,
+    "previous_team_id": 179,
+    "recent_team_id": 189,
+    "birth_date": 1999,
+    "difficulty": "hard"
   }
 ],
   "transfers": [
@@ -10965,7 +17596,7 @@
   },
   {
     "player_id": 175,
-    "previous_team_id": "783,136,125,125",
+    "previous_team_id": "783,136,125",
     "recent_team_id": 101
   },
   {
@@ -12962,6 +19593,2576 @@
     "player_id": 574,
     "previous_team_id": "245, 6",
     "recent_team_id": 18
+  },
+  {
+    "player_id": "",
+    "previous_team_id": "",
+    "recent_team_id": ""
+  },
+  {
+    "player_id": 10001,
+    "previous_team_id": 42,
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10002,
+    "previous_team_id": "267, 49, 68, 13, 570",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10003,
+    "previous_team_id": "",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10004,
+    "previous_team_id": "",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10005,
+    "previous_team_id": "",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10006,
+    "previous_team_id": "",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10007,
+    "previous_team_id": "",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10008,
+    "previous_team_id": 174,
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10009,
+    "previous_team_id": "375, 13, 1",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10010,
+    "previous_team_id": "–",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10011,
+    "previous_team_id": "782, 281, 279, 94, 11 ",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10012,
+    "previous_team_id": "–",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10013,
+    "previous_team_id": "1, 68",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10014,
+    "previous_team_id": " 812, 304, 24",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10015,
+    "previous_team_id": 7,
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10016,
+    "previous_team_id": "53, 44, 13",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10017,
+    "previous_team_id": "9, 15",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10018,
+    "previous_team_id": 830,
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10019,
+    "previous_team_id": "322, 27",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10020,
+    "previous_team_id": "641, 246",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10021,
+    "previous_team_id": "–",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10022,
+    "previous_team_id": "749, 39",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10023,
+    "previous_team_id": 13,
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10024,
+    "previous_team_id": "831,322,488",
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10025,
+    "previous_team_id": 832,
+    "recent_team_id": 41
+  },
+  {
+    "player_id": 10026,
+    "previous_team_id": "833, 267",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10027,
+    "previous_team_id": "100, 9, 27, 59",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10028,
+    "previous_team_id": "267, 22",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10029,
+    "previous_team_id": "423, 64, 635, 249",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10030,
+    "previous_team_id": "49, 48, 92",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10031,
+    "previous_team_id": "",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10032,
+    "previous_team_id": 43,
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10033,
+    "previous_team_id": "47, 181",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10034,
+    "previous_team_id": 53,
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10035,
+    "previous_team_id": "834, 70, 279",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10036,
+    "previous_team_id": "",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10037,
+    "previous_team_id": "368, 65, 68, 59, 18",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10038,
+    "previous_team_id": "",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10039,
+    "previous_team_id": 46,
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10040,
+    "previous_team_id": "289, 87, 68",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10041,
+    "previous_team_id": "377, 45",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10042,
+    "previous_team_id": 52,
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10043,
+    "previous_team_id": "",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10044,
+    "previous_team_id": "349, 13",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10045,
+    "previous_team_id": "835,57, 836",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10046,
+    "previous_team_id": "695, 252, 462, 8, 27, 46, 53",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10047,
+    "previous_team_id": "",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10048,
+    "previous_team_id": "",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10049,
+    "previous_team_id": "350, 78, 59",
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10050,
+    "previous_team_id": 543,
+    "recent_team_id": 44
+  },
+  {
+    "player_id": 10051,
+    "previous_team_id": "288, 7",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10052,
+    "previous_team_id": "81, 92",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10053,
+    "previous_team_id": 837,
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10054,
+    "previous_team_id": "646, 27, 12",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10055,
+    "previous_team_id": "97, 24",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10056,
+    "previous_team_id": "68, 3",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10057,
+    "previous_team_id": 374,
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10058,
+    "previous_team_id": 488,
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10059,
+    "previous_team_id": "41, 185, 58, 5, 7",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10060,
+    "previous_team_id": "259, 253, 258, 67",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10061,
+    "previous_team_id": "188, 27",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10062,
+    "previous_team_id": "749, 81",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10063,
+    "previous_team_id": 267,
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10064,
+    "previous_team_id": "29, 75, 7",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10065,
+    "previous_team_id": "267, 81, 13",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10066,
+    "previous_team_id": 12,
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10067,
+    "previous_team_id": 94,
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10068,
+    "previous_team_id": 13,
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10069,
+    "previous_team_id": 375,
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10070,
+    "previous_team_id": 47,
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10071,
+    "previous_team_id": "380, 275",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10072,
+    "previous_team_id": "",
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10073,
+    "previous_team_id": 432,
+    "recent_team_id": 43
+  },
+  {
+    "player_id": 10074,
+    "previous_team_id": 174,
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10075,
+    "previous_team_id": "1, 41, 279",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10076,
+    "previous_team_id": "55, 43",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10077,
+    "previous_team_id": "374, 838, 72",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10078,
+    "previous_team_id": "189, 53, 19",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10079,
+    "previous_team_id": "839, 118, 524",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10080,
+    "previous_team_id": "380, 246, 14",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10081,
+    "previous_team_id": "42, 21, 11",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10082,
+    "previous_team_id": "840, 382",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10083,
+    "previous_team_id": 41,
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10084,
+    "previous_team_id": 44,
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10085,
+    "previous_team_id": "49, 189, 43, 39",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10086,
+    "previous_team_id": "41, 24, 45, 499",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10087,
+    "previous_team_id": "43, 46, 11",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10088,
+    "previous_team_id": "645, 712",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10089,
+    "previous_team_id": 354,
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10090,
+    "previous_team_id": "18, 247",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10091,
+    "previous_team_id": "45, 41, 11",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10092,
+    "previous_team_id": "",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10093,
+    "previous_team_id": "45, 43",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10094,
+    "previous_team_id": "357, 92, 45, 18",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10095,
+    "previous_team_id": 703,
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10096,
+    "previous_team_id": "188, 53",
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10097,
+    "previous_team_id": 54,
+    "recent_team_id": 45
+  },
+  {
+    "player_id": 10098,
+    "previous_team_id": 40,
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10099,
+    "previous_team_id": "24, 282, 13",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10100,
+    "previous_team_id": 304,
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10101,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10102,
+    "previous_team_id": "49, 92",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10103,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10104,
+    "previous_team_id": 841,
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10105,
+    "previous_team_id": "842, 13, 57",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10106,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10107,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10108,
+    "previous_team_id": "843, 460",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10109,
+    "previous_team_id": "267, 92, 49, 20",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10110,
+    "previous_team_id": "89, 95, 7",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10111,
+    "previous_team_id": "590, 43",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10112,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10113,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10114,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10115,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10116,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10117,
+    "previous_team_id": 41,
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10118,
+    "previous_team_id": 445,
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10119,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10120,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10121,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10122,
+    "previous_team_id": "",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10123,
+    "previous_team_id": "46, 43",
+    "recent_team_id": 46
+  },
+  {
+    "player_id": 10124,
+    "previous_team_id": "646, 67",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10125,
+    "previous_team_id": "844, 96",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10126,
+    "previous_team_id": "616, 267, 16, 15",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10127,
+    "previous_team_id": 58,
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10128,
+    "previous_team_id": "",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10129,
+    "previous_team_id": "",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10130,
+    "previous_team_id": "",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10131,
+    "previous_team_id": "476, 560",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10132,
+    "previous_team_id": "95, 81, 71",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10133,
+    "previous_team_id": "272, 87",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10134,
+    "previous_team_id": "46, 51",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10135,
+    "previous_team_id": 86,
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10136,
+    "previous_team_id": "724, 47, 279",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10137,
+    "previous_team_id": 169,
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10138,
+    "previous_team_id": "",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10139,
+    "previous_team_id": "296, 244",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10140,
+    "previous_team_id": "701, 253, 443",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10141,
+    "previous_team_id": 44,
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10142,
+    "previous_team_id": "",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10143,
+    "previous_team_id": "336, 32",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10144,
+    "previous_team_id": "",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10145,
+    "previous_team_id": "54, 53",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10146,
+    "previous_team_id": "",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10147,
+    "previous_team_id": 43,
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10148,
+    "previous_team_id": "782, 845, 489",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10149,
+    "previous_team_id": "",
+    "recent_team_id": 39
+  },
+  {
+    "player_id": 10150,
+    "previous_team_id": 49,
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10151,
+    "previous_team_id": 781,
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10152,
+    "previous_team_id": 50,
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10153,
+    "previous_team_id": "",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10154,
+    "previous_team_id": 325,
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10155,
+    "previous_team_id": 43,
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10156,
+    "previous_team_id": "349, 77, 52, 186",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10157,
+    "previous_team_id": "54, 44, 20, 619 ",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10158,
+    "previous_team_id": "",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10159,
+    "previous_team_id": "19, 271, 275",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10160,
+    "previous_team_id": "348, 64",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10161,
+    "previous_team_id": "43, 89, 39, 181 ",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10162,
+    "previous_team_id": "13, 41, 53, 54",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10163,
+    "previous_team_id": "41, 58",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10164,
+    "previous_team_id": "",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10165,
+    "previous_team_id": 846,
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10166,
+    "previous_team_id": 46,
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10167,
+    "previous_team_id": "",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10168,
+    "previous_team_id": "",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10169,
+    "previous_team_id": 27,
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10170,
+    "previous_team_id": "54 , 262",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10171,
+    "previous_team_id": 96,
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10172,
+    "previous_team_id": "",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10173,
+    "previous_team_id": "",
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10174,
+    "previous_team_id": 361,
+    "recent_team_id": 51
+  },
+  {
+    "player_id": 10175,
+    "previous_team_id": "67, 210",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10176,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10177,
+    "previous_team_id": "41, 27",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10178,
+    "previous_team_id": "41, 284",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10179,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10180,
+    "previous_team_id": "43, 124, 64, 7, 41",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10181,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10182,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10183,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10184,
+    "previous_team_id": 554,
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10185,
+    "previous_team_id": 52,
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10186,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10187,
+    "previous_team_id": "175, 187, 54, 44, 50",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10188,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10189,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10190,
+    "previous_team_id": "48, 189, 52",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10191,
+    "previous_team_id": "847, 703",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10192,
+    "previous_team_id": "54, 12, 39",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10193,
+    "previous_team_id": "555, 557, 451, 471",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10194,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10195,
+    "previous_team_id": "253, 248, 258",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10196,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10197,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10198,
+    "previous_team_id": 22,
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10199,
+    "previous_team_id": "42, 45",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10200,
+    "previous_team_id": "",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10201,
+    "previous_team_id": "731, 488, 14",
+    "recent_team_id": 54
+  },
+  {
+    "player_id": 10202,
+    "previous_team_id": 48,
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10203,
+    "previous_team_id": "254, 63 ",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10204,
+    "previous_team_id": "",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10205,
+    "previous_team_id": "",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10206,
+    "previous_team_id": "174, 51",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10207,
+    "previous_team_id": 64,
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10208,
+    "previous_team_id": "848 , 44",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10209,
+    "previous_team_id": "",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10210,
+    "previous_team_id": "244, 24, 1, 41, 7, 90, 577",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10211,
+    "previous_team_id": 404,
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10212,
+    "previous_team_id": 294,
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10213,
+    "previous_team_id": "850, 180 ",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10214,
+    "previous_team_id": "",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10215,
+    "previous_team_id": "326, 851, 179, 53 ",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10216,
+    "previous_team_id": 852,
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10217,
+    "previous_team_id": "853, 175, 179, 854, 855, 187 ",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10218,
+    "previous_team_id": "",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10219,
+    "previous_team_id": "",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10220,
+    "previous_team_id": 41,
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10221,
+    "previous_team_id": "13, 258, 27, 75",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10222,
+    "previous_team_id": "41, 2, 106, 20, 10, 19",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10223,
+    "previous_team_id": 260,
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10224,
+    "previous_team_id": 849,
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10225,
+    "previous_team_id": 42,
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10226,
+    "previous_team_id": "",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10227,
+    "previous_team_id": "187, 4 ",
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10228,
+    "previous_team_id": 332,
+    "recent_team_id": 184
+  },
+  {
+    "player_id": 10229,
+    "previous_team_id": 55,
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10230,
+    "previous_team_id": "",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10231,
+    "previous_team_id": "",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10232,
+    "previous_team_id": "",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10233,
+    "previous_team_id": "326, 34, 216, 856, 48",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10234,
+    "previous_team_id": 47,
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10235,
+    "previous_team_id": "",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10236,
+    "previous_team_id": 187,
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10237,
+    "previous_team_id": 45,
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10238,
+    "previous_team_id": 53,
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10239,
+    "previous_team_id": 47,
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10240,
+    "previous_team_id": "",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10241,
+    "previous_team_id": "180, 171",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10242,
+    "previous_team_id": "43, 23",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10243,
+    "previous_team_id": 172,
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10244,
+    "previous_team_id": "",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10245,
+    "previous_team_id": "",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10246,
+    "previous_team_id": 557,
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10247,
+    "previous_team_id": "",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10248,
+    "previous_team_id": "173, 188, 3, 46, 58",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10249,
+    "previous_team_id": "69, 172",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10250,
+    "previous_team_id": "646, 857, 279, 88, 188",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10251,
+    "previous_team_id": "89, 94, 82",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10252,
+    "previous_team_id": "",
+    "recent_team_id": 50
+  },
+  {
+    "player_id": 10253,
+    "previous_team_id": "858, 284, 49, 5, 46, 460, 247, 93, 75",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10254,
+    "previous_team_id": "44, 54 ",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10255,
+    "previous_team_id": 46,
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10256,
+    "previous_team_id": "",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10257,
+    "previous_team_id": "859, 860",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10258,
+    "previous_team_id": 39,
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10259,
+    "previous_team_id": 190,
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10260,
+    "previous_team_id": "241, 45, 53, 87",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10261,
+    "previous_team_id": "354, 53",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10262,
+    "previous_team_id": 233,
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10263,
+    "previous_team_id": "",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10264,
+    "previous_team_id": "35, 24, 76",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10265,
+    "previous_team_id": 12,
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10266,
+    "previous_team_id": "",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10267,
+    "previous_team_id": "861, 172,685,862",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10268,
+    "previous_team_id": "507, 304, 69",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10269,
+    "previous_team_id": 284,
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10270,
+    "previous_team_id": 54,
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10271,
+    "previous_team_id": "",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10272,
+    "previous_team_id": "177, 53 ",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10273,
+    "previous_team_id": "",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10274,
+    "previous_team_id": "",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10275,
+    "previous_team_id": "",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10276,
+    "previous_team_id": "",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10277,
+    "previous_team_id": "",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10278,
+    "previous_team_id": "",
+    "recent_team_id": 47
+  },
+  {
+    "player_id": 10279,
+    "previous_team_id": "279, 332, 7",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10280,
+    "previous_team_id": "86, 118, 90",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10281,
+    "previous_team_id": "863, 15, 105, 45",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10282,
+    "previous_team_id": 174,
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10283,
+    "previous_team_id": 55,
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10284,
+    "previous_team_id": 537,
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10285,
+    "previous_team_id": "12, 304, 27",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10286,
+    "previous_team_id": "353, 18",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10287,
+    "previous_team_id": "524, 284, 67",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10288,
+    "previous_team_id": 174,
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10289,
+    "previous_team_id": "864, 44",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10290,
+    "previous_team_id": "80, 87, 1, 499",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10291,
+    "previous_team_id": 41,
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10292,
+    "previous_team_id": "84, 246, 89",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10293,
+    "previous_team_id": "",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10294,
+    "previous_team_id": "53, 42",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10295,
+    "previous_team_id": 271,
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10296,
+    "previous_team_id": "",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10297,
+    "previous_team_id": "522, 282",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10298,
+    "previous_team_id": "",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10299,
+    "previous_team_id": 96,
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10300,
+    "previous_team_id": 531,
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10301,
+    "previous_team_id": "",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10302,
+    "previous_team_id": "",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10303,
+    "previous_team_id": "",
+    "recent_team_id": 53
+  },
+  {
+    "player_id": 10304,
+    "previous_team_id": 40,
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10305,
+    "previous_team_id": 40,
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10306,
+    "previous_team_id": "",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10307,
+    "previous_team_id": "",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10308,
+    "previous_team_id": "169, 43, 49, 46, 45, 712",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10309,
+    "previous_team_id": "53, 57 ",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10310,
+    "previous_team_id": "",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10311,
+    "previous_team_id": 42,
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10312,
+    "previous_team_id": "759, 61",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10313,
+    "previous_team_id": "94, 22",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10314,
+    "previous_team_id": "280, 866",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10315,
+    "previous_team_id": 55,
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10316,
+    "previous_team_id": 45,
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10317,
+    "previous_team_id": "40, 51",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10318,
+    "previous_team_id": "49, 68 ",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10319,
+    "previous_team_id": "281, 49",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10320,
+    "previous_team_id": 814,
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10321,
+    "previous_team_id": 44,
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10322,
+    "previous_team_id": 865,
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10323,
+    "previous_team_id": "42, 26, 54, 65",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10324,
+    "previous_team_id": "",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10325,
+    "previous_team_id": 185,
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10326,
+    "previous_team_id": "867, 868",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10327,
+    "previous_team_id": "869, 870, 556 ",
+    "recent_team_id": 169
+  },
+  {
+    "player_id": 10328,
+    "previous_team_id": "43, 177",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10329,
+    "previous_team_id": "872, 873, 51,874, 875, 876, 877, 878, 879, 880, 826, 487 ",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10330,
+    "previous_team_id": "44, 49",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10331,
+    "previous_team_id": "52, 75, 186 ",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10332,
+    "previous_team_id": 75,
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10333,
+    "previous_team_id": "53, 182 ",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10334,
+    "previous_team_id": 802,
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10335,
+    "previous_team_id": 881,
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10336,
+    "previous_team_id": "726, 528",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10337,
+    "previous_team_id": 173,
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10338,
+    "previous_team_id": "882,883, 884, 189, 52, 70 ",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10339,
+    "previous_team_id": "885, 81, 44",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10340,
+    "previous_team_id": "871,844",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10341,
+    "previous_team_id": "357, 5",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10342,
+    "previous_team_id": "",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10343,
+    "previous_team_id": 354,
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10344,
+    "previous_team_id": 267,
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10345,
+    "previous_team_id": "48, 174, 185",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10346,
+    "previous_team_id": 42,
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10347,
+    "previous_team_id": "358, 75, 453, 527 ",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10348,
+    "previous_team_id": "886, 887, 888,889, 186, 685, 890, 180",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10349,
+    "previous_team_id": "",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10350,
+    "previous_team_id": "19, 119",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10351,
+    "previous_team_id": "",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10352,
+    "previous_team_id": "",
+    "recent_team_id": 52
+  },
+  {
+    "player_id": 10353,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10354,
+    "previous_team_id": "40, 13, 575",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10355,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10356,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10357,
+    "previous_team_id": "46,177,48",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10358,
+    "previous_team_id": "185, 46, 92",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10359,
+    "previous_team_id": "40, 892, 174, 48 ",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10360,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10361,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10362,
+    "previous_team_id": "50, 77",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10363,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10364,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10365,
+    "previous_team_id": 50,
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10366,
+    "previous_team_id": 749,
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10367,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10368,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10369,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10370,
+    "previous_team_id": "802,891",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10371,
+    "previous_team_id": 51,
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10372,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10373,
+    "previous_team_id": 278,
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10374,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10375,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10376,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10377,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10378,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10379,
+    "previous_team_id": "",
+    "recent_team_id": 40
+  },
+  {
+    "player_id": 10380,
+    "previous_team_id": 39,
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10381,
+    "previous_team_id": "894, 895, 896, 685, 293 ",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10382,
+    "previous_team_id": "67, 89",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10383,
+    "previous_team_id": "57, 53",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10384,
+    "previous_team_id": "897, 55, 57, 52, 53, 48",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10385,
+    "previous_team_id": "353, 284",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10386,
+    "previous_team_id": "500, 13, 53, 58, 3",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10387,
+    "previous_team_id": "47, 2",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10388,
+    "previous_team_id": "255, 247, 246, 898, 899, 39",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10389,
+    "previous_team_id": "282, 29, 16, 89",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10390,
+    "previous_team_id": 43,
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10391,
+    "previous_team_id": 173,
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10392,
+    "previous_team_id": "900, 685, 51, 118, 53",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10393,
+    "previous_team_id": "173, 62",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10394,
+    "previous_team_id": 893,
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10395,
+    "previous_team_id": "189, 51 ",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10396,
+    "previous_team_id": "840, 349",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10397,
+    "previous_team_id": "724, 77",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10398,
+    "previous_team_id": 53,
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10399,
+    "previous_team_id": "43, 22",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10400,
+    "previous_team_id": "",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10401,
+    "previous_team_id": "",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10402,
+    "previous_team_id": 43,
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10403,
+    "previous_team_id": "",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10404,
+    "previous_team_id": "",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10405,
+    "previous_team_id": "",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10406,
+    "previous_team_id": "",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10407,
+    "previous_team_id": "",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10408,
+    "previous_team_id": "",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10409,
+    "previous_team_id": " 631, 630",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10410,
+    "previous_team_id": "",
+    "recent_team_id": 58
+  },
+  {
+    "player_id": 10411,
+    "previous_team_id": 901,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10412,
+    "previous_team_id": "904, 905, 53, 57, 13, 185, 15, 51",
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10413,
+    "previous_team_id": 40,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10414,
+    "previous_team_id": 177,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10415,
+    "previous_team_id": 44,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10416,
+    "previous_team_id": "43, 47",
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10417,
+    "previous_team_id": "42, 39",
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10418,
+    "previous_team_id": "53, 187",
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10419,
+    "previous_team_id": "68, 216, 62 ",
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10420,
+    "previous_team_id": "171,749",
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10421,
+    "previous_team_id": 902,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10422,
+    "previous_team_id": "84, 181 ",
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10423,
+    "previous_team_id": "184, 288",
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10424,
+    "previous_team_id": 903,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10425,
+    "previous_team_id": 424,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10426,
+    "previous_team_id": 47,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10427,
+    "previous_team_id": 45,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10428,
+    "previous_team_id": 178,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10429,
+    "previous_team_id": 349,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10430,
+    "previous_team_id": 49,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10431,
+    "previous_team_id": 901,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10432,
+    "previous_team_id": 41,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10433,
+    "previous_team_id": "906, 782, 377, 713",
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10434,
+    "previous_team_id": 44,
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10435,
+    "previous_team_id": "66, 75",
+    "recent_team_id": 55
+  },
+  {
+    "player_id": 10436,
+    "previous_team_id": "189, 278 ⚠️",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10437,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10438,
+    "previous_team_id": "184, 185",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10439,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10440,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10441,
+    "previous_team_id": "907, 44, 856, 58",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10442,
+    "previous_team_id": "501, 312, 100, 685, 185, 39, 188 ",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10443,
+    "previous_team_id": 194,
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10444,
+    "previous_team_id": 98,
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10445,
+    "previous_team_id": "908,909, 910, 178",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10446,
+    "previous_team_id": 46,
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10447,
+    "previous_team_id": "40, 54",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10448,
+    "previous_team_id": "186, 21 ",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10449,
+    "previous_team_id": 249,
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10450,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10451,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10452,
+    "previous_team_id": "253, 911, 912, 452, 455",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10453,
+    "previous_team_id": "376, 92",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10454,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10455,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10456,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10457,
+    "previous_team_id": "913, 914, 185, 52",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10458,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10459,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10460,
+    "previous_team_id": "46, 51,40 ",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10461,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10462,
+    "previous_team_id": "",
+    "recent_team_id": 42
+  },
+  {
+    "player_id": 10463,
+    "previous_team_id": "915, 55",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10464,
+    "previous_team_id": "47, 20",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10465,
+    "previous_team_id": "",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10466,
+    "previous_team_id": "256, 284, 3, 53",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10467,
+    "previous_team_id": "",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10468,
+    "previous_team_id": "336, 341",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10469,
+    "previous_team_id": "13, 29, 48, 615",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10470,
+    "previous_team_id": "349, 717, 703, 45, 19",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10471,
+    "previous_team_id": "",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10472,
+    "previous_team_id": 271,
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10473,
+    "previous_team_id": "58, 43",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10474,
+    "previous_team_id": "",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10475,
+    "previous_team_id": 89,
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10476,
+    "previous_team_id": 590,
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10477,
+    "previous_team_id": "",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10478,
+    "previous_team_id": 57,
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10479,
+    "previous_team_id": "181, 51",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10480,
+    "previous_team_id": 565,
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10481,
+    "previous_team_id": "53, 187, 188 ",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10482,
+    "previous_team_id": "75, 502, 181, 46",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10483,
+    "previous_team_id": "10, 12",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10484,
+    "previous_team_id": "",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10485,
+    "previous_team_id": "",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10486,
+    "previous_team_id": "94, 186, 118",
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10487,
+    "previous_team_id": 104,
+    "recent_team_id": 49
+  },
+  {
+    "player_id": 10488,
+    "previous_team_id": "56, 916, 182, 190",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10489,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10490,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10491,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10492,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10493,
+    "previous_team_id": 54,
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10494,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10495,
+    "previous_team_id": "51, 325",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10496,
+    "previous_team_id": "175,44",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10497,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10498,
+    "previous_team_id": 187,
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10499,
+    "previous_team_id": "685, 47",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10500,
+    "previous_team_id": 42,
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10501,
+    "previous_team_id": "52 , 188",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10502,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10503,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10504,
+    "previous_team_id": "172, 42",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10505,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10506,
+    "previous_team_id": "21, 9",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10507,
+    "previous_team_id": "39, 185, 58",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10508,
+    "previous_team_id": "917, 177, 611, 890, 918 , 866, 854",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10509,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10510,
+    "previous_team_id": "462, 241, 72",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10511,
+    "previous_team_id": 46,
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10512,
+    "previous_team_id": "",
+    "recent_team_id": 189
+  },
+  {
+    "player_id": 10513,
+    "previous_team_id": 179,
+    "recent_team_id": 189
   }
 ]
 }

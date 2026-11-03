@@ -48,6 +48,11 @@ const translations = {
     watch_ad_extra_round: "Nézz meg egy reklámot 15 újabb kérdésért",
     privacy_settings: "Adatvédelmi beállítások",
     points: "Pont",
+    daily_title: "Napi kihívás",
+daily_play: "Játssz most!",
+daily_next: "Következő:",
+daily_done: "A mai kihívás kész!",
+daily_share: "Megosztás",
   },
   en: {
     back: "Back",
@@ -96,6 +101,11 @@ const translations = {
     watch_ad_extra_round: "Watch an ad for 15 more questions",
     privacy_settings: "Privacy Settings",
     points: "Points",
+    daily_title: "Daily Challenge",
+daily_play: "Play now!",
+daily_next: "Next in:",
+daily_done: "Today's challenge is done!",
+daily_share: "Share",
   },
   
   de: {
@@ -145,6 +155,11 @@ const translations = {
     watch_ad_extra_round: "Sieh dir eine Werbung an für 15 weitere Fragen",
     privacy_settings: "Datenschutzeinstellungen",
     points: "Punkte",
+    daily_title: "Tägliche Challenge",
+daily_play: "Jetzt spielen!",
+daily_next: "Nächste in:",
+daily_done: "Die heutige Challenge ist geschafft!",
+daily_share: "Teilen",
   }
 };
 

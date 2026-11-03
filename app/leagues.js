@@ -21,7 +21,7 @@ import { useLanguage } from "../langContext";
 const LEAGUES = [
   { id: 1, name: "Premier League", enabled: true },
   // { id: 2, name: "Bundesliga", enabled: false },
-  // { id: 3, name: "LaLiga", enabled: false },
+  { id: 3, name: "LaLiga", enabled: true },
   // { id: 4, name: "Serie A", enabled: false },
   // { id: 5, name: "Ligue 1", enabled: false },
 ];

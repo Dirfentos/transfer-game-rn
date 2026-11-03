@@ -1,8 +1,8 @@
 // app/index.js
 import * as Device from "expo-device";
 import * as Notifications from "expo-notifications";
-import { useRouter } from "expo-router";
-import { useEffect, useState } from "react";
+import { useFocusEffect, useRouter } from "expo-router";
+import { useCallback, useEffect, useState } from "react";
 import {
   Image,
   ImageBackground,
@@ -18,6 +18,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import bg from "../assets/background.png";
 import logo from "../assets/logo.png";
 import { useLanguage } from "../langContext";
+import { getChallengeNumber, getDailyState } from "../utils/dailyChallenge";
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
@@ -28,14 +29,19 @@ Notifications.setNotificationHandler({
 });
 
 // NAPI 8:00 ÉRTESÍTÉS ÜTEMEZÉSE (általános függvény)
+const DAILY_ID = "daily-questions";
+
 async function scheduleDaily8amNotification({ title, body }) {
+  // régi ütemezés(ek) törlése, hogy ne duplikálódjon
+  await Notifications.cancelAllScheduledNotificationsAsync();
+
   await Notifications.scheduleNotificationAsync({
+    identifier: DAILY_ID,
     content: { title, body },
     trigger: {
       type: Notifications.SchedulableTriggerInputTypes.DAILY,
       hour: 8,
       minute: 0,
-      repeats: true,
     },
   });
 }
@@ -58,12 +64,54 @@ async function registerForPushNotificationsAsync({ title, body }) {
   await scheduleDaily8amNotification({ title, body });
 }
 
+// Hátralévő idő éjfélig "ÓÓ:PP:MM" formában
+function timeUntilMidnight() {
+  const now = new Date();
+  const next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+  const ms = next - now;
+  const h = Math.floor(ms / 3600000);
+  const m = Math.floor((ms % 3600000) / 60000);
+  const s = Math.floor((ms % 60000) / 1000);
+  const pad = (n) => String(n).padStart(2, "0");
+  return { ms, text: `${pad(h)}:${pad(m)}:${pad(s)}` };
+}
+
 export default function StartScreen() {
   const router = useRouter();
   const [langMenuOpen, setLangMenuOpen] = useState(false);
   const [showScoring, setShowScoring] = useState(false);
   const { lang, setLang, t } = useLanguage();
-    const [privacyOptionsRequired, setPrivacyOptionsRequired] = useState(false);
+  const [privacyOptionsRequired, setPrivacyOptionsRequired] = useState(false);
+
+  // NAPI KIHÍVÁS állapota (játszott-e ma, eredmény, streak)
+  const [daily, setDaily] = useState(null);
+  const [countdown, setCountdown] = useState("");
+
+  // Minden alkalommal frissül, amikor visszatérünk erre a képernyőre
+  useFocusEffect(
+    useCallback(() => {
+      let active = true;
+      getDailyState().then((s) => {
+        if (active) setDaily(s);
+      });
+      return () => {
+        active = false;
+      };
+    }, []),
+  );
+
+  // Visszaszámláló, ha ma már játszott; éjfélkor új kihívásra vált
+  useEffect(() => {
+    if (!daily?.playedToday) return;
+    const tick = () => {
+      const { ms, text } = timeUntilMidnight();
+      setCountdown(text);
+      if (ms <= 1000) getDailyState().then(setDaily);
+    };
+    tick();
+    const id = setInterval(tick, 1000);
+    return () => clearInterval(id);
+  }, [daily?.playedToday]);
 
   // Megnézzük, kell-e "Adatvédelmi beállítások" gomb (EU-ban igen)
   useEffect(() => {
@@ -89,27 +137,23 @@ export default function StartScreen() {
   };
 
   useEffect(() => {
-    // az aktuális nyelv alapján adjuk át a szöveget
     registerForPushNotificationsAsync({
       title: t("notifications_dailyTitle"),
       body: t("notifications_dailyBody"),
     });
-    // ha azt akarod, hogy nyelvváltáskor újraütemezzen,
-    // vedd fel a dependency listába: [lang]
-  }, []); // vagy [lang]
+  }, [lang]);
 
   const changeLang = async (code) => {
     await setLang(code);
     setLangMenuOpen(false);
-    // ha nyelvváltáskor újra akarod ütemezni:
-    // await registerForPushNotificationsAsync({
-    //   title: t("notifications.dailyTitle"),
-    //   body: t("notifications.dailyBody"),
-    // });
   };
 
   const handleStart = () => {
     router.push("/leagues");
+  };
+
+  const handleDaily = () => {
+    router.push("/daily");
   };
 
   return (
@@ -167,6 +211,39 @@ export default function StartScreen() {
         </View>
 
         <View style={styles.startWrapper}>
+          {/* NAPI KIHÍVÁS kártya */}
+          {daily && (
+            <Pressable
+              onPress={handleDaily}
+              style={({ pressed }) => [
+                styles.dailyCard,
+                pressed && styles.dailyCardPressed,
+              ]}
+            >
+              <View style={styles.dailyHeader}>
+                <Text style={styles.dailyTitle}>
+                  {t("daily_title")} #{getChallengeNumber()}
+                </Text>
+                {daily.current > 0 && (
+                  <Text style={styles.dailyStreak}>🔥 {daily.current}</Text>
+                )}
+              </View>
+
+              {daily.playedToday ? (
+                <>
+                  <Text style={styles.dailyResults}>
+                    {(daily.results || []).map((r) => (r ? "🟢" : "🔴")).join(" ")}
+                  </Text>
+                  <Text style={styles.dailySub}>
+                    {t("daily_next")} {countdown}
+                  </Text>
+                </>
+              ) : (
+                <Text style={styles.dailyPlay}>{t("daily_play")}</Text>
+              )}
+            </Pressable>
+          )}
+
           <Pressable
             onPress={handleStart}
             style={({ pressed }) => [
@@ -212,8 +289,6 @@ export default function StartScreen() {
   );
 }
 
-// (styles változatlan)
-
 const styles = StyleSheet.create({
   bg: { flex: 1, width: "100%", height: "100%" },
   safe: { flex: 1, backgroundColor: "transparent" },
@@ -256,6 +331,58 @@ const styles = StyleSheet.create({
     fontSize: 40,
     fontWeight: "bold",
     color: "#000",
+  },
+
+  // napi kihívás kártya
+  dailyCard: {
+    width: "85%",
+    maxWidth: 360,
+    marginBottom: 24,
+    paddingVertical: 14,
+    paddingHorizontal: 18,
+    borderRadius: 20,
+    backgroundColor: "rgba(15,23,42,0.9)",
+    borderWidth: 2,
+    borderColor: "#fdde2c",
+    shadowColor: "#000",
+    shadowOpacity: 0.5,
+    shadowRadius: 10,
+    shadowOffset: { width: 0, height: 4 },
+    elevation: 4,
+  },
+  dailyCardPressed: {
+    transform: [{ scale: 0.98 }],
+    opacity: 0.9,
+  },
+  dailyHeader: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+  },
+  dailyTitle: {
+    color: "#fdde2c",
+    fontSize: 20,
+    fontWeight: "700",
+  },
+  dailyStreak: {
+    color: "#e5e7eb",
+    fontSize: 18,
+    fontWeight: "700",
+  },
+  dailyPlay: {
+    marginTop: 6,
+    color: "#e5e7eb",
+    fontSize: 16,
+    fontWeight: "600",
+  },
+  dailyResults: {
+    marginTop: 6,
+    fontSize: 22,
+  },
+  dailySub: {
+    marginTop: 4,
+    color: "#9ca3af",
+    fontSize: 14,
   },
 
   // nyelvválasztó
@@ -361,7 +488,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  helpButtonText: {
+    helpButtonText: {
     color: "#e5e7eb",
     fontSize: 20,
     fontWeight: "700",
