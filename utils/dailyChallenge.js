@@ -3,7 +3,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 // A kulcsot ne nevezd át később, különben a mentett streak elveszik.
 const STORAGE_KEY = 'dailyChallenge_v1';
 // A napi kihívás indulásának napja – ebből lesz a "#1, #2, ..." sorszám.
-const LAUNCH_DATE = '2026-11-01';
+const LAUNCH_DATE = '2026-11-03';
 const DIFFICULTIES = ['easy', 'medium', 'hard'];
 
 // A previous_team_id lehet szám (42), szöveg ("267, 49, 68") vagy üres ("").
