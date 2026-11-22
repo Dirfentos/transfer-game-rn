@@ -69,6 +69,21 @@ export function getChallengeNumber(dateKey = todayKey()) {
   return Math.round(diff / 86400000) + 1;
 }
 
+const MONTHS = {
+  en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
+  hu: ['jan.', 'febr.', 'márc.', 'ápr.', 'máj.', 'jún.', 'júl.', 'aug.', 'szept.', 'okt.', 'nov.', 'dec.'],
+  de: ['Jan.', 'Feb.', 'März', 'Apr.', 'Mai', 'Juni', 'Juli', 'Aug.', 'Sept.', 'Okt.', 'Nov.', 'Dez.'],
+};
+
+// Rövid dátum: "Nov 22" / "nov. 22." / "22. Nov."
+export function formatShortDate(dateKey = todayKey(), lang = 'en') {
+  const [, m, d] = dateKey.split('-').map(Number);
+  const month = (MONTHS[lang] || MONTHS.en)[m - 1];
+  if (lang === 'hu') return `${month} ${d}.`;
+  if (lang === 'de') return `${d}. ${month}`;
+  return `${month} ${d}`;
+}
+
 async function load() {
   try {
     const raw = await AsyncStorage.getItem(STORAGE_KEY);

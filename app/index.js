@@ -18,7 +18,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import bg from "../assets/background.png";
 import logo from "../assets/logo.png";
 import { useLanguage } from "../langContext";
-import { getChallengeNumber, getDailyState } from "../utils/dailyChallenge";
+import { formatShortDate, getDailyState } from "../utils/dailyChallenge";
 
 Notifications.setNotificationHandler({
   handleNotification: async () => ({
@@ -222,8 +222,8 @@ export default function StartScreen() {
             >
               <View style={styles.dailyHeader}>
                 <Text style={styles.dailyTitle}>
-                  {t("daily_title")} #{getChallengeNumber()}
-                </Text>
+  {t("daily_title")} · {formatShortDate(undefined, lang)}
+</Text>
                 {daily.current > 0 && (
                   <Text style={styles.dailyStreak}>🔥 {daily.current}</Text>
                 )}
@@ -269,6 +269,7 @@ export default function StartScreen() {
             <Text style={styles.modalText}>{t("scoring_line2")}</Text>
             <Text style={styles.modalText}>{t("scoring_line3")}</Text>
             <Text style={styles.modalText}>{t("scoring_line4")}</Text>
+            <Text style={styles.modalText}>{t("scoring_line5")}</Text>
 
             {privacyOptionsRequired && (
               <Pressable onPress={openPrivacyOptions} style={styles.privacyButton}>

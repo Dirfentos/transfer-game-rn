@@ -1,5 +1,4 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
-import * as Notifications from "expo-notifications";
 import { useRouter } from "expo-router";
 import { useEffect, useRef, useState } from "react";
 import {
@@ -21,8 +20,9 @@ import { useRewardedAd } from "../../hooks/useRewardedAd";
 import { useLanguage } from "../../langContext";
 
 const ROUND_TIME = 15000; // 15 mp
-const DAILY_LIMIT = 15;
 const HINT_PENALTY = 25;
+const MAX_LIVES = 3; // ennyi élettel indul egy játék
+const MAX_REVIVES = 1; // ennyiszer lehet reklámmal +1 életet kérni egy játékban
 
 // idő formázása
 function formatMs(ms) {
@@ -52,10 +52,6 @@ const isNameMatch = (expectedFullName, guess) => {
   return expectedLast && expectedLast === guessLast;
 };
 
-// napi állapot kulcs nehézségenként
-const DAILY_STATE_KEY = (difficulty) => `dailyQuizState_${difficulty}`;
-const getToday = () => new Date().toISOString().slice(0, 10);
-
 export default function GameScreenInner({ leagueId, difficulty }) {
   const router = useRouter();
   const { t } = useLanguage();
@@ -82,13 +78,13 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   const [keyboardOffset, setKeyboardOffset] = useState(0);
   const debounceRef = useRef(null);
 
-  // napi limit state
-  const [answeredToday, setAnsweredToday] = useState(0);
-  const [hasScheduledNotifToday, setHasScheduledNotifToday] = useState(false);
-  const [showLimitModal, setShowLimitModal] = useState(false);
-  // jutalmazott reklám (+15 kérdés)
+  // életek
+  const [lives, setLives] = useState(MAX_LIVES);
+  const [revivesUsed, setRevivesUsed] = useState(0);
+  const [showGameOver, setShowGameOver] = useState(false);
+  // jutalmazott reklám (+1 élet)
   const { loaded: adLoaded, show: showRewardedAd } = useRewardedAd();
-  const [extraRoundTrigger, setExtraRoundTrigger] = useState(0);
+  const [reviveTrigger, setReviveTrigger] = useState(0);
 
   // hint boxok (4 darab)
   const [visibleHints, setVisibleHints] = useState([
@@ -195,83 +191,8 @@ export default function GameScreenInner({ leagueId, difficulty }) {
     }
   };
 
-  // ----- Napi állapot betöltése nehézségenként -----
-  useEffect(() => {
-    const loadDailyState = async () => {
-      try {
-        const raw = await AsyncStorage.getItem(DAILY_STATE_KEY(difficulty));
-        const today = getToday();
-
-        if (!raw) {
-          setAnsweredToday(0);
-          setHasScheduledNotifToday(false);
-          return;
-        }
-
-        const data = JSON.parse(raw);
-
-        if (data.date !== today) {
-          setAnsweredToday(0);
-          setHasScheduledNotifToday(false);
-        } else {
-          setAnsweredToday(data.answered ?? 0);
-          setHasScheduledNotifToday(data.hasScheduledNotif ?? false);
-        }
-      } catch (e) {
-        console.log("loadDailyState error", e);
-        setAnsweredToday(0);
-        setHasScheduledNotifToday(false);
-      }
-    };
-
-    loadDailyState();
-  }, [difficulty]);
-
-  const saveDailyState = async (answered, scheduled) => {
-    try {
-      await AsyncStorage.setItem(
-        DAILY_STATE_KEY(difficulty),
-        JSON.stringify({
-          date: getToday(),
-          answered,
-          hasScheduledNotif: scheduled,
-        }),
-      );
-    } catch (e) {
-      console.log("saveDailyState error", e);
-    }
-  };
-
-  const scheduleNextDayQuizNotification = async () => {
-    try {
-      const now = new Date();
-      const tomorrow = new Date(now);
-      tomorrow.setDate(now.getDate() + 1);
-      tomorrow.setHours(9, 0, 0, 0);
-
-      await Notifications.scheduleNotificationAsync({
-        content: {
-          title: "Új kérdések elérhetők!",
-          body: "Gyere vissza a foci átigazolós kvízhez.",
-        },
-        trigger: {
-          type: Notifications.SchedulableTriggerInputTypes.DATE,
-          date: tomorrow,
-        },
-      });
-    } catch (e) {
-      console.log("scheduleNextDayQuizNotification error", e);
-    }
-  };
-
   // ----- Round betöltés -----
   const loadRound = async (retry = 0) => {
-    if (answeredToday >= DAILY_LIMIT) {
-      setShowLimitModal(true);
-      setIsGuessDisabled(false);
-      return;
-    }
-
     setLoading(true);
     try {
       const data = await fetchRound(leagueId, difficulty);
@@ -297,64 +218,134 @@ export default function GameScreenInner({ leagueId, difficulty }) {
     }
   };
 
+  // ----- Folyamatban lévő játék mentése ligánként + nehézségenként -----
+  // Ha a játékos kilép a ligaválasztóba, majd visszajön, innen folytatja:
+  // pontszám, életek, újraélesztések és a még meg nem válaszolt kérdés.
+  const RUN_KEY = `runState_${leagueId}_${difficulty}`;
+  const [runLoaded, setRunLoaded] = useState(false);
+
   useEffect(() => {
-    loadRound();
+    let active = true;
+    const restoreRun = async () => {
+      let saved = null;
+      try {
+        const raw = await AsyncStorage.getItem(RUN_KEY);
+        saved = raw ? JSON.parse(raw) : null;
+      } catch (e) {
+        console.log("restoreRun error", e);
+      }
+      if (!active) return;
+
+      if (!saved) {
+        setRunLoaded(true);
+        loadRound();
+        return;
+      }
+
+      let restoredLives = saved.lives ?? MAX_LIVES;
+      let restoredRevives = saved.revivesUsed ?? 0;
+      // Ha a reklám közben újratöltődött a képernyő (friss, 2 percen belüli
+      // jelölés), megadjuk a +1 életet, ami a reklámért járt.
+      const adFresh =
+        saved.adPendingTs && Date.now() - saved.adPendingTs < 2 * 60 * 1000;
+      if (adFresh && restoredLives <= 0) {
+        restoredLives = 1;
+        restoredRevives += 1;
+      }
+
+      setScore(saved.score || 0);
+      setLives(restoredLives);
+      setRevivesUsed(restoredRevives);
+      setRunLoaded(true);
+
+      if (restoredLives <= 0) {
+        // vége volt a játéknak: a „Game over” ablak fogadja
+        setLoading(false);
+        setShowGameOver(true);
+        if (saved.round) {
+          setRound(saved.round);
+          setHasGuessedThisRound(true);
+          setIsGuessDisabled(true);
+        }
+        return;
+      }
+
+      if (saved.round && !saved.guessed) {
+        // a félbehagyott kérdés folytatódik (ugyanazokkal a megnyitott segítségekkel)
+        setRound(saved.round);
+        setVisibleHints(saved.visibleHints || [false, false, false, false]);
+        setUsedHints(saved.usedHints || 0);
+        setHasGuessedThisRound(false);
+        setIsGuessDisabled(false);
+        setLoading(false);
+        startTimer();
+      } else {
+        loadRound();
+      }
+    };
+    restoreRun();
+    return () => {
+      active = false;
+    };
   }, [leagueId, difficulty]);
 
-  // ----- Napi számláló + értesítés közös logika -----
-  const incrementDailyCounter = async () => {
-    const newAnsweredToday = answeredToday + 1;
-    setAnsweredToday(newAnsweredToday);
+  // minden változáskor elmentjük az állást
+  useEffect(() => {
+    if (!runLoaded) return;
+    AsyncStorage.setItem(
+      RUN_KEY,
+      JSON.stringify({
+        score,
+        lives,
+        revivesUsed,
+        round,
+        guessed: hasGuessedThisRound,
+        visibleHints,
+        usedHints,
+      }),
+    ).catch((e) => console.log("saveRun error", e));
+  }, [
+    runLoaded,
+    score,
+    lives,
+    revivesUsed,
+    round,
+    hasGuessedThisRound,
+    visibleHints,
+    usedHints,
+  ]);
 
-    let scheduled = hasScheduledNotifToday;
-    if (newAnsweredToday >= DAILY_LIMIT && !hasScheduledNotifToday) {
-      
-      scheduled = true;
-      setShowLimitModal(true);
-    }
-
-    await saveDailyState(newAnsweredToday, scheduled);
+  // ----- Élet levonása rossz tipp / „Nem tudom” után -----
+  // Visszaadja az új életszámot.
+  const loseLife = () => {
+    const newLives = Math.max(0, lives - 1);
+    setLives(newLives);
+    return newLives;
   };
 
-  // ----- Reklám végignézése után: +15 kérdés -----
-const restorePendingScore = async () => {
-  try {
-    const raw = await AsyncStorage.getItem("pendingRunScore");
-    if (!raw) return;
-    const saved = JSON.parse(raw);
-    if (
-      String(saved.leagueId) === String(leagueId) &&
-      saved.difficulty === difficulty
-    ) {
-      setScore(saved.score || 0);
-    }
-    await AsyncStorage.removeItem("pendingRunScore");
-  } catch (e) {
-    console.log("restorePendingScore error", e);
-  }
-};
+  // ----- Új játék: pont, életek, újraélesztések nullázása -----
+  const startNewGame = () => {
+    setShowGameOver(false);
+    setScore(0);
+    setLives(MAX_LIVES);
+    setRevivesUsed(0);
+    loadRound();
+  };
 
-// ha a reklám alatt újratöltődött a képernyő, itt állítjuk vissza
-useEffect(() => {
-  restorePendingScore();
-}, [leagueId, difficulty]);
-  // ----- Reklám végignézése után: +15 kérdés -----
-  const grantExtraRound = async () => {
-    
-    const newAnsweredToday = Math.max(0, answeredToday - DAILY_LIMIT);
-    setAnsweredToday(newAnsweredToday);
-    await saveDailyState(newAnsweredToday, hasScheduledNotifToday);
-    setShowLimitModal(false);
-    setExtraRoundTrigger((n) => n + 1);
+  // ----- Reklám végignézése után: +1 élet -----
+  const grantExtraLife = () => {
+    setLives(1);
+    setRevivesUsed((n) => n + 1);
+    setShowGameOver(false);
+    setReviveTrigger((n) => n + 1);
   };
 
   // Az új kört csak a state frissülése után töltjük be
   useEffect(() => {
-    if (extraRoundTrigger > 0) {
+    if (reviveTrigger > 0) {
       loadRound();
     }
-  }, [extraRoundTrigger]);
-
+  }, [reviveTrigger]);
 
   // ----- Tipp beküldése -----
   const handleSubmitGuess = async () => {
@@ -365,6 +356,7 @@ useEffect(() => {
     if (!finalGuess) return;
 
     setHasGuessedThisRound(true);
+    setIsGuessDisabled(true); // egy körben csak egyszer lehet tippelni
 
     stopTimer();
     const elapsedMs = ROUND_TIME - timeLeft;
@@ -421,14 +413,14 @@ useEffect(() => {
           source: "guess",
         };
       } else {
+        const livesLeft = loseLife();
         updatedResult = {
           ...updatedResult,
           finalScore: score,
+          livesLeft,
           source: "guess",
         };
       }
-
-      await incrementDailyCounter();
 
       setResult(updatedResult);
       setOpenSug(false);
@@ -443,17 +435,18 @@ useEffect(() => {
     if (isGuessDisabled) return;
 
     setHasGuessedThisRound(true);
+    setIsGuessDisabled(true);
     stopTimer();
 
     try {
+      const livesLeft = loseLife();
       const updatedResult = {
         correct: false,
         expected: round.player_name,
         finalScore: score,
+        livesLeft,
         source: "idontknow",
       };
-
-      await incrementDailyCounter();
 
       setResult(updatedResult);
       setOpenSug(false);
@@ -505,15 +498,42 @@ useEffect(() => {
   }, [guess, leagueId, difficulty]);
 
   // ----- Popup bezárás / új kör a popupból -----
+  // Ha elfogytak az életek, a popup után a „Vége” ablak jön
   const closeResult = () => {
     setResult(null);
-    // NEM tiltom le a guess gombot
+    if (lives <= 0) setShowGameOver(true);
   };
 
   const nextRoundFromPopup = () => {
     setResult(null);
+    if (lives <= 0) {
+      setShowGameOver(true);
+      return;
+    }
     loadRound();
   };
+
+  // Reklám indítása a „Vége” ablakból
+  const handleWatchAdForLife = async () => {
+    setShowGameOver(false);
+    // jelölés arra az esetre, ha a reklám alatt újratöltődne a képernyő
+    try {
+      await AsyncStorage.setItem(
+        RUN_KEY,
+        JSON.stringify({
+          score,
+          lives,
+          revivesUsed,
+          round,
+          guessed: true,
+          adPendingTs: Date.now(),
+        }),
+      );
+    } catch {}
+    setTimeout(() => showRewardedAd(grantExtraLife), 400);
+  };
+
+  const canRevive = adLoaded && revivesUsed < MAX_REVIVES;
 
   // ----- Új játék (reset popup – opcionális) -----
   const handleNewGameClick = () => {
@@ -535,10 +555,6 @@ useEffect(() => {
   }
 
   if (!round?.teams?.length) {
-    if (answeredToday >= DAILY_LIMIT) {
-      return <View style={styles.noDataWrapper} />;
-    }
-
     return (
       <View style={styles.noDataWrapper}>
         <Text style={styles.noDataText}>{t("nodata")}</Text>
@@ -581,11 +597,15 @@ useEffect(() => {
 
       {/* Sötét box */}
       <View style={styles.box}>
+        <Text style={styles.livesRow}>
+          {"❤️".repeat(lives)}
+          {"🖤".repeat(Math.max(0, MAX_LIVES - lives))}
+        </Text>
         <Text style={styles.boxTitle}>{t("game_ask")}</Text>
 
         <View style={styles.transferRow}>
-          {round.teams.map((t, idx) => (
-            <View key={`${t.id}-${idx}`} style={styles.transferItem}>
+          {round.teams.map((team, idx) => (
+            <View key={`${team.id}-${idx}`} style={styles.transferItem}>
               {idx > 0 && (
                 <Image
                   source={transferIcon}
@@ -593,7 +613,7 @@ useEffect(() => {
                   resizeMode="contain"
                 />
               )}
-              <Text style={styles.transferText}>{t.name}</Text>
+              <Text style={styles.transferText}>{team.name}</Text>
             </View>
           ))}
         </View>
@@ -732,6 +752,17 @@ useEffect(() => {
 
       {/* Gombok a box alatt – Tippelj + Nem tudom */}
       <View style={styles.buttonsRow}>
+        {hasGuessedThisRound ? (
+          <Pressable
+            onPress={nextRoundFromPopup}
+            style={[styles.mainButton, styles.mainButtonActive]}
+          >
+            <Text style={styles.mainButtonText}>
+              {lives <= 0 ? t("game_over") : t("next")}
+            </Text>
+          </Pressable>
+        ) : (
+        <>
         <Pressable
           onPress={handleSubmitGuess}
           disabled={isGuessDisabled}
@@ -748,6 +779,8 @@ useEffect(() => {
         <Pressable onPress={handleIDontKnow} style={styles.secondaryButton}>
           <Text style={styles.secondaryButtonText}>{t("dunno")}</Text>
         </Pressable>
+        </>
+        )}
       </View>
 
       {/* Felugró ablak a találat után */}
@@ -806,12 +839,23 @@ useEffect(() => {
                 <Text style={styles.modalBold}>{result.finalScore ?? 0}</Text>
               </Text>
 
+              {!result.correct && typeof result.livesLeft === "number" && (
+                <Text style={styles.modalText}>
+                  {t("lives_left")}{" "}
+                  <Text style={styles.modalBold}>
+                    {"❤️".repeat(result.livesLeft) || "0"}
+                  </Text>
+                </Text>
+              )}
+
               <View style={styles.modalButtonsRow}>
                 <Pressable
                   onPress={nextRoundFromPopup}
                   style={styles.modalPrimaryButton}
                 >
-                  <Text style={styles.modalPrimaryButtonText}>{t("next")}</Text>
+                  <Text style={styles.modalPrimaryButtonText}>
+                    {lives <= 0 ? t("game_over") : t("next")}
+                  </Text>
                 </Pressable>
 
                 <Pressable
@@ -871,56 +915,60 @@ useEffect(() => {
         </View>
       </Modal>
 
-      {/* Napi limit popup */}
+      {/* Vége a játéknak popup */}
       <Modal
-        visible={showLimitModal}
+        visible={showGameOver}
         transparent
         animationType="fade"
         statusBarTranslucent={true}
-        onRequestClose={() => setShowLimitModal(false)}
+        onRequestClose={() => setShowGameOver(false)}
       >
         <View style={styles.modalOverlay}>
           <View style={[styles.modalContent, styles.modalConfirm]}>
-            <Text style={styles.modalTitle}>{t("enough_question")}</Text>
-            <Text style={styles.modalText}>{t("come_back")}</Text>
-            {adLoaded && (
+            <Text style={styles.modalIcon}>💔</Text>
+            <Text style={styles.modalTitle}>{t("game_over")}</Text>
+            <Text style={styles.modalText}>
+              {t("final_score")}{" "}
+              <Text style={styles.modalBold}>{score}</Text>
+            </Text>
+            {score > 0 && score >= highScore && (
+              <Text style={[styles.modalText, styles.modalTitleCorrect]}>
+                🏆 {t("new_record")}
+              </Text>
+            )}
+
+            {canRevive && (
               <Pressable
-                onPress={async () => {
-                  setShowLimitModal(false);
-                  await AsyncStorage.setItem(
-                    "pendingRunScore",
-                    JSON.stringify({ leagueId, difficulty, score }),
-                  );
-                  setTimeout(() => showRewardedAd(grantExtraRound), 400);
-                }}
+                onPress={handleWatchAdForLife}
                 style={({ pressed }) => [
                   styles.adButton,
                   pressed && styles.adButtonPressed,
                 ]}
               >
                 <Text style={styles.adButtonText}>
-                  ▶ {t("watch_ad_extra_round")}
+                  ▶ {t("watch_ad_extra_life")}
                 </Text>
               </Pressable>
             )}
+
             <View style={styles.modalButtonsRow}>
               <Pressable
-                onPress={() => {
-                  setShowLimitModal(false);
-                  router.replace("/leagues");
-                }}
+                onPress={startNewGame}
                 style={styles.modalPrimaryButton}
               >
-                <Text style={styles.modalPrimaryButtonText}>{t("back")}</Text>
+                <Text style={styles.modalPrimaryButtonText}>
+                  {t("new_game")}
+                </Text>
               </Pressable>
 
               <Pressable
-                onPress={() => setShowLimitModal(false)}
+                onPress={() => {
+                  setShowGameOver(false);
+                  router.replace("/leagues");
+                }}
                 style={styles.modalSecondaryButton}
               >
-                <Text style={styles.modalSecondaryButtonText}>
-                  {t("close")}
-                </Text>
+                <Text style={styles.modalSecondaryButtonText}>{t("back")}</Text>
               </Pressable>
             </View>
           </View>
@@ -1026,6 +1074,12 @@ const styles = StyleSheet.create({
     borderRadius: 30,
     borderWidth: 1,
     borderColor: "rgba(148,163,253,0.18)",
+  },
+  livesRow: {
+    fontSize: 18,
+    textAlign: "center",
+    marginBottom: 6,
+    letterSpacing: 2,
   },
   boxTitle: {
     fontSize: 24,
