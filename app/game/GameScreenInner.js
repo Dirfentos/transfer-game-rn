@@ -18,6 +18,7 @@ import { fetchRound, fetchSuggestions, submitGuess } from "../../api";
 import transferIcon from "../../assets/transfer_icon.png";
 import { useRewardedAd } from "../../hooks/useRewardedAd";
 import { useLanguage } from "../../langContext";
+import { registerGameAndMaybeAsk } from "../../utils/review";
 
 const ROUND_TIME = 15000; // 15 mp
 const HINT_PENALTY = 25;
@@ -85,6 +86,8 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   // jutalmazott reklám (+1 élet)
   const { loaded: adLoaded, show: showRewardedAd } = useRewardedAd();
   const [reviveTrigger, setReviveTrigger] = useState(0);
+  // értékeléskérés: játékonként csak egyszer vizsgáljuk
+  const reviewCheckedRef = useRef(false);
 
   // hint boxok (4 darab)
   const [visibleHints, setVisibleHints] = useState([
@@ -325,6 +328,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
 
   // ----- Új játék: pont, életek, újraélesztések nullázása -----
   const startNewGame = () => {
+    reviewCheckedRef.current = false;
     setShowGameOver(false);
     setScore(0);
     setLives(MAX_LIVES);
@@ -339,6 +343,17 @@ export default function GameScreenInner({ leagueId, difficulty }) {
     setShowGameOver(false);
     setReviveTrigger((n) => n + 1);
   };
+
+  // ----- Értékeléskérés a játék végén -----
+  // Csak új rekordnál kérünk (jó élmény), és a review.js-ben lévő
+  // feltételek (min. 5 játék, 60 nap szünet) is teljesülnek.
+  useEffect(() => {
+    if (!showGameOver || reviewCheckedRef.current) return;
+    reviewCheckedRef.current = true;
+    const isNewRecord = score > 0 && score >= highScore;
+    const timer = setTimeout(() => registerGameAndMaybeAsk(isNewRecord), 1000);
+    return () => clearTimeout(timer);
+  }, [showGameOver]);
 
   // Az új kört csak a state frissülése után töltjük be
   useEffect(() => {

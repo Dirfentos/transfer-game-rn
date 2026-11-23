@@ -76,6 +76,16 @@ function timeUntilMidnight() {
   return { ms, text: `${pad(h)}:${pad(m)}:${pad(s)}` };
 }
 
+// Elérhető nyelvek a nyelvválasztóhoz
+const LANGUAGES = [
+  { code: "en", label: "English" },
+  { code: "hu", label: "Magyar" },
+  { code: "de", label: "Deutsch" },
+  { code: "es", label: "Español" },
+  { code: "it", label: "Italiano" },
+  { code: "fr", label: "Français" },
+];
+
 export default function StartScreen() {
   const router = useRouter();
   const [langMenuOpen, setLangMenuOpen] = useState(false);
@@ -178,30 +188,28 @@ export default function StartScreen() {
             style={styles.langButton}
           >
             <Text style={styles.langButtonText}>
-              {lang === "hu" ? "HU" : lang === "de" ? "DE" : "EN"}
+              {(lang || "en").toUpperCase()}
             </Text>
           </Pressable>
 
           {langMenuOpen && (
             <View style={styles.langMenu}>
-              <Pressable
-                onPress={() => changeLang("en")}
-                style={styles.langItem}
-              >
-                <Text style={styles.langItemText}>English</Text>
-              </Pressable>
-              <Pressable
-                onPress={() => changeLang("hu")}
-                style={styles.langItem}
-              >
-                <Text style={styles.langItemText}>Magyar</Text>
-              </Pressable>
-              <Pressable
-                onPress={() => changeLang("de")}
-                style={styles.langItem}
-              >
-                <Text style={styles.langItemText}>Deutsch</Text>
-              </Pressable>
+              {LANGUAGES.map(({ code, label }) => (
+                <Pressable
+                  key={code}
+                  onPress={() => changeLang(code)}
+                  style={styles.langItem}
+                >
+                  <Text
+                    style={[
+                      styles.langItemText,
+                      lang === code && styles.langItemTextActive,
+                    ]}
+                  >
+                    {label}
+                  </Text>
+                </Pressable>
+              ))}
             </View>
           )}
         </View>
@@ -421,6 +429,10 @@ const styles = StyleSheet.create({
   langItemText: {
     color: "#e5e7eb",
     fontSize: 14,
+  },
+  langItemTextActive: {
+    color: "#fdde2c",
+    fontWeight: "700",
   },
 
   modalWrapper: {

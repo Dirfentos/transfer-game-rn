@@ -1,18 +1,15 @@
 // app/game.js
-import React, { useState } from "react";
+import { useLocalSearchParams, useRouter } from "expo-router";
 import {
+  ImageBackground,
   SafeAreaView,
   StatusBar,
-  View,
-  Pressable,
-  Text,
   StyleSheet,
-  ImageBackground,
+  View,
 } from "react-native";
-import { useLocalSearchParams, useRouter } from "expo-router";
-import GameScreenInner from "./game/GameScreenInner";
 import bg from "../assets/background.png";
 import { useLanguage } from "../langContext";
+import GameScreenInner from "./game/GameScreenInner";
 
 // app/game.js
 export default function GameRoute() {
@@ -39,14 +36,13 @@ export default function GameRoute() {
           <GameScreenInner
             leagueId={String(leagueId)}
             difficulty={String(difficulty)}
-            onBack={handleBack}   // <-- ÚJ
+            onBack={handleBack} // <-- ÚJ
           />
         </View>
       </SafeAreaView>
     </ImageBackground>
   );
 }
-
 
 const styles = StyleSheet.create({
   bg: {
@@ -72,12 +68,12 @@ const styles = StyleSheet.create({
     borderRadius: 999,
     backgroundColor: "rgba(15,23,42,0.9)",
     borderWidth: 1,
-  borderColor: "rgba(148,163,184,0.5)",
-  shadowColor: "#000",
-  shadowOpacity: 0.3,
-  shadowRadius: 5,
-  shadowOffset: { width: 0, height: 2 },
-  elevation: 3,
+    borderColor: "rgba(148,163,184,0.5)",
+    shadowColor: "#000",
+    shadowOpacity: 0.3,
+    shadowRadius: 5,
+    shadowOffset: { width: 0, height: 2 },
+    elevation: 3,
   },
   backText: {
     color: "white",
