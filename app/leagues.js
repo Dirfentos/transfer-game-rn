@@ -23,8 +23,16 @@ const LEAGUES = [
   { id: 2, name: "Bundesliga", enabled: true },
   { id: 3, name: "LaLiga", enabled: true },
   { id: 4, name: "Serie A", enabled: true },
-  { id: 5, name: "Ligue 1", enabled: false },
+  // a legendák mind közepesek, ezért ott csak egy nehézség választható
+  { id: 104, name: "Legends", enabled: true, difficulties: ["medium"] },
 ];
+
+const ALL_DIFFICULTIES = ["easy", "medium", "hard"];
+const DIFF_STYLE = {
+  easy: "diffEasy",
+  medium: "diffMedium",
+  hard: "diffHard",
+};
 
 export default function LeagueSelectScreen() {
   const router = useRouter();
@@ -185,45 +193,22 @@ export default function LeagueSelectScreen() {
 
                 {isSelected && l.enabled && (
                   <View style={styles.diffRow}>
-                    <Pressable
-                      onPress={() => handleDifficulty("easy")}
-                      style={[styles.diffButton, styles.diffEasy]}
-                    >
-                      <Text
-                        style={styles.diffText}
-                        numberOfLines={1}
-                        adjustsFontSizeToFit
-                        minimumFontScale={0.8}
+                    {(l.difficulties || ALL_DIFFICULTIES).map((diff) => (
+                      <Pressable
+                        key={diff}
+                        onPress={() => handleDifficulty(diff)}
+                        style={[styles.diffButton, styles[DIFF_STYLE[diff]]]}
                       >
-                        {t("easy")}
-                      </Text>
-                    </Pressable>
-                    <Pressable
-                      onPress={() => handleDifficulty("medium")}
-                      style={[styles.diffButton, styles.diffMedium]}
-                    >
-                      <Text
-                        style={styles.diffText}
-                        numberOfLines={1}
-                        adjustsFontSizeToFit
-                        minimumFontScale={0.8}
-                      >
-                        {t("medium")}
-                      </Text>
-                    </Pressable>
-                    <Pressable
-                      onPress={() => handleDifficulty("hard")}
-                      style={[styles.diffButton, styles.diffHard]}
-                    >
-                      <Text
-                        style={styles.diffText}
-                        numberOfLines={1}
-                        adjustsFontSizeToFit
-                        minimumFontScale={0.8}
-                      >
-                        {t("hard")}
-                      </Text>
-                    </Pressable>
+                        <Text
+                          style={styles.diffText}
+                          numberOfLines={1}
+                          adjustsFontSizeToFit
+                          minimumFontScale={0.8}
+                        >
+                          {t(diff)}
+                        </Text>
+                      </Pressable>
+                    ))}
                   </View>
                 )}
               </View>

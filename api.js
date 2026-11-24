@@ -43,6 +43,10 @@ function getLeaguePlayers(leagueId) {
   return PLAYERS_BY_LEAGUE.get(String(leagueId)) || [];
 }
 
+// A legendák „jelenlegi csapata” csak egy gyűjtőcsapat (Legends),
+// ezt nem mutatjuk a pályafutás végén
+const LEGENDS_LEAGUE_ID = "104";
+
 const normDiff = (d) => String(d || "").toLowerCase().trim();
 
 // kisbetű, ékezetek nélkül (Guler -> Güler is megtalálja)
@@ -133,7 +137,10 @@ function buildTeamsForPlayer(player) {
 
   const allIds = [...prevIds];
   if (tr.recent_team_id !== "" && tr.recent_team_id != null) {
-    allIds.push(String(tr.recent_team_id));
+    const recent = TEAM_BY_ID.get(String(tr.recent_team_id));
+    if (!recent || String(recent.league_id) !== LEGENDS_LEAGUE_ID) {
+      allIds.push(String(tr.recent_team_id));
+    }
   }
 
   return allIds
@@ -150,6 +157,7 @@ export async function fetchRound(leagueId, difficulty) {
   return {
     player_id: player.id,
     player_name: player.player, // JSON-ban: "player"
+    difficulty: normDiff(player.difficulty), // a játékos valódi nehézsége (achievementekhez)
     teams,
     position: player.position,
     nation: player.nation,
@@ -159,11 +167,20 @@ export async function fetchRound(leagueId, difficulty) {
 }
 
 // ---- 4) Tipp ellenőrzése – teljesen helyben ----
+
+// Becenevek: amikor a játékost mindenki másképp ismeri, mint a teljes neve.
+// Kulcs: játékos id, érték: elfogadott alternatív nevek.
+const NICKNAMES = {
+  90002: ["Ronaldo", "R9"], // Ronaldo Nazário
+};
+
 export async function submitGuess(playerId, guess, elapsedMs) {
   const player = ALL_PLAYERS.find((p) => String(p.id) === String(playerId));
 
   const realName = player ? player.player : "";
-  const correct = normalizeText(realName) === normalizeText(guess);
+  const g = normalizeText(guess);
+  const accepted = [realName, ...(NICKNAMES[playerId] || [])];
+  const correct = accepted.some((name) => normalizeText(name) === g);
 
   return {
     correct,

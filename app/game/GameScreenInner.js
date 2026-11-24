@@ -440,7 +440,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
         };
         onAnswer({
           correct: true,
-          difficulty,
+          difficulty: round.difficulty || difficulty,
           leagueId,
           timeMs: elapsedMs,
           livesLeft: lives,
@@ -456,7 +456,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
         };
         onAnswer({
           correct: false,
-          difficulty,
+          difficulty: round.difficulty || difficulty,
           leagueId,
           timeMs: elapsedMs,
           livesLeft,
@@ -491,7 +491,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
       };
       onAnswer({
         correct: false,
-        difficulty,
+        difficulty: round.difficulty || difficulty,
         leagueId,
         timeMs: ROUND_TIME - timeLeft,
         livesLeft,
