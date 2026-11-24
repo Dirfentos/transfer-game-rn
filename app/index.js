@@ -86,6 +86,7 @@ const LANGUAGES = [
   { code: "fr", label: "Français" },
 ];
 
+
 export default function StartScreen() {
   const router = useRouter();
   const [langMenuOpen, setLangMenuOpen] = useState(false);
@@ -166,18 +167,32 @@ export default function StartScreen() {
     router.push("/daily");
   };
 
+  const handleAchievements = () => {
+    router.push("/achievements");
+  };
+
   return (
     <ImageBackground source={bg} resizeMode="cover" style={styles.bg}>
       <SafeAreaView style={styles.safe}>
         <StatusBar hidden={true} />
 
-        {/* ? gomb bal felső sarokban */}
+        {/* ? gomb + achievement gomb bal felső sarokban */}
         <View style={styles.helpWrapper}>
           <Pressable
             onPress={() => setShowScoring(true)}
             style={styles.helpButton}
           >
             <Text style={styles.helpButtonText}>?</Text>
+          </Pressable>
+          <Pressable
+            onPress={handleAchievements}
+            style={({ pressed }) => [
+              styles.helpButton,
+              styles.achButton,
+              pressed && styles.dailyCardPressed,
+            ]}
+          >
+            <Text style={styles.achButtonText}>🏆</Text>
           </Pressable>
         </View>
 
@@ -490,6 +505,14 @@ const styles = StyleSheet.create({
     left: 16,
     zIndex: 999,
     marginTop: 20,
+    flexDirection: "row",
+    columnGap: 10,
+  },
+  achButton: {
+    borderColor: "rgba(234,179,8,0.7)",
+  },
+  achButtonText: {
+    fontSize: 18,
   },
   helpButton: {
     width: 40,

@@ -29,6 +29,8 @@ import {
     saveDailyResult,
     todayKey,
 } from "../utils/dailyChallenge";
+import { onDailyChallenge } from "../utils/achievements";
+import { AchievementToast } from "../components/AchievementsUI";
 
 // A félbehagyott mai kör állása (hogy kilépés után ne lehessen újrakezdeni)
 const PROGRESS_KEY = "dailyProgress_v1";
@@ -67,6 +69,7 @@ export default function DailyScreen() {
   const [openSug, setOpenSug] = useState(false);
   const [visibleHints, setVisibleHints] = useState([false, false, false, false]);
   const debounceRef = useRef(null);
+  const [newAch, setNewAch] = useState([]); // újonnan feloldott achievementek
 
   const step = results.length;
   const round = rounds[step];
@@ -82,6 +85,11 @@ export default function DailyScreen() {
       current: saved.current,
       best: saved.best,
     });
+    const unlocked = await onDailyChallenge({
+      correctCount: finalResults.filter(Boolean).length,
+      streak: saved.current || 0,
+    });
+    if (unlocked.length) setNewAch((q) => [...q, ...unlocked]);
   };
 
   // ----- Betöltés -----
@@ -456,6 +464,8 @@ export default function DailyScreen() {
             </View>
           </View>
         </Modal>
+
+        <AchievementToast queue={newAch} onDone={setNewAch} />
       </SafeAreaView>
     </ImageBackground>
   );

@@ -23,7 +23,7 @@ const LEAGUES = [
   { id: 2, name: "Bundesliga", enabled: true },
   { id: 3, name: "LaLiga", enabled: true },
   { id: 4, name: "Serie A", enabled: true },
-  // { id: 5, name: "Ligue 1", enabled: false },
+  { id: 5, name: "Ligue 1", enabled: false },
 ];
 
 export default function LeagueSelectScreen() {

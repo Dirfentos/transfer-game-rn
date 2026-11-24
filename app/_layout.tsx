@@ -4,9 +4,12 @@ import { ImageBackground, StyleSheet } from "react-native";
 import mobileAds, { AdsConsent } from "react-native-google-mobile-ads";
 import bg from "../assets/background.png";
 import { LanguageProvider } from "../langContext";
+import { loadAchievements } from '../utils/achievements';
+
 
 export default function RootLayout() {
   useEffect(() => {
+    loadAchievements();
     (async () => {
       try {
         await AdsConsent.gatherConsent();

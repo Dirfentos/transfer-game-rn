@@ -19,6 +19,9 @@ import transferIcon from "../../assets/transfer_icon.png";
 import { useRewardedAd } from "../../hooks/useRewardedAd";
 import { useLanguage } from "../../langContext";
 import { registerGameAndMaybeAsk } from "../../utils/review";
+import { startGame, onAnswer, onGameEnd } from "../../utils/achievements";
+import { AchievementToast } from "../../components/AchievementsUI";
+
 
 const ROUND_TIME = 15000; // 15 mp
 const HINT_PENALTY = 25;
@@ -88,6 +91,11 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   const [reviveTrigger, setReviveTrigger] = useState(0);
   // értékeléskérés: játékonként csak egyszer vizsgáljuk
   const reviewCheckedRef = useRef(false);
+  // újonnan feloldott achievementek (toast sor)
+  const [newAch, setNewAch] = useState([]);
+  const pushAch = (list) => {
+    if (list?.length) setNewAch((q) => [...q, ...list]);
+  };
 
   // hint boxok (4 darab)
   const [visibleHints, setVisibleHints] = useState([
@@ -241,6 +249,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
 
       if (!saved) {
         setRunLoaded(true);
+        startGame();
         loadRound();
         return;
       }
@@ -329,6 +338,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   // ----- Új játék: pont, életek, újraélesztések nullázása -----
   const startNewGame = () => {
     reviewCheckedRef.current = false;
+    startGame();
     setShowGameOver(false);
     setScore(0);
     setLives(MAX_LIVES);
@@ -350,6 +360,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
   useEffect(() => {
     if (!showGameOver || reviewCheckedRef.current) return;
     reviewCheckedRef.current = true;
+    onGameEnd().then(pushAch);
     const isNewRecord = score > 0 && score >= highScore;
     const timer = setTimeout(() => registerGameAndMaybeAsk(isNewRecord), 1000);
     return () => clearTimeout(timer);
@@ -427,6 +438,14 @@ export default function GameScreenInner({ leagueId, difficulty }) {
           finalScore: newScore,
           source: "guess",
         };
+        onAnswer({
+          correct: true,
+          difficulty,
+          leagueId,
+          timeMs: elapsedMs,
+          livesLeft: lives,
+          timedOut: false,
+        }).then(pushAch);
       } else {
         const livesLeft = loseLife();
         updatedResult = {
@@ -435,6 +454,14 @@ export default function GameScreenInner({ leagueId, difficulty }) {
           livesLeft,
           source: "guess",
         };
+        onAnswer({
+          correct: false,
+          difficulty,
+          leagueId,
+          timeMs: elapsedMs,
+          livesLeft,
+          timedOut: false,
+        }).then(pushAch);
       }
 
       setResult(updatedResult);
@@ -462,6 +489,14 @@ export default function GameScreenInner({ leagueId, difficulty }) {
         livesLeft,
         source: "idontknow",
       };
+      onAnswer({
+        correct: false,
+        difficulty,
+        leagueId,
+        timeMs: ROUND_TIME - timeLeft,
+        livesLeft,
+        timedOut: false,
+      }).then(pushAch);
 
       setResult(updatedResult);
       setOpenSug(false);
@@ -576,6 +611,9 @@ export default function GameScreenInner({ leagueId, difficulty }) {
       </View>
     );
   }
+
+  // A toast mindig a legfelső rétegben jelenjen meg (a Modal minden mást eltakar)
+  const toast = <AchievementToast queue={newAch} onDone={setNewAch} />;
 
   // ----- UI -----
   return (
@@ -883,6 +921,7 @@ export default function GameScreenInner({ leagueId, difficulty }) {
                 </Pressable>
               </View>
             </View>
+            {toast}
           </View>
         </Modal>
       )}
@@ -987,8 +1026,11 @@ export default function GameScreenInner({ leagueId, difficulty }) {
               </Pressable>
             </View>
           </View>
+          {showGameOver && !result && toast}
         </View>
       </Modal>
+
+      {!result && !showGameOver && toast}
     </View>
   );
 }
