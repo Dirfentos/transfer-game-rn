@@ -25,12 +25,14 @@ const LEAGUES = [
   { id: 3, name: "LaLiga", enabled: true },
   { id: 4, name: "Serie A", enabled: true },
   { id: 5, name: "Ligue 1", enabled: true },
-  // edzők: saját liga, mindhárom nehézséggel
+  // edzők: saját liga, egy nehézséggel (mint a Legends);
+  // a játék itt minden edzőt hoz, nehézségtől függetlenül
   {
     id: Number(COACHES_LEAGUE_ID),
     name: "Coaches",
     nameKey: "league_coaches",
     enabled: true,
+    difficulties: ["medium"],
   },
   // legendák: csak akkor jelenik meg, ha a specialLeagues.js-ben meg van adva az id-juk
   ...(LEGENDS_LEAGUE_ID

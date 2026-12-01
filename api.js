@@ -95,7 +95,9 @@ function getRandomPlayer(leagueId, difficulty) {
   const leaguePool = getLeaguePlayers(leagueId);
 
   let pool = leaguePool;
-  if (difficulty) {
+  // Edzők és Legends: egy gomb van, ezért itt nem szűrünk nehézségre
+  const noDifficultyFilter = COLLECTION_LEAGUE_IDS.includes(String(leagueId));
+  if (difficulty && !noDifficultyFilter) {
     const diff = normDiff(difficulty);
     const filtered = leaguePool.filter((p) => normDiff(p.difficulty) === diff);
     if (filtered.length) pool = filtered;
