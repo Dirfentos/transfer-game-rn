@@ -78,13 +78,16 @@ function timeUntilMidnight() {
 
 // Elérhető nyelvek a nyelvválasztóhoz
 const LANGUAGES = [
-  { code: "en", label: "English" },
-  { code: "hu", label: "Magyar" },
-  { code: "de", label: "Deutsch" },
-  { code: "es", label: "Español" },
-  { code: "it", label: "Italiano" },
-  { code: "fr", label: "Français" },
+  { code: "en", label: "English", flag: "🇬🇧" },
+  { code: "hu", label: "Magyar", flag: "🇭🇺" },
+  { code: "de", label: "Deutsch", flag: "🇩🇪" },
+  { code: "es", label: "Español", flag: "🇪🇸" },
+  { code: "it", label: "Italiano", flag: "🇮🇹" },
+  { code: "fr", label: "Français", flag: "🇫🇷" },
 ];
+
+const flagFor = (code) =>
+  (LANGUAGES.find((l) => l.code === code) || LANGUAGES[0]).flag;
 
 
 export default function StartScreen() {
@@ -201,28 +204,21 @@ export default function StartScreen() {
           <Pressable
             onPress={() => setLangMenuOpen((v) => !v)}
             style={styles.langButton}
+            accessibilityLabel="Language"
           >
-            <Text style={styles.langButtonText}>
-              {(lang || "en").toUpperCase()}
-            </Text>
+            <Text style={styles.langButtonText}>{flagFor(lang || "en")}</Text>
           </Pressable>
 
           {langMenuOpen && (
             <View style={styles.langMenu}>
-              {LANGUAGES.map(({ code, label }) => (
+              {LANGUAGES.map(({ code, label, flag }) => (
                 <Pressable
                   key={code}
                   onPress={() => changeLang(code)}
-                  style={styles.langItem}
+                  accessibilityLabel={label}
+                  style={[styles.langItem, lang === code && styles.langItemActive]}
                 >
-                  <Text
-                    style={[
-                      styles.langItemText,
-                      lang === code && styles.langItemTextActive,
-                    ]}
-                  >
-                    {label}
-                  </Text>
+                  <Text style={styles.langItemText}>{flag}</Text>
                 </Pressable>
               ))}
             </View>
@@ -427,9 +423,7 @@ const styles = StyleSheet.create({
     borderColor: "rgba(148,163,184,0.5)",
   },
   langButtonText: {
-    color: "#e5e7eb",
-    fontWeight: "600",
-    fontSize: 20,
+    fontSize: 24,
   },
   langMenu: {
     marginTop: 4,
@@ -440,14 +434,16 @@ const styles = StyleSheet.create({
   langItem: {
     paddingVertical: 6,
     paddingHorizontal: 10,
+    alignItems: "center",
+    borderLeftWidth: 3,
+    borderLeftColor: "transparent",
+  },
+  langItemActive: {
+    backgroundColor: "rgba(253,222,44,0.18)",
+    borderLeftColor: "#fdde2c",
   },
   langItemText: {
-    color: "#e5e7eb",
-    fontSize: 14,
-  },
-  langItemTextActive: {
-    color: "#fdde2c",
-    fontWeight: "700",
+    fontSize: 24,
   },
 
   modalWrapper: {

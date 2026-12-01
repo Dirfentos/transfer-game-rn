@@ -1,14 +1,34 @@
 // AchievementsUI.js — lista képernyő + feloldás toast
 import React, { useEffect, useRef, useState } from 'react';
-import { View, Text, FlatList, StyleSheet, Animated, Pressable } from 'react-native';
+import { View, Text, FlatList, StyleSheet, Animated, Pressable, ImageBackground, StatusBar } from 'react-native';
+import bg from '../assets/background.png';
+import { useLanguage } from '../langContext';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { useRouter } from 'expo-router';
+
+// Az achievement szövegek a lang.js-ből jönnek (ach_title, ach_unlocked,
+// ach_<id>_title, ach_<id>_desc). Ha egy kulcs hiányzik, a magyar alapszöveg jelenik meg.
+function useAchText() {
+  const { t } = useLanguage();
+  const tr = (key, fallback) => {
+    const v = t(key);
+    return v && v !== key ? v : fallback;
+  };
+  return {
+    title: tr('ach_title', 'Achievements'),
+    unlocked: tr('ach_unlocked', 'Achievement unlocked!'),
+    name: (a) => tr(`ach_${a.id}_title`, a.title),
+    desc: (a) => tr(`ach_${a.id}_desc`, a.desc),
+  };
+}
+
 import { getAchievementList, getUnlockedCount, loadAchievements, ACHIEVEMENTS } from '../utils/achievements';
 
 const TIER_COLORS = { bronze: '#CD7F32', silver: '#C0C0C0', gold: '#FFD700' };
 
 export function AchievementsScreen() {
   const router = useRouter();
+  const ui = useAchText();
   const [list, setList] = useState(getAchievementList());
   const [count, setCount] = useState(getUnlockedCount());
 
@@ -20,7 +40,9 @@ export function AchievementsScreen() {
   }, []);
 
   return (
+    <ImageBackground source={bg} style={styles.bg} resizeMode="cover">
     <SafeAreaView style={styles.container}>
+      <StatusBar hidden={true} />
       <Pressable
         onPress={() => (router.canGoBack() ? router.back() : router.replace('/'))}
         style={styles.backButton}
@@ -28,20 +50,22 @@ export function AchievementsScreen() {
         <Text style={styles.backButtonText}>←</Text>
       </Pressable>
       <Text style={styles.header}>
-        Achievementek {count}/{ACHIEVEMENTS.length}
+        {ui.title} {count}/{ACHIEVEMENTS.length}
       </Text>
       <FlatList
         data={list}
         keyExtractor={a => a.id}
         renderItem={({ item }) => {
           const done = !!item.unlockedAt;
-          const [cur, goal] = item.progress || [0, 0];
+          const [rawCur, rawGoal] = item.progress || [0, 1];
+          const cur = Number(rawCur) || 0;
+          const goal = Number(rawGoal) || 1;
           return (
             <View style={[styles.card, { borderColor: TIER_COLORS[item.tier], opacity: done ? 1 : 0.55 }]}>
               <Text style={styles.icon}>{done ? item.icon : '🔒'}</Text>
               <View style={{ flex: 1 }}>
-                <Text style={styles.title}>{item.title}</Text>
-                <Text style={styles.desc}>{item.desc}</Text>
+                <Text style={styles.title}>{ui.name(item)}</Text>
+                <Text style={styles.desc}>{ui.desc(item)}</Text>
                 {!done && item.progress && (
                   <View style={styles.barBg}>
                     <View style={[styles.barFill, { width: `${Math.min(100, (cur / goal) * 100)}%` }]} />
@@ -53,11 +77,13 @@ export function AchievementsScreen() {
         }}
       />
     </SafeAreaView>
+    </ImageBackground>
   );
 }
 
 // Használat: <AchievementToast queue={newlyUnlocked} onDone={() => setNewlyUnlocked([])} />
 export function AchievementToast({ queue, onDone }) {
+  const ui = useAchText();
   const [current, setCurrent] = useState(null);
   const anim = useRef(new Animated.Value(-120)).current;
 
@@ -80,14 +106,15 @@ export function AchievementToast({ queue, onDone }) {
     <Animated.View style={[styles.toast, { transform: [{ translateY: anim }], borderColor: TIER_COLORS[current.tier] }]}>
       <Text style={styles.icon}>{current.icon}</Text>
       <View>
-        <Text style={styles.toastLabel}>Achievement feloldva!</Text>
-        <Text style={styles.title}>{current.title}</Text>
+        <Text style={styles.toastLabel}>{ui.unlocked}</Text>
+        <Text style={styles.title}>{ui.name(current)}</Text>
       </View>
     </Animated.View>
   );
 }
 
 const styles = StyleSheet.create({
+  bg: { flex: 1, width: '100%', height: '100%' },
   container: { flex: 1, paddingHorizontal: 16, backgroundColor: 'transparent' },
   backButton: { alignSelf: 'flex-start', marginTop: 20, marginBottom: 8, paddingVertical: 8, paddingHorizontal: 18,
                 borderRadius: 999, backgroundColor: 'rgba(15,23,42,0.85)', borderWidth: 1, borderColor: 'rgba(148,163,184,0.5)' },

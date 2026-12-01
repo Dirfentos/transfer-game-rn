@@ -21,6 +21,7 @@ import { useLanguage } from "../../langContext";
 import { registerGameAndMaybeAsk } from "../../utils/review";
 import { startGame, onAnswer, onGameEnd } from "../../utils/achievements";
 import { AchievementToast } from "../../components/AchievementsUI";
+import { COACHES_LEAGUE_ID } from "../../utils/specialLeagues";
 
 
 const ROUND_TIME = 15000; // 15 mp
@@ -654,7 +655,11 @@ export default function GameScreenInner({ leagueId, difficulty }) {
           {"❤️".repeat(lives)}
           {"🖤".repeat(Math.max(0, MAX_LIVES - lives))}
         </Text>
-        <Text style={styles.boxTitle}>{t("game_ask")}</Text>
+        <Text style={styles.boxTitle}>
+          {String(leagueId) === COACHES_LEAGUE_ID
+            ? t("game_ask_coach")
+            : t("game_ask")}
+        </Text>
 
         <View style={styles.transferRow}>
           {round.teams.map((team, idx) => (

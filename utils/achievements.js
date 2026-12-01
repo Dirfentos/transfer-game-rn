@@ -22,9 +22,9 @@ export const ACHIEVEMENTS = [
   // Összes helyes válasz
   { id: 'correct_50', title: 'Megfigyelő', desc: '50 helyes válasz összesen', tier: 'bronze', icon: '🔎',
     check: s => s.totalCorrect >= 50, progress: s => [s.totalCorrect, 50] },
-  { id: 'correct_250', title: 'Megfigyelő', desc: '250 helyes válasz összesen', tier: 'silver', icon: '🕵️',
+  { id: 'correct_250', title: 'Tehetségkutató', desc: '250 helyes válasz összesen', tier: 'silver', icon: '🕵️',
     check: s => s.totalCorrect >= 250, progress: s => [s.totalCorrect, 250] },
-  { id: 'correct_1000', title: 'Főscout', desc: '1000 helyes válasz összesen', tier: 'gold', icon: '📋',
+  { id: 'correct_1000', title: 'Főmegfigyelő', desc: '1000 helyes válasz összesen', tier: 'gold', icon: '📋',
     check: s => s.totalCorrect >= 1000, progress: s => [s.totalCorrect, 1000] },
 
   // Nehézség
@@ -63,15 +63,24 @@ export const ACHIEVEMENTS = [
   { id: 'league_all', title: 'Világjáró', desc: 'Találj el játékost minden ligából', tier: 'silver', icon: '🌍',
     check: s => LEAGUE_IDS.every(id => (s.correctByLeague[id] || 0) >= 1),
     progress: s => [LEAGUE_IDS.filter(id => (s.correctByLeague[id] || 0) >= 1).length, LEAGUE_IDS.length] },
-  { id: 'legends_10', title: 'Régi idők', desc: '10 legenda eltalálva', tier: 'silver', icon: '🎖️',
-    check: s => (s.correctByLeague[LEGENDS_LEAGUE_ID] || 0) >= 10,
-    progress: s => [s.correctByLeague[LEGENDS_LEAGUE_ID] || 0, 10] },
+
+  // Legendák (104-es liga)
+  { id: 'legends_1', title: 'Régi idők', desc: 'Találd el az első legendát', tier: 'bronze', icon: '🎖️',
+    check: s => (s.correctByLeague[LEGENDS_LEAGUE_ID] || 0) >= 1 },
+  { id: 'legends_25', title: 'Hírességek csarnoka', desc: '25 legenda eltalálva', tier: 'silver', icon: '🏛️',
+    check: s => (s.correctByLeague[LEGENDS_LEAGUE_ID] || 0) >= 25,
+    progress: s => [s.correctByLeague[LEGENDS_LEAGUE_ID] || 0, 25] },
+  { id: 'legends_100', title: 'Futballtörténész', desc: '100 legenda eltalálva', tier: 'gold', icon: '📜',
+    check: s => (s.correctByLeague[LEGENDS_LEAGUE_ID] || 0) >= 100,
+    progress: s => [s.correctByLeague[LEGENDS_LEAGUE_ID] || 0, 100] },
+  { id: 'legends_run_10', title: 'Aranykor', desc: '10 helyes válasz egy Legendák játékban', tier: 'silver', icon: '⭐',
+    check: s => (s.bestRunByLeague[LEGENDS_LEAGUE_ID] || 0) >= 10 },
 ];
 
-// TODO: cseréld a saját adatbázisod league id-jaira
 // (stringként tároljuk, mert a route paraméterek stringek)
-export const LEAGUE_IDS = ['1', '2', '3', '4']; // pl. Premier League, La Liga, Bundesliga, Serie A
-export const LEGENDS_LEAGUE_ID = '99';
+// Új liga (pl. Ligue 1) esetén ide kell felvenni az id-ját
+export const LEAGUE_IDS = ['1', '2', '3', '4']; // Premier League, Bundesliga, LaLiga, Serie A
+export const LEGENDS_LEAGUE_ID = '104';
 
 // ---- Állapot ----
 const defaultState = () => ({
@@ -82,6 +91,7 @@ const defaultState = () => ({
     correctByDifficulty: { easy: 0, medium: 0, hard: 0 },
     correctByLeague: {},
     bestRunCorrect: 0,
+    bestRunByLeague: {},
     bestStreakNoMistake: 0,
     bestLastLifeRun: 0,
     fastestCorrectMs: null,
@@ -90,7 +100,7 @@ const defaultState = () => ({
     bestDailyStreak: 0,
   },
   // aktuális játék futás közbeni számlálói
-  run: { correct: 0, streakNoMistake: 0, lastLifeRun: 0 },
+  run: { correct: 0, streakNoMistake: 0, lastLifeRun: 0, byLeague: {} },
 });
 
 let state = null;
@@ -105,7 +115,20 @@ export async function loadAchievements() {
     const raw = await AsyncStorage.getItem(STORAGE_KEY);
     const saved = raw ? JSON.parse(raw) : {};
     const base = defaultState();
-    state = { ...base, ...saved, stats: { ...base.stats, ...(saved.stats || {}) }, run: base.run };
+    const st = saved && typeof saved.stats === 'object' && saved.stats ? saved.stats : {};
+    state = {
+      ...base,
+      unlocked: (saved && saved.unlocked) || {},
+      stats: {
+        ...base.stats,
+        ...st,
+        // a beágyazott objektumoknál is pótoljuk a hiányzó mezőket
+        correctByDifficulty: { ...base.stats.correctByDifficulty, ...(st.correctByDifficulty || {}) },
+        correctByLeague: { ...(st.correctByLeague || {}) },
+        bestRunByLeague: { ...(st.bestRunByLeague || {}) },
+      },
+      run: base.run,
+    };
   } catch {
     state = defaultState();
   }
@@ -134,7 +157,7 @@ function evaluate() {
 
 export function startGame() {
   if (!state) state = defaultState();
-  state.run = { correct: 0, streakNoMistake: 0, lastLifeRun: 0 };
+  state.run = { correct: 0, streakNoMistake: 0, lastLifeRun: 0, byLeague: {} };
 }
 
 /**
@@ -156,6 +179,8 @@ export async function onAnswer({ correct, difficulty, leagueId, timeMs, livesLef
     r.streakNoMistake++;
     if (livesLeft === 1) r.lastLifeRun++;
 
+    r.byLeague[leagueId] = (r.byLeague[leagueId] || 0) + 1;
+    s.bestRunByLeague[leagueId] = Math.max(s.bestRunByLeague[leagueId] || 0, r.byLeague[leagueId]);
     s.bestRunCorrect = Math.max(s.bestRunCorrect, r.correct);
     s.bestStreakNoMistake = Math.max(s.bestStreakNoMistake, r.streakNoMistake);
     s.bestLastLifeRun = Math.max(s.bestLastLifeRun, r.lastLifeRun);

@@ -2,6 +2,10 @@
 // Minden adat helyben, a bundle-ölt JSON-ból jön.
 import { getDailyPlayers } from "./utils/dailyChallenge";
 import gameData from "./app/data/export-game-data.json";
+import {
+  COLLECTION_LEAGUE_IDS,
+  NOT_IN_DAILY_LEAGUE_IDS,
+} from "./utils/specialLeagues";
 
 const ALL_PLAYERS = Array.isArray(gameData.players) ? gameData.players : [];
 const ALL_TEAMS = Array.isArray(gameData.teams) ? gameData.teams : [];
@@ -42,10 +46,6 @@ function getLeaguePlayers(leagueId) {
   if (leagueId == null || leagueId === "") return ALL_PLAYERS;
   return PLAYERS_BY_LEAGUE.get(String(leagueId)) || [];
 }
-
-// A legendák „jelenlegi csapata” csak egy gyűjtőcsapat (Legends),
-// ezt nem mutatjuk a pályafutás végén
-const LEGENDS_LEAGUE_ID = "104";
 
 const normDiff = (d) => String(d || "").toLowerCase().trim();
 
@@ -138,7 +138,8 @@ function buildTeamsForPlayer(player) {
   const allIds = [...prevIds];
   if (tr.recent_team_id !== "" && tr.recent_team_id != null) {
     const recent = TEAM_BY_ID.get(String(tr.recent_team_id));
-    if (!recent || String(recent.league_id) !== LEGENDS_LEAGUE_ID) {
+    // gyűjtőcsapat (Legends, Coaches) nem jelenik meg a pályafutás végén
+    if (!recent || !COLLECTION_LEAGUE_IDS.includes(String(recent.league_id))) {
       allIds.push(String(tr.recent_team_id));
     }
   }
@@ -214,7 +215,12 @@ export async function fetchSuggestions(q, leagueId, difficulty) {
 
 // ---- 6) Napi kihívás: 3 játékos (könnyű, közepes, nehéz) az összes ligából ----
 // Csak olyan játékos jöhet, akinek van megjeleníthető pályafutása
-const DAILY_POOL = ALL_PLAYERS.filter((p) => buildTeamsForPlayer(p).length > 0);
+// Az edzők nem kerülnek a napi kihívásba (ott játékosokat kérdezünk)
+const DAILY_POOL = ALL_PLAYERS.filter(
+  (p) =>
+    buildTeamsForPlayer(p).length > 0 &&
+    !NOT_IN_DAILY_LEAGUE_IDS.includes(getPlayerLeagueId(p)),
+);
 
 export async function fetchDailyRounds(dateKey) {
   return getDailyPlayers(DAILY_POOL, dateKey)

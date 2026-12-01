@@ -16,6 +16,7 @@ import {
 import bg from "../assets/background.png";
 import logo from "../assets/logo.png";
 import { useLanguage } from "../langContext";
+import { COACHES_LEAGUE_ID } from "../utils/specialLeagues";
 
 
 const LEAGUES = [
@@ -25,6 +26,14 @@ const LEAGUES = [
   { id: 4, name: "Serie A", enabled: true },
   // a legendák mind közepesek, ezért ott csak egy nehézség választható
   { id: 104, name: "Legends", enabled: true, difficulties: ["medium"] },
+  // edzők: saját liga, egy nehézséggel (mint a Legends)
+  {
+    id: Number(COACHES_LEAGUE_ID),
+    name: "Coaches",
+    nameKey: "league_coaches",
+    enabled: true,
+    difficulties: ["medium"],
+  },
 ];
 
 const ALL_DIFFICULTIES = ["easy", "medium", "hard"];
@@ -162,7 +171,9 @@ export default function LeagueSelectScreen() {
                   ]}
                 >
                   <View style={styles.leagueTextBlock}>
-                    <Text style={styles.leagueName}>{l.name}</Text>
+                    <Text style={styles.leagueName}>
+                      {l.nameKey ? t(l.nameKey) : l.name}
+                    </Text>
 
                     <Text style={styles.leagueSub}>
                       {disabled
