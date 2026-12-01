@@ -6,13 +6,14 @@
 // Az újonnan feloldottakat visszaadjuk, így a UI megjeleníthet egy toastot.
 
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { LEGENDS_LEAGUE_ID as LEGENDS_ID } from './specialLeagues';
 
 const STORAGE_KEY = 'cp_achievements_v1';
 
 // ---- Achievement definíciók ----
 // tier: bronze / silver / gold — csak megjelenéshez
 // progress: (stats) => [jelenlegi, cél] — opcionális, progress barhoz
-export const ACHIEVEMENTS = [
+const ALL_ACHIEVEMENTS = [
   // Kezdés
   { id: 'first_correct', title: 'Első találat', desc: 'Találd el az első játékost', tier: 'bronze', icon: '⚽',
     check: s => s.totalCorrect >= 1 },
@@ -78,9 +79,14 @@ export const ACHIEVEMENTS = [
 ];
 
 // (stringként tároljuk, mert a route paraméterek stringek)
-// Új liga (pl. Ligue 1) esetén ide kell felvenni az id-ját
-export const LEAGUE_IDS = ['1', '2', '3', '4']; // Premier League, Bundesliga, LaLiga, Serie A
-export const LEGENDS_LEAGUE_ID = '104';
+// Új liga esetén ide kell felvenni az id-ját
+export const LEAGUE_IDS = ['1', '2', '3', '4', '5']; // Premier League, Bundesliga, LaLiga, Serie A, Ligue 1
+export const LEGENDS_LEAGUE_ID = LEGENDS_ID || '__nincs_legenda__';
+
+// A legendás achievementek csak akkor látszanak, ha a legendák benne vannak a játékban
+export const ACHIEVEMENTS = ALL_ACHIEVEMENTS.filter(
+  (a) => LEGENDS_ID || !a.id.startsWith('legends'),
+);
 
 // ---- Állapot ----
 const defaultState = () => ({
@@ -228,5 +234,5 @@ export function getAchievementList() {
 
 export function getUnlockedCount() {
   if (!state) return 0;
-  return Object.keys(state.unlocked).length;
+  return ACHIEVEMENTS.filter((a) => state.unlocked[a.id]).length;
 }

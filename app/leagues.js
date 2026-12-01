@@ -16,7 +16,7 @@ import {
 import bg from "../assets/background.png";
 import logo from "../assets/logo.png";
 import { useLanguage } from "../langContext";
-import { COACHES_LEAGUE_ID } from "../utils/specialLeagues";
+import { COACHES_LEAGUE_ID, LEGENDS_LEAGUE_ID } from "../utils/specialLeagues";
 
 
 const LEAGUES = [
@@ -24,16 +24,25 @@ const LEAGUES = [
   { id: 2, name: "Bundesliga", enabled: true },
   { id: 3, name: "LaLiga", enabled: true },
   { id: 4, name: "Serie A", enabled: true },
-  // a legendák mind közepesek, ezért ott csak egy nehézség választható
-  { id: 104, name: "Legends", enabled: true, difficulties: ["medium"] },
-  // edzők: saját liga, egy nehézséggel (mint a Legends)
+  { id: 5, name: "Ligue 1", enabled: true },
+  // edzők: saját liga, mindhárom nehézséggel
   {
     id: Number(COACHES_LEAGUE_ID),
     name: "Coaches",
     nameKey: "league_coaches",
     enabled: true,
-    difficulties: ["medium"],
   },
+  // legendák: csak akkor jelenik meg, ha a specialLeagues.js-ben meg van adva az id-juk
+  ...(LEGENDS_LEAGUE_ID
+    ? [
+        {
+          id: Number(LEGENDS_LEAGUE_ID),
+          name: "Legends",
+          enabled: true,
+          difficulties: ["medium"],
+        },
+      ]
+    : []),
 ];
 
 const ALL_DIFFICULTIES = ["easy", "medium", "hard"];

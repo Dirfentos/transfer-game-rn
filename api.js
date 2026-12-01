@@ -172,7 +172,7 @@ export async function fetchRound(leagueId, difficulty) {
 // Becenevek: amikor a játékost mindenki másképp ismeri, mint a teljes neve.
 // Kulcs: játékos id, érték: elfogadott alternatív nevek.
 const NICKNAMES = {
-  90002: ["Ronaldo", "R9"], // Ronaldo Nazário
+  80002: ["Ronaldo", "R9"], // Ronaldo Nazário (Legends)
 };
 
 export async function submitGuess(playerId, guess, elapsedMs) {
